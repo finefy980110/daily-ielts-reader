@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>每日雅思外刊精读工作台 · Daily IELTS Reader</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23C8102E'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='20' fill='%23FFFFFF'%3EI%3C/text%3E%3C/svg%3E" />
-  <meta name="description" content="经济学人暖纸杂志风的每日雅思外刊精读工作台：逐词点击查词、雅思核心词 0 延迟精讲、英美音朗读、阅读自测与生词本闪卡复习。" />
+  <meta name="description" content="经济学人暖纸杂志风的每日雅思外刊精读工作台：逐词点击弹出翻译小窗、右侧段落精译与长难句解析、雅思核心词 0 延迟精讲、英美音朗读、阅读自测与生词本闪卡复习。" />
   <style>
     :root {
       --bg-paper: #FAF8F5;
@@ -13,6 +13,7 @@
       --bg-tint: #F3EFE7;
       --bg-hover: #EFEAE0;
       --bg-active-word: #FCEAE8;
+      --bg-active-para: #F5EFE4;
       --ink-primary: #1A1918;
       --ink-secondary: #433F3A;
       --ink-muted: #787268;
@@ -31,10 +32,10 @@
       --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", "Segoe UI", sans-serif;
       --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       --shadow-card: 0 1px 3px rgba(26, 25, 24, 0.04), 0 8px 24px rgba(26, 25, 24, 0.04);
+      --shadow-popover: 0 10px 32px rgba(26, 25, 24, 0.16), 0 2px 6px rgba(26, 25, 24, 0.06);
       --shadow-modal: 0 20px 50px rgba(26, 25, 24, 0.18);
       --radius-sm: 4px;
       --radius-md: 8px;
-      --radius-lg: 12px;
       --header-height: 68px;
     }
 
@@ -57,7 +58,6 @@
       min-height: 100vh;
     }
 
-    /* Subtle top Economist crimson editorial rule */
     .top-editorial-bar {
       height: 3px;
       background: var(--accent-red);
@@ -80,7 +80,7 @@
     }
 
     .masthead-inner {
-      max-width: 1320px;
+      max-width: 1340px;
       margin: 0 auto;
       padding: 12px 28px;
       display: flex;
@@ -166,10 +166,7 @@
       text-overflow: ellipsis;
     }
 
-    .archive-select:hover {
-      border-color: var(--ink-muted);
-    }
-
+    .archive-select:hover { border-color: var(--ink-muted); }
     .archive-select:focus {
       outline: none;
       border-color: var(--accent-red);
@@ -218,14 +215,9 @@
       text-decoration: none;
     }
 
-    .btn:hover {
-      background: var(--bg-tint);
-      border-color: var(--ink-muted);
-    }
-
-    .btn:active {
-      transform: translateY(0.5px);
-    }
+    .btn:hover { background: var(--bg-tint); border-color: var(--ink-muted); }
+    .btn:active { transform: translateY(0.5px); }
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
 
     .btn-primary {
       background: var(--accent-red);
@@ -233,10 +225,7 @@
       color: #FFFFFF;
     }
 
-    .btn-primary:hover {
-      background: var(--accent-red-dark);
-      border-color: var(--accent-red-dark);
-    }
+    .btn-primary:hover { background: var(--accent-red-dark); border-color: var(--accent-red-dark); }
 
     .btn-ghost {
       border-color: transparent;
@@ -244,31 +233,22 @@
       color: var(--ink-secondary);
     }
 
-    .btn-ghost:hover {
-      background: var(--bg-hover);
-      border-color: transparent;
-    }
-
-    .btn-sm {
-      padding: 5px 10px;
-      font-size: 12px;
-    }
+    .btn-ghost:hover { background: var(--bg-hover); border-color: transparent; }
+    .btn-sm { padding: 5px 10px; font-size: 12px; }
 
     /* Main Two-Column Layout */
     .workspace {
-      max-width: 1320px;
+      max-width: 1340px;
       margin: 0 auto;
       padding: 32px 28px 80px;
       display: grid;
-      grid-template-columns: minmax(0, 1.48fr) minmax(360px, 0.92fr);
-      gap: 40px;
+      grid-template-columns: minmax(0, 1.42fr) minmax(380px, 0.98fr);
+      gap: 38px;
       align-items: start;
     }
 
     /* Left Column: Reading Pane */
-    .reading-pane {
-      min-width: 0;
-    }
+    .reading-pane { min-width: 0; }
 
     .article-meta-bar {
       display: flex;
@@ -290,9 +270,7 @@
       font-size: 12px;
     }
 
-    .meta-dot {
-      color: var(--rule-medium);
-    }
+    .meta-dot { color: var(--rule-medium); }
 
     .source-link {
       color: var(--ink-secondary);
@@ -301,10 +279,7 @@
       transition: color 0.15s ease, border-color 0.15s ease;
     }
 
-    .source-link:hover {
-      color: var(--accent-red);
-      border-color: var(--accent-red);
-    }
+    .source-link:hover { color: var(--accent-red); border-color: var(--accent-red); }
 
     .article-headline {
       font-family: var(--font-serif);
@@ -342,6 +317,7 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
+      flex-wrap: wrap;
     }
 
     .hint-underline-sample {
@@ -376,7 +352,7 @@
       color: var(--ink-secondary);
     }
 
-    /* Article Body */
+    /* Article Body with Per-Paragraph Analysis Trigger */
     .article-body {
       font-family: var(--font-serif);
       font-size: 18.5px;
@@ -385,11 +361,77 @@
       max-width: 68ch;
     }
 
-    .article-body p {
-      margin: 0 0 1.25em;
+    .para-block {
+      position: relative;
+      padding: 8px 12px 8px 14px;
+      margin: 0 -14px 10px;
+      border-radius: var(--radius-sm);
+      border-left: 2.5px solid transparent;
+      transition: background-color 0.16s ease, border-color 0.16s ease;
     }
 
-    .article-body p:first-of-type::first-letter {
+    .para-block:hover {
+      background-color: rgba(243, 239, 231, 0.55);
+    }
+
+    .para-block.is-selected-para {
+      background-color: var(--bg-active-para);
+      border-left-color: var(--accent-red);
+    }
+
+    .para-header-bar {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 6px;
+      margin-bottom: 2px;
+      font-family: var(--font-sans);
+    }
+
+    .para-analyze-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-family: var(--font-sans);
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: 99px;
+      padding: 2px 8px;
+      cursor: pointer;
+      transition: all 0.14s ease;
+      opacity: 0.65;
+    }
+
+    .para-block:hover .para-analyze-btn,
+    .para-block.is-selected-para .para-analyze-btn {
+      opacity: 1;
+      border-color: var(--rule-medium);
+      background: var(--bg-surface);
+    }
+
+    .para-analyze-btn:hover,
+    .para-block.is-selected-para .para-analyze-btn {
+      color: var(--accent-red);
+      border-color: rgba(200, 16, 46, 0.35);
+    }
+
+    .para-grammar-dot {
+      display: inline-block;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: var(--accent-red);
+      opacity: 0.7;
+    }
+
+    .para-block p {
+      margin: 0;
+    }
+
+    .para-block:first-of-type p::first-letter {
       float: left;
       font-size: 3.35em;
       line-height: 0.84;
@@ -408,9 +450,7 @@
       transition: background-color 0.14s ease, border-color 0.14s ease, color 0.14s ease;
     }
 
-    .word-token:hover {
-      background-color: var(--bg-hover);
-    }
+    .word-token:hover { background-color: var(--bg-hover); }
 
     .word-token.is-ielts {
       border-bottom: 1.5px dotted var(--accent-red-subtle);
@@ -421,9 +461,7 @@
       background-color: rgba(200, 16, 46, 0.06);
     }
 
-    .word-token.is-saved {
-      background-color: var(--accent-amber-wash);
-    }
+    .word-token.is-saved { background-color: var(--accent-amber-wash); }
 
     .word-token.is-active {
       background-color: var(--bg-active-word);
@@ -431,9 +469,125 @@
       border-bottom: 1.5px solid var(--accent-red);
     }
 
+    /* Floating Word Translation Popover */
+    .word-popover {
+      position: fixed;
+      z-index: 180;
+      width: 316px;
+      max-width: calc(100vw - 24px);
+      background: var(--bg-surface);
+      border: 1px solid var(--rule-medium);
+      border-top: 2.5px solid var(--accent-red);
+      border-radius: var(--radius-md);
+      box-shadow: var(--shadow-popover);
+      padding: 14px 16px 12px;
+      display: none;
+      animation: popIn 0.14s ease-out;
+    }
+
+    .word-popover.is-open { display: block; }
+
+    @keyframes popIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .pop-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .pop-word {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--ink-primary);
+      margin: 0;
+    }
+
+    .pop-head-actions {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      flex-shrink: 0;
+    }
+
+    .pop-close {
+      border: none;
+      background: transparent;
+      color: var(--ink-muted);
+      font-size: 17px;
+      line-height: 1;
+      padding: 2px 6px;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .pop-close:hover { background: var(--bg-tint); color: var(--ink-primary); }
+
+    .pop-meta {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+
+    .pop-meaning-zh {
+      font-size: 14.5px;
+      line-height: 1.55;
+      color: var(--ink-primary);
+      font-weight: 500;
+      margin: 0 0 8px;
+    }
+
+    .pop-meaning-en {
+      font-family: var(--font-serif);
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: var(--ink-muted);
+      margin: 0 0 8px;
+    }
+
+    .pop-mnemonic {
+      font-size: 12px;
+      line-height: 1.5;
+      color: var(--ink-secondary);
+      background: var(--bg-paper);
+      padding: 6px 9px;
+      border-left: 2px solid var(--rule-medium);
+      border-radius: 0 3px 3px 0;
+      margin-bottom: 10px;
+    }
+
+    .pop-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 8px;
+      border-top: 1px solid var(--rule-light);
+      font-size: 12px;
+    }
+
+    .pop-link-btn {
+      border: none;
+      background: none;
+      color: var(--accent-red);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      padding: 2px 0;
+    }
+
+    .pop-link-btn:hover { text-decoration: underline; }
+
     /* Collapsible IELTS Reading Quiz */
     .quiz-section {
-      margin-top: 44px;
+      margin-top: 40px;
       border-top: 2px solid var(--rule-dark);
       padding-top: 20px;
       max-width: 68ch;
@@ -462,15 +616,9 @@
       transition: background-color 0.15s ease;
     }
 
-    .quiz-toggle:hover {
-      background: var(--bg-paper);
-    }
+    .quiz-toggle:hover { background: var(--bg-paper); }
 
-    .quiz-toggle-left {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
+    .quiz-toggle-left { display: flex; align-items: center; gap: 12px; }
 
     .quiz-badge {
       font-size: 11px;
@@ -483,10 +631,7 @@
       border-radius: 2px;
     }
 
-    .quiz-title {
-      font-size: 16px;
-      font-weight: 600;
-    }
+    .quiz-title { font-size: 16px; font-weight: 600; }
 
     .quiz-status-pill {
       font-size: 12px;
@@ -505,34 +650,14 @@
       font-weight: 600;
     }
 
-    .quiz-chevron {
-      font-size: 12px;
-      transition: transform 0.2s ease;
-      display: inline-block;
-    }
+    .quiz-chevron { font-size: 12px; transition: transform 0.2s ease; display: inline-block; }
+    .quiz-accordion.is-open .quiz-chevron { transform: rotate(180deg); }
 
-    .quiz-accordion.is-open .quiz-chevron {
-      transform: rotate(180deg);
-    }
+    .quiz-body { display: none; padding: 4px 22px 22px; border-top: 1px solid var(--rule-light); }
+    .quiz-accordion.is-open .quiz-body { display: block; }
 
-    .quiz-body {
-      display: none;
-      padding: 4px 22px 22px;
-      border-top: 1px solid var(--rule-light);
-    }
-
-    .quiz-accordion.is-open .quiz-body {
-      display: block;
-    }
-
-    .quiz-item {
-      padding: 18px 0;
-      border-bottom: 1px solid var(--rule-light);
-    }
-
-    .quiz-item:last-of-type {
-      border-bottom: none;
-    }
+    .quiz-item { padding: 18px 0; border-bottom: 1px solid var(--rule-light); }
+    .quiz-item:last-of-type { border-bottom: none; }
 
     .quiz-type-tag {
       font-size: 11px;
@@ -552,11 +677,7 @@
       font-weight: 600;
     }
 
-    .quiz-options {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
+    .quiz-options { display: flex; flex-direction: column; gap: 8px; }
 
     .quiz-option {
       display: flex;
@@ -574,33 +695,11 @@
       transition: all 0.14s ease;
     }
 
-    .quiz-option:hover {
-      border-color: var(--rule-medium);
-      background: var(--bg-tint);
-    }
-
-    .quiz-option input {
-      margin-top: 3px;
-      accent-color: var(--accent-red);
-      flex-shrink: 0;
-    }
-
-    .quiz-option.is-selected {
-      border-color: var(--ink-primary);
-      background: var(--bg-surface);
-    }
-
-    .quiz-option.is-correct {
-      border-color: var(--accent-green);
-      background: var(--accent-green-wash);
-      color: #144B31;
-    }
-
-    .quiz-option.is-wrong {
-      border-color: var(--accent-red);
-      background: var(--bg-active-word);
-      color: var(--accent-red-dark);
-    }
+    .quiz-option:hover { border-color: var(--rule-medium); background: var(--bg-tint); }
+    .quiz-option input { margin-top: 3px; accent-color: var(--accent-red); flex-shrink: 0; }
+    .quiz-option.is-selected { border-color: var(--ink-primary); background: var(--bg-surface); }
+    .quiz-option.is-correct { border-color: var(--accent-green); background: var(--accent-green-wash); color: #144B31; }
+    .quiz-option.is-wrong { border-color: var(--accent-red); background: var(--bg-active-word); color: var(--accent-red-dark); }
 
     .quiz-explanation {
       margin-top: 12px;
@@ -613,9 +712,7 @@
       color: var(--ink-secondary);
     }
 
-    .quiz-explanation.is-wrong-exp {
-      border-left-color: var(--accent-red);
-    }
+    .quiz-explanation.is-wrong-exp { border-left-color: var(--accent-red); }
 
     .quiz-actions {
       display: flex;
@@ -627,13 +724,9 @@
       border-top: 1px solid var(--rule-light);
     }
 
-    .quiz-score-banner {
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--ink-primary);
-    }
+    .quiz-score-banner { font-size: 14px; font-weight: 600; color: var(--ink-primary); }
 
-    /* Right Column: Sticky Workbench */
+    /* Right Column: Sticky Workbench (3 Tabs) */
     .workbench-col {
       position: sticky;
       top: calc(var(--header-height) + 18px);
@@ -652,7 +745,7 @@
 
     .workbench-tabs {
       display: grid;
-      grid-template-columns: 1fr 1fr;
+      grid-template-columns: 1fr 1fr 1fr;
       border-bottom: 1px solid var(--rule-light);
       background: var(--bg-paper);
       flex-shrink: 0;
@@ -662,9 +755,9 @@
       appearance: none;
       border: none;
       background: transparent;
-      padding: 14px 16px;
+      padding: 13px 8px;
       font-family: var(--font-sans);
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 600;
       color: var(--ink-muted);
       cursor: pointer;
@@ -672,20 +765,13 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      gap: 8px;
+      gap: 6px;
       transition: color 0.16s ease, background-color 0.16s ease;
+      white-space: nowrap;
     }
 
-    .tab-btn:hover {
-      color: var(--ink-primary);
-      background: rgba(255, 255, 255, 0.5);
-    }
-
-    .tab-btn.is-active {
-      color: var(--ink-primary);
-      background: var(--bg-surface);
-    }
-
+    .tab-btn:hover { color: var(--ink-primary); background: rgba(255, 255, 255, 0.5); }
+    .tab-btn.is-active { color: var(--ink-primary); background: var(--bg-surface); }
     .tab-btn.is-active::after {
       content: "";
       position: absolute;
@@ -701,52 +787,137 @@
       font-family: var(--font-mono);
       background: var(--bg-tint);
       color: var(--ink-secondary);
-      padding: 1px 7px;
+      padding: 1px 6px;
       border-radius: 99px;
     }
 
-    .tab-btn.is-active .tab-count {
-      background: var(--accent-red-wash);
-      color: var(--accent-red);
-    }
+    .tab-btn.is-active .tab-count { background: var(--accent-red-wash); color: var(--accent-red); }
 
     .workbench-panel {
-      padding: 20px 22px 24px;
+      padding: 18px 20px 24px;
       overflow-y: auto;
       flex: 1;
       scrollbar-width: thin;
       scrollbar-color: var(--rule-medium) transparent;
     }
 
-    .workbench-panel.is-hidden {
-      display: none;
+    .workbench-panel.is-hidden { display: none; }
+
+    /* Paragraph Analysis Panel */
+    .para-panel-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+
+    .para-nav-btns {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .para-card {
+      border: 1px solid var(--rule-light);
+      border-radius: var(--radius-sm);
+      background: var(--bg-paper);
+      padding: 14px 16px;
+      margin-bottom: 12px;
+    }
+
+    .para-card.is-current {
+      background: var(--bg-surface);
+      border-color: var(--rule-medium);
+    }
+
+    .para-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+
+    .para-num-badge {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--accent-red);
+      background: var(--accent-red-wash);
+      padding: 2px 8px;
+      border-radius: 2px;
+    }
+
+    .para-source-quote {
+      font-family: var(--font-serif);
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: var(--ink-muted);
+      padding-bottom: 10px;
+      margin: 0 0 10px;
+      border-bottom: 1px solid var(--rule-light);
+    }
+
+    .para-zh-text {
+      font-size: 14.5px;
+      line-height: 1.75;
+      color: var(--ink-primary);
+      margin: 0;
+    }
+
+    .grammar-box {
+      margin-top: 14px;
+      padding: 12px 14px;
+      background: var(--bg-tint);
+      border-left: 3px solid var(--ink-primary);
+      border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+    }
+
+    .grammar-box-title {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-primary);
+      margin-bottom: 6px;
+    }
+
+    .grammar-sentence {
+      font-family: var(--font-serif);
+      font-size: 13px;
+      line-height: 1.55;
+      color: var(--ink-secondary);
+      font-style: italic;
+      margin: 0 0 8px;
+    }
+
+    .grammar-breakdown {
+      font-size: 13px;
+      line-height: 1.65;
+      color: var(--ink-primary);
+      margin: 0;
     }
 
     /* Word Analysis View */
-    .word-empty {
-      text-align: left;
-    }
-
     .word-empty-intro {
-      padding: 16px;
+      padding: 14px 16px;
       background: var(--bg-paper);
       border: 1px dashed var(--rule-medium);
       border-radius: var(--radius-sm);
       font-size: 13.5px;
       color: var(--ink-secondary);
       line-height: 1.65;
-      margin-bottom: 20px;
+      margin-bottom: 18px;
     }
 
-    .word-empty-intro strong {
-      color: var(--ink-primary);
-    }
+    .word-empty-intro strong { color: var(--ink-primary); }
 
     .core-vocab-header {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .section-mini-title {
@@ -757,11 +928,7 @@
       color: var(--ink-muted);
     }
 
-    .core-vocab-chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-    }
+    .core-vocab-chips { display: flex; flex-wrap: wrap; gap: 7px; }
 
     .vocab-chip {
       font-family: var(--font-serif);
@@ -775,18 +942,9 @@
       transition: all 0.14s ease;
     }
 
-    .vocab-chip:hover {
-      border-color: var(--accent-red);
-      color: var(--accent-red);
-      background: var(--bg-surface);
-    }
+    .vocab-chip:hover { border-color: var(--accent-red); color: var(--accent-red); background: var(--bg-surface); }
+    .vocab-chip.is-saved { border-color: rgba(168, 100, 20, 0.35); background: var(--accent-amber-wash); }
 
-    .vocab-chip.is-saved {
-      border-color: rgba(168, 100, 20, 0.35);
-      background: var(--accent-amber-wash);
-    }
-
-    /* Active Word Card */
     .word-card-header {
       display: flex;
       align-items: flex-start;
@@ -799,7 +957,7 @@
 
     .word-headword {
       font-family: var(--font-serif);
-      font-size: 28px;
+      font-size: 27px;
       font-weight: 700;
       line-height: 1.15;
       color: var(--ink-primary);
@@ -807,13 +965,7 @@
       word-break: break-word;
     }
 
-    .word-badges {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-top: 6px;
-    }
+    .word-badges { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
 
     .source-pill {
       font-size: 11px;
@@ -823,44 +975,28 @@
       letter-spacing: 0.03em;
     }
 
-    .source-pill.is-ielts {
-      background: var(--accent-red-wash);
-      color: var(--accent-red);
-    }
+    .source-pill.is-ielts { background: var(--accent-red-wash); color: var(--accent-red); }
+    .source-pill.is-api { background: var(--bg-tint); color: var(--ink-secondary); }
 
-    .source-pill.is-api {
-      background: var(--bg-tint);
-      color: var(--ink-secondary);
-    }
-
-    .pos-pill {
-      font-family: var(--font-serif);
-      font-style: italic;
-      font-size: 12.5px;
-      color: var(--ink-muted);
-    }
+    .pos-pill { font-family: var(--font-serif); font-style: italic; font-size: 12.5px; color: var(--ink-muted); }
 
     .save-word-btn {
       flex-shrink: 0;
-      padding: 7px 12px;
+      padding: 6px 11px;
       border-radius: var(--radius-sm);
       border: 1px solid var(--rule-medium);
       background: var(--bg-surface);
       color: var(--ink-primary);
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 500;
       cursor: pointer;
       display: inline-flex;
       align-items: center;
-      gap: 5px;
+      gap: 4px;
       transition: all 0.15s ease;
     }
 
-    .save-word-btn:hover {
-      border-color: var(--accent-amber);
-      color: var(--accent-amber);
-    }
-
+    .save-word-btn:hover { border-color: var(--accent-amber); color: var(--accent-amber); }
     .save-word-btn.is-saved {
       background: var(--accent-amber-wash);
       border-color: rgba(168, 100, 20, 0.45);
@@ -868,19 +1004,13 @@
       font-weight: 600;
     }
 
-    /* Audio Pronunciation Row */
-    .phonetic-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 18px;
-    }
+    .phonetic-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
 
     .speak-btn {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      padding: 5px 10px;
+      gap: 5px;
+      padding: 4px 9px;
       background: var(--bg-paper);
       border: 1px solid var(--rule-light);
       border-radius: 99px;
@@ -890,32 +1020,13 @@
       transition: all 0.15s ease;
     }
 
-    .speak-btn:hover {
-      border-color: var(--accent-red);
-      color: var(--accent-red);
-      background: var(--bg-surface);
-    }
+    .speak-btn:hover { border-color: var(--accent-red); color: var(--accent-red); background: var(--bg-surface); }
+    .speak-btn.is-speaking { border-color: var(--accent-red); background: var(--accent-red-wash); color: var(--accent-red); }
 
-    .speak-btn.is-speaking {
-      border-color: var(--accent-red);
-      background: var(--accent-red-wash);
-      color: var(--accent-red);
-    }
+    .phonetic-ipa { font-family: var(--font-mono); font-size: 11.5px; color: var(--ink-muted); }
 
-    .phonetic-ipa {
-      font-family: var(--font-mono);
-      font-size: 11.5px;
-      color: var(--ink-muted);
-    }
-
-    /* Analysis Blocks */
-    .analysis-block {
-      margin-bottom: 16px;
-    }
-
-    .analysis-block:last-child {
-      margin-bottom: 0;
-    }
+    .analysis-block { margin-bottom: 15px; }
+    .analysis-block:last-child { margin-bottom: 0; }
 
     .analysis-label {
       font-size: 11px;
@@ -923,16 +1034,10 @@
       letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--ink-muted);
-      margin-bottom: 6px;
+      margin-bottom: 5px;
     }
 
-    .meaning-zh {
-      font-size: 15.5px;
-      line-height: 1.6;
-      color: var(--ink-primary);
-      font-weight: 500;
-      margin: 0;
-    }
+    .meaning-zh { font-size: 15.5px; line-height: 1.6; color: var(--ink-primary); font-weight: 500; margin: 0; }
 
     .mnemonic-box {
       background: var(--bg-paper);
@@ -944,11 +1049,7 @@
       border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
     }
 
-    .tag-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-    }
+    .tag-list { display: flex; flex-wrap: wrap; gap: 6px; }
 
     .syn-tag {
       font-family: var(--font-serif);
@@ -959,14 +1060,7 @@
       border-radius: 3px;
     }
 
-    .colloc-list {
-      margin: 0;
-      padding-left: 16px;
-      font-family: var(--font-serif);
-      font-size: 14px;
-      line-height: 1.7;
-      color: var(--ink-secondary);
-    }
+    .colloc-list { margin: 0; padding-left: 16px; font-family: var(--font-serif); font-size: 14px; line-height: 1.7; color: var(--ink-secondary); }
 
     .context-sentence {
       font-family: var(--font-serif);
@@ -987,51 +1081,27 @@
       font-weight: 700;
     }
 
-    .api-def-list {
-      margin: 0;
-      padding-left: 18px;
-      font-family: var(--font-serif);
-      font-size: 14px;
-      line-height: 1.6;
-      color: var(--ink-primary);
-    }
+    .api-def-list { margin: 0; padding-left: 18px; font-family: var(--font-serif); font-size: 13.5px; line-height: 1.6; color: var(--ink-primary); }
+    .api-def-list li { margin-bottom: 7px; }
+    .api-example { display: block; margin-top: 3px; font-style: italic; color: var(--ink-muted); font-size: 12.5px; }
 
-    .api-def-list li {
-      margin-bottom: 8px;
-    }
-
-    .api-example {
-      display: block;
-      margin-top: 3px;
-      font-style: italic;
-      color: var(--ink-muted);
-      font-size: 13px;
-    }
-
-    .loading-state {
-      padding: 28px 12px;
-      text-align: center;
-      color: var(--ink-muted);
-      font-size: 13.5px;
-    }
+    .loading-state { padding: 24px 12px; text-align: center; color: var(--ink-muted); font-size: 13px; }
 
     .spinner {
-      width: 22px;
-      height: 22px;
+      width: 20px;
+      height: 20px;
       border: 2px solid var(--rule-light);
       border-top-color: var(--accent-red);
       border-radius: 50%;
       animation: spin 0.7s linear infinite;
-      margin: 0 auto 10px;
+      margin: 0 auto 8px;
     }
 
-    @keyframes spin {
-      to { transform: rotate(360deg); }
-    }
+    @keyframes spin { to { transform: rotate(360deg); } }
 
     .back-to-overview-btn {
-      margin-top: 18px;
-      padding-top: 14px;
+      margin-top: 16px;
+      padding-top: 12px;
       border-top: 1px solid var(--rule-light);
       display: flex;
       justify-content: space-between;
@@ -1059,8 +1129,8 @@
     .seg-btn {
       border: none;
       background: transparent;
-      padding: 5px 11px;
-      font-size: 12.5px;
+      padding: 5px 10px;
+      font-size: 12px;
       font-weight: 500;
       color: var(--ink-muted);
       border-radius: 3px;
@@ -1087,17 +1157,9 @@
       margin-bottom: 12px;
     }
 
-    .wordbook-search:focus {
-      outline: none;
-      border-color: var(--accent-red);
-      background: var(--bg-surface);
-    }
+    .wordbook-search:focus { outline: none; border-color: var(--accent-red); background: var(--bg-surface); }
 
-    .wb-list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
+    .wb-list { display: flex; flex-direction: column; gap: 10px; }
 
     .wb-item {
       padding: 12px 14px;
@@ -1107,18 +1169,8 @@
       transition: border-color 0.14s ease, background-color 0.14s ease;
     }
 
-    .wb-item:hover {
-      border-color: var(--rule-medium);
-      background: var(--bg-surface);
-    }
-
-    .wb-item-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 4px;
-    }
+    .wb-item:hover { border-color: var(--rule-medium); background: var(--bg-surface); }
+    .wb-item-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 4px; }
 
     .wb-word-link {
       font-family: var(--font-serif);
@@ -1132,15 +1184,8 @@
       text-align: left;
     }
 
-    .wb-word-link:hover {
-      color: var(--accent-red);
-    }
-
-    .wb-item-actions {
-      display: flex;
-      align-items: center;
-      gap: 4px;
-    }
+    .wb-word-link:hover { color: var(--accent-red); }
+    .wb-item-actions { display: flex; align-items: center; gap: 4px; }
 
     .icon-btn {
       border: 1px solid transparent;
@@ -1153,32 +1198,11 @@
       transition: all 0.14s ease;
     }
 
-    .icon-btn:hover {
-      background: var(--bg-tint);
-      color: var(--ink-primary);
-    }
+    .icon-btn:hover { background: var(--bg-tint); color: var(--ink-primary); }
+    .icon-btn.is-danger:hover { background: var(--bg-active-word); color: var(--accent-red); }
 
-    .icon-btn.is-danger:hover {
-      background: var(--bg-active-word);
-      color: var(--accent-red);
-    }
-
-    .wb-meta {
-      font-size: 12px;
-      color: var(--ink-muted);
-      margin-bottom: 5px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .wb-meaning {
-      font-size: 13.5px;
-      color: var(--ink-secondary);
-      line-height: 1.55;
-      margin: 0;
-    }
+    .wb-meta { font-size: 12px; color: var(--ink-muted); margin-bottom: 5px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .wb-meaning { font-size: 13.5px; color: var(--ink-secondary); line-height: 1.55; margin: 0; }
 
     .mastered-pill {
       font-size: 10.5px;
@@ -1190,33 +1214,11 @@
     }
 
     /* Flashcard Mode */
-    .flashcard-meta-bar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      font-size: 12.5px;
-      color: var(--ink-muted);
-      margin-bottom: 10px;
-    }
+    .flashcard-meta-bar { display: flex; align-items: center; justify-content: space-between; font-size: 12.5px; color: var(--ink-muted); margin-bottom: 10px; }
+    .fc-progress-track { height: 4px; background: var(--bg-tint); border-radius: 99px; overflow: hidden; margin-bottom: 16px; }
+    .fc-progress-fill { height: 100%; background: var(--accent-red); transition: width 0.25s ease; }
 
-    .fc-progress-track {
-      height: 4px;
-      background: var(--bg-tint);
-      border-radius: 99px;
-      overflow: hidden;
-      margin-bottom: 16px;
-    }
-
-    .fc-progress-fill {
-      height: 100%;
-      background: var(--accent-red);
-      transition: width 0.25s ease;
-    }
-
-    .fc-scene {
-      perspective: 1000px;
-      margin-bottom: 16px;
-    }
+    .fc-scene { perspective: 1000px; margin-bottom: 16px; }
 
     .fc-card {
       position: relative;
@@ -1227,9 +1229,7 @@
       cursor: pointer;
     }
 
-    .fc-card.is-flipped {
-      transform: rotateY(180deg);
-    }
+    .fc-card.is-flipped { transform: rotateY(180deg); }
 
     .fc-face {
       position: absolute;
@@ -1245,55 +1245,14 @@
       justify-content: center;
     }
 
-    .fc-front {
-      align-items: center;
-      text-align: center;
-    }
+    .fc-front { align-items: center; text-align: center; }
+    .fc-back { transform: rotateY(180deg); justify-content: flex-start; overflow-y: auto; background: var(--bg-surface); }
+    .fc-front-word { font-family: var(--font-serif); font-size: 30px; font-weight: 700; color: var(--ink-primary); margin: 0 0 8px; }
+    .fc-front-ipa { font-family: var(--font-mono); font-size: 13px; color: var(--ink-muted); margin-bottom: 16px; }
+    .fc-flip-hint { position: absolute; bottom: 14px; font-size: 11.5px; color: var(--ink-muted); letter-spacing: 0.04em; }
+    .fc-controls { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 
-    .fc-back {
-      transform: rotateY(180deg);
-      justify-content: flex-start;
-      overflow-y: auto;
-      background: var(--bg-surface);
-    }
-
-    .fc-front-word {
-      font-family: var(--font-serif);
-      font-size: 30px;
-      font-weight: 700;
-      color: var(--ink-primary);
-      margin: 0 0 8px;
-    }
-
-    .fc-front-ipa {
-      font-family: var(--font-mono);
-      font-size: 13px;
-      color: var(--ink-muted);
-      margin-bottom: 16px;
-    }
-
-    .fc-flip-hint {
-      position: absolute;
-      bottom: 14px;
-      font-size: 11.5px;
-      color: var(--ink-muted);
-      letter-spacing: 0.04em;
-    }
-
-    .fc-controls {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-    }
-
-    .empty-box {
-      text-align: center;
-      padding: 36px 16px;
-      color: var(--ink-muted);
-      font-size: 13.5px;
-      line-height: 1.7;
-    }
+    .empty-box { text-align: center; padding: 36px 16px; color: var(--ink-muted); font-size: 13.5px; line-height: 1.7; }
 
     /* Custom Article Modal */
     .modal-backdrop {
@@ -1308,9 +1267,7 @@
       padding: 20px;
     }
 
-    .modal-backdrop.is-open {
-      display: flex;
-    }
+    .modal-backdrop.is-open { display: flex; }
 
     .modal-dialog {
       width: 100%;
@@ -1332,11 +1289,7 @@
       background: var(--bg-surface);
     }
 
-    .modal-title {
-      font-size: 16px;
-      font-weight: 700;
-      margin: 0;
-    }
+    .modal-title { font-size: 16px; font-weight: 700; margin: 0; }
 
     .modal-close {
       border: none;
@@ -1349,35 +1302,12 @@
       border-radius: 4px;
     }
 
-    .modal-close:hover {
-      background: var(--bg-tint);
-      color: var(--ink-primary);
-    }
+    .modal-close:hover { background: var(--bg-tint); color: var(--ink-primary); }
 
-    .modal-body {
-      padding: 20px 24px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .form-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-    }
-
-    .form-group {
-      display: flex;
-      flex-direction: column;
-      gap: 5px;
-    }
-
-    .form-label {
-      font-size: 12.5px;
-      font-weight: 600;
-      color: var(--ink-secondary);
-    }
+    .modal-body { padding: 20px 24px; display: flex; flex-direction: column; gap: 14px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .form-group { display: flex; flex-direction: column; gap: 5px; }
+    .form-label { font-size: 12.5px; font-weight: 600; color: var(--ink-secondary); }
 
     .form-input, .form-textarea {
       width: 100%;
@@ -1391,18 +1321,8 @@
       transition: border-color 0.15s ease;
     }
 
-    .form-textarea {
-      font-family: var(--font-serif);
-      line-height: 1.65;
-      min-height: 180px;
-      resize: vertical;
-    }
-
-    .form-input:focus, .form-textarea:focus {
-      outline: none;
-      border-color: var(--accent-red);
-      box-shadow: 0 0 0 3px var(--accent-red-wash);
-    }
+    .form-textarea { font-family: var(--font-serif); line-height: 1.65; min-height: 180px; resize: vertical; }
+    .form-input:focus, .form-textarea:focus { outline: none; border-color: var(--accent-red); box-shadow: 0 0 0 3px var(--accent-red-wash); }
 
     .modal-footer {
       padding: 14px 24px;
@@ -1413,7 +1333,6 @@
       background: var(--bg-surface);
     }
 
-    /* Toast notification */
     .toast {
       position: fixed;
       bottom: 24px;
@@ -1431,12 +1350,8 @@
       box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
     }
 
-    .toast.is-visible {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
-    }
+    .toast.is-visible { opacity: 1; transform: translateX(-50%) translateY(0); }
 
-    /* Mobile Workbench Floating Trigger */
     .mobile-fab {
       display: none;
       position: fixed;
@@ -1456,11 +1371,8 @@
       gap: 8px;
     }
 
-    .mobile-sheet-close {
-      display: none;
-    }
+    .mobile-sheet-close { display: none; }
 
-    /* Error banner (e.g. file:// fetch block) */
     .error-banner {
       background: var(--bg-surface);
       border: 1px solid var(--rule-medium);
@@ -1481,36 +1393,16 @@
       color: var(--ink-primary);
     }
 
-    /* Responsive Breakpoints */
     @media (max-width: 980px) {
-      .masthead-inner {
-        padding: 10px 16px;
-      }
+      .masthead-inner { padding: 10px 16px; }
+      .workspace { grid-template-columns: 1fr; padding: 22px 16px 90px; gap: 28px; }
+      .archive-select-wrap { max-width: 100%; order: 3; }
+      .workbench-col { position: static; }
+      .workbench-card { max-height: none; }
+      .mobile-fab { display: inline-flex; }
+      .para-block { margin: 0 -6px 10px; padding: 8px 8px; }
+      .para-analyze-btn { opacity: 0.9; }
 
-      .workspace {
-        grid-template-columns: 1fr;
-        padding: 22px 16px 90px;
-        gap: 28px;
-      }
-
-      .archive-select-wrap {
-        max-width: 100%;
-        order: 3;
-      }
-
-      .workbench-col {
-        position: static;
-      }
-
-      .workbench-card {
-        max-height: none;
-      }
-
-      .mobile-fab {
-        display: inline-flex;
-      }
-
-      /* On mobile, allow quick bottom-sheet overlay when tapping a word */
       .workbench-col.is-mobile-sheet {
         position: fixed;
         inset: auto 0 0 0;
@@ -1537,9 +1429,7 @@
         color: var(--ink-muted);
       }
 
-      .form-row {
-        grid-template-columns: 1fr;
-      }
+      .form-row { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -1582,7 +1472,7 @@
       </div>
     </article>
 
-    <!-- Right Column: Sticky Word & Wordbook Workbench -->
+    <!-- Right Column: Sticky 3-Tab Workbench -->
     <aside class="workbench-col" id="workbenchCol" aria-label="精读工作台">
       <div class="workbench-card">
         <div class="mobile-sheet-close" id="mobileSheetHeader">
@@ -1594,9 +1484,19 @@
           <button
             type="button"
             class="tab-btn is-active"
-            id="tabBtnWord"
+            id="tabBtnPara"
             role="tab"
             aria-selected="true"
+            aria-controls="panelPara"
+          >
+            <span>段落精析</span>
+          </button>
+          <button
+            type="button"
+            class="tab-btn"
+            id="tabBtnWord"
+            role="tab"
+            aria-selected="false"
             aria-controls="panelWord"
           >
             <span>单词精讲</span>
@@ -1609,27 +1509,29 @@
             aria-selected="false"
             aria-controls="panelWordbook"
           >
-            <span>我的生词本</span>
+            <span>生词本</span>
             <span class="tab-count" id="wordbookCount">0</span>
           </button>
         </div>
 
-        <!-- Tab 1: Word Analysis -->
-        <section id="panelWord" class="workbench-panel" role="tabpanel" aria-labelledby="tabBtnWord">
-          <!-- Dynamically rendered -->
-        </section>
+        <!-- Tab 1: Paragraph Translation & Long-Sentence Breakdown -->
+        <section id="panelPara" class="workbench-panel" role="tabpanel" aria-labelledby="tabBtnPara"></section>
 
-        <!-- Tab 2: My Wordbook -->
-        <section id="panelWordbook" class="workbench-panel is-hidden" role="tabpanel" aria-labelledby="tabBtnWordbook">
-          <!-- Dynamically rendered -->
-        </section>
+        <!-- Tab 2: Word Analysis -->
+        <section id="panelWord" class="workbench-panel is-hidden" role="tabpanel" aria-labelledby="tabBtnWord"></section>
+
+        <!-- Tab 3: My Wordbook -->
+        <section id="panelWordbook" class="workbench-panel is-hidden" role="tabpanel" aria-labelledby="tabBtnWordbook"></section>
       </div>
     </aside>
   </main>
 
+  <!-- Floating Word Translation Popover -->
+  <div class="word-popover" id="wordPopover" role="dialog" aria-label="单词翻译小窗"></div>
+
   <!-- Mobile Floating Button -->
   <button type="button" class="mobile-fab" id="mobileFabBtn">
-    <span>工作台 / 生词本</span>
+    <span>段落 / 单词 / 生词本</span>
     <span class="tab-count" id="mobileFabCount">0</span>
   </button>
 
@@ -1661,7 +1563,7 @@
             <input type="text" id="customSummary" class="form-input" placeholder="一句话概括文章核心主旨…" />
           </div>
           <div class="form-group">
-            <label class="form-label" for="customBody">英文正文 *（空行分段，导入后支持逐词点击查词与生词本收藏）</label>
+            <label class="form-label" for="customBody">英文正文 *（空行分段，导入后支持逐词弹窗翻译、逐段翻译与生词本收藏）</label>
             <textarea id="customBody" class="form-textarea" placeholder="在此粘贴英文外刊正文……" required></textarea>
           </div>
         </div>
@@ -1686,17 +1588,20 @@
       };
       const MAX_ARCHIVES = 60;
 
-      // Application State
       const state = {
         archiveArticles: [],
         customArticles: [],
         allArticles: [],
         currentArticle: null,
-        vocabIndex: new Map(), // lowercase word/form -> vocab entry
+        vocabIndex: new Map(),
         selectedWord: null,
         selectedWordData: null,
         selectedSentence: '',
-        activeTab: 'word', // 'word' | 'wordbook'
+        popoverAnchorEl: null,
+        selectedParaIndex: 0,
+        paraViewMode: 'single', // 'single' | 'all'
+        paraTransCache: new Map(), // `${articleId}_${pIdx}` -> zh translation
+        activeTab: 'para', // 'para' | 'word' | 'wordbook'
         wordbook: [],
         wordbookView: 'list', // 'list' | 'flashcard'
         wordbookQuery: '',
@@ -1712,19 +1617,21 @@
         voices: []
       };
 
-      // DOM References
       const els = {
         articleSelect: document.getElementById('articleSelect'),
         headerSectionTag: document.getElementById('headerSectionTag'),
         openCustomModalBtn: document.getElementById('openCustomModalBtn'),
         readingPane: document.getElementById('readingPane'),
         workbenchCol: document.getElementById('workbenchCol'),
+        tabBtnPara: document.getElementById('tabBtnPara'),
         tabBtnWord: document.getElementById('tabBtnWord'),
         tabBtnWordbook: document.getElementById('tabBtnWordbook'),
         wordbookCount: document.getElementById('wordbookCount'),
         mobileFabCount: document.getElementById('mobileFabCount'),
+        panelPara: document.getElementById('panelPara'),
         panelWord: document.getElementById('panelWord'),
         panelWordbook: document.getElementById('panelWordbook'),
+        wordPopover: document.getElementById('wordPopover'),
         mobileFabBtn: document.getElementById('mobileFabBtn'),
         closeMobileSheetBtn: document.getElementById('closeMobileSheetBtn'),
         customModal: document.getElementById('customModal'),
@@ -1739,7 +1646,7 @@
         toast: document.getElementById('toast')
       };
 
-      // Utility Helpers
+      // Utilities
       function escapeHtml(str) {
         return String(str ?? '')
           .replace(/&/g, '&amp;')
@@ -1754,16 +1661,11 @@
         els.toast.textContent = msg;
         els.toast.classList.add('is-visible');
         clearTimeout(toastTimer);
-        toastTimer = setTimeout(() => {
-          els.toast.classList.remove('is-visible');
-        }, 2400);
+        toastTimer = setTimeout(() => els.toast.classList.remove('is-visible'), 2400);
       }
 
       function normalizeWord(raw) {
-        return String(raw || '')
-          .trim()
-          .replace(/^[^A-Za-z]+|[^A-Za-z]+$/g, '')
-          .toLowerCase();
+        return String(raw || '').trim().replace(/^[^A-Za-z]+|[^A-Za-z]+$/g, '').toLowerCase();
       }
 
       function countWords(paragraphs) {
@@ -1772,11 +1674,10 @@
         return matches ? matches.length : 0;
       }
 
-      // LocalStorage Persistence
+      // LocalStorage
       function loadWordbook() {
         try {
-          const raw = localStorage.getItem(STORAGE_KEYS.WORDBOOK);
-          const parsed = raw ? JSON.parse(raw) : [];
+          const parsed = JSON.parse(localStorage.getItem(STORAGE_KEYS.WORDBOOK) || '[]');
           state.wordbook = Array.isArray(parsed) ? parsed : [];
         } catch {
           state.wordbook = [];
@@ -1794,8 +1695,7 @@
 
       function loadCustomArticles() {
         try {
-          const raw = localStorage.getItem(STORAGE_KEYS.CUSTOM_ARTICLES);
-          const parsed = raw ? JSON.parse(raw) : [];
+          const parsed = JSON.parse(localStorage.getItem(STORAGE_KEYS.CUSTOM_ARTICLES) || '[]');
           state.customArticles = Array.isArray(parsed) ? parsed : [];
         } catch {
           state.customArticles = [];
@@ -1806,7 +1706,7 @@
         try {
           localStorage.setItem(STORAGE_KEYS.CUSTOM_ARTICLES, JSON.stringify(state.customArticles));
         } catch {
-          // ignore storage quota
+          // ignore
         }
       }
 
@@ -1821,12 +1721,10 @@
         els.mobileFabCount.textContent = n;
       }
 
-      // Speech Synthesis (UK / US)
+      // Speech Synthesis
       function initVoices() {
         if (!('speechSynthesis' in window)) return;
-        const load = () => {
-          state.voices = window.speechSynthesis.getVoices() || [];
-        };
+        const load = () => { state.voices = window.speechSynthesis.getVoices() || []; };
         load();
         window.speechSynthesis.onvoiceschanged = load;
       }
@@ -1841,7 +1739,6 @@
           const utter = new SpeechSynthesisUtterance(word);
           utter.lang = accent;
           utter.rate = 0.92;
-
           const voices = state.voices.length ? state.voices : window.speechSynthesis.getVoices();
           const exact = voices.find((v) => v.lang && v.lang.toLowerCase() === accent.toLowerCase());
           const prefix = voices.find((v) => v.lang && v.lang.toLowerCase().startsWith(accent.slice(0, 2).toLowerCase()));
@@ -1860,7 +1757,44 @@
         }
       }
 
-      // Build fast 0ms lookup index for current article's IELTS vocabulary
+      // Free Keyless EN -> ZH Translation Helper (Google gtx -> MyMemory fallback)
+      async function translateEnToZh(text) {
+        const q = String(text || '').trim();
+        if (!q) return '';
+
+        try {
+          const res = await fetch(
+            `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=zh-CN&dt=t&q=${encodeURIComponent(q)}`
+          );
+          if (res.ok) {
+            const data = await res.json();
+            if (Array.isArray(data) && Array.isArray(data[0])) {
+              const joined = data[0].map((seg) => seg[0] || '').join('').trim();
+              if (joined) return joined;
+            }
+          }
+        } catch {
+          // fall through to MyMemory
+        }
+
+        try {
+          const res2 = await fetch(
+            `https://api.mymemory.translated.net/get?q=${encodeURIComponent(q)}&langpair=en|zh-CN`
+          );
+          if (res2.ok) {
+            const data2 = await res2.json();
+            const translated = data2?.responseData?.translatedText;
+            if (translated && translated.toLowerCase() !== q.toLowerCase()) {
+              return translated.trim();
+            }
+          }
+        } catch {
+          // ignore
+        }
+        return '';
+      }
+
+      // Pre-generated Vocabulary Index
       function buildVocabIndex(article) {
         const index = new Map();
         const vocab = article && article.vocabulary ? article.vocabulary : {};
@@ -1871,9 +1805,7 @@
           if (entry.word) index.set(entry.word.toLowerCase(), record);
           if (entry.lemma) index.set(entry.lemma.toLowerCase(), record);
           if (Array.isArray(entry.forms)) {
-            entry.forms.forEach((f) => {
-              if (f) index.set(String(f).toLowerCase(), record);
-            });
+            entry.forms.forEach((f) => { if (f) index.set(String(f).toLowerCase(), record); });
           }
         });
         state.vocabIndex = index;
@@ -1883,19 +1815,15 @@
         const clean = normalizeWord(token);
         if (!clean) return null;
         if (state.vocabIndex.has(clean)) return state.vocabIndex.get(clean);
-        // Handle hyphenated words like "higher-resolution"
         if (clean.includes('-')) {
-          const parts = clean.split('-');
-          for (const part of parts) {
+          for (const part of clean.split('-')) {
             if (state.vocabIndex.has(part)) return state.vocabIndex.get(part);
           }
         }
         return null;
       }
 
-      // Tokenize paragraph into clickable English words while preserving punctuation
       function tokenizeParagraph(paragraph, pIdx) {
-        // Match English words (including hyphenated compounds), keeping everything else intact
         const regex = /([A-Za-z]+(?:-[A-Za-z]+)*)/g;
         let result = '';
         let lastIndex = 0;
@@ -1939,12 +1867,15 @@
         return escaped.replace(re, '<mark>$1</mark>');
       }
 
+      function getParaAnalysis(article, pIdx) {
+        if (!article) return null;
+        const list = Array.isArray(article.paragraphAnalyses) ? article.paragraphAnalyses : [];
+        return list.find((item) => item.index === pIdx) || list[pIdx] || null;
+      }
+
       // Render Archive Dropdown
       function renderArticleSelector() {
-        const merged = [
-          ...state.customArticles,
-          ...state.archiveArticles
-        ];
+        const merged = [...state.customArticles, ...state.archiveArticles];
         state.allArticles = merged;
 
         els.articleSelect.innerHTML = merged
@@ -1959,10 +1890,12 @@
 
       // Render Left Reading Pane
       function renderArticle(article) {
+        closePopover();
         state.currentArticle = article;
         state.selectedWord = null;
         state.selectedWordData = null;
         state.selectedSentence = '';
+        state.selectedParaIndex = 0;
         state.quizOpen = false;
         state.quizAnswers = {};
         state.quizGraded = false;
@@ -1988,7 +1921,22 @@
           : '';
 
         const paragraphsHtml = (article.paragraphs || [])
-          .map((p, idx) => `<p>${tokenizeParagraph(p, idx)}</p>`)
+          .map((p, idx) => {
+            const analysis = getParaAnalysis(article, idx);
+            const hasGrammar = Boolean(analysis && analysis.grammar);
+            const selectedCls = idx === state.selectedParaIndex ? 'is-selected-para' : '';
+            return `
+              <div class="para-block ${selectedCls}" data-para-block="${idx}">
+                <div class="para-header-bar">
+                  <button type="button" class="para-analyze-btn" data-select-para="${idx}" title="在右侧查看本段中文精译与长难句解析">
+                    ${hasGrammar ? '<span class="para-grammar-dot" title="含长难句语法拆解"></span>' : ''}
+                    <span>¶${idx + 1} ${hasGrammar ? '精译 · 长难句' : '段落精译'}</span>
+                  </button>
+                </div>
+                <p>${tokenizeParagraph(p, idx)}</p>
+              </div>
+            `;
+          })
           .join('');
 
         const quizzes = Array.isArray(article.quizzes) ? article.quizzes : [];
@@ -2032,9 +1980,8 @@
           <div class="article-byline">
             <span>${article.author ? `By ${escapeHtml(article.author)}` : 'Intensive Reading Edition'}</span>
             <span class="reading-hint">
-              ${vocabCount > 0
-                ? `<span class="hint-underline-sample">淡下划线</span> 为本篇 ${vocabCount} 个雅思核心词，正文任意单词均可点击查词`
-                : `点击正文任意英文单词即可实时查词与收藏`}
+              点击任意单词弹出翻译小窗 · 点击段落右上角 <strong>¶ 精译</strong> 在右侧看长难句拆解
+              ${vocabCount > 0 ? ` · <span class="hint-underline-sample">淡下划线</span> 为 ${vocabCount} 个雅思核心词` : ''}
             </span>
           </div>
 
@@ -2048,9 +1995,171 @@
         `;
 
         bindReadingPaneEvents();
+        renderParaPanel();
         renderWordPanel();
       }
 
+      function selectParagraph(pIdx, focusRightTab = true) {
+        const total = state.currentArticle?.paragraphs?.length || 0;
+        if (total === 0) return;
+        state.selectedParaIndex = Math.max(0, Math.min(total - 1, pIdx));
+
+        document.querySelectorAll('.para-block').forEach((el) => {
+          el.classList.toggle('is-selected-para', Number(el.dataset.paraBlock) === state.selectedParaIndex);
+        });
+
+        if (focusRightTab) {
+          switchTab('para');
+          if (window.innerWidth <= 980) {
+            els.workbenchCol.classList.add('is-mobile-sheet');
+          }
+        } else {
+          renderParaPanel();
+        }
+      }
+
+      // Render Tab 1: Paragraph Translation & Long-Sentence Breakdown
+      function renderParaPanel() {
+        const article = state.currentArticle;
+        if (!article || !article.paragraphs?.length) {
+          els.panelPara.innerHTML = `<div class="empty-box">暂无段落内容。</div>`;
+          return;
+        }
+
+        const total = article.paragraphs.length;
+        const pIdx = state.selectedParaIndex;
+
+        const toolbarHtml = `
+          <div class="para-panel-toolbar">
+            <div class="segmented" role="group" aria-label="段落精析视图">
+              <button type="button" class="seg-btn ${state.paraViewMode === 'single' ? 'is-active' : ''}" id="paraModeSingleBtn">当前段落 (¶${pIdx + 1})</button>
+              <button type="button" class="seg-btn ${state.paraViewMode === 'all' ? 'is-active' : ''}" id="paraModeAllBtn">全文逐段 (${total})</button>
+            </div>
+            ${state.paraViewMode === 'single' ? `
+              <div class="para-nav-btns">
+                <button type="button" class="btn btn-sm" id="paraPrevBtn" ${pIdx <= 0 ? 'disabled' : ''}>← 上段</button>
+                <button type="button" class="btn btn-sm" id="paraNextBtn" ${pIdx >= total - 1 ? 'disabled' : ''}>下段 →</button>
+              </div>
+            ` : ''}
+          </div>
+        `;
+
+        if (state.paraViewMode === 'single') {
+          const cardHtml = renderSingleParaCard(article, pIdx, true);
+          els.panelPara.innerHTML = `${toolbarHtml}${cardHtml}`;
+        } else {
+          const allCardsHtml = article.paragraphs
+            .map((_, idx) => renderSingleParaCard(article, idx, idx === pIdx))
+            .join('');
+          els.panelPara.innerHTML = `${toolbarHtml}${allCardsHtml}`;
+        }
+
+        bindParaPanelEvents();
+      }
+
+      function renderSingleParaCard(article, idx, isCurrent) {
+        const enText = article.paragraphs[idx] || '';
+        const analysis = getParaAnalysis(article, idx);
+        const cacheKey = `${article.id}_${idx}`;
+        const cachedZh = state.paraTransCache.get(cacheKey);
+        const zhText = (analysis && analysis.translationZh) || cachedZh || '';
+
+        const zhBlock = zhText
+          ? `<p class="para-zh-text">${escapeHtml(zhText)}</p>`
+          : `
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;padding:6px 0;">
+              <span style="font-size:13px;color:var(--ink-muted);">自定义文章暂无预生成精译</span>
+              <button type="button" class="btn btn-sm btn-primary" data-translate-para="${idx}">一键翻译本段</button>
+            </div>
+          `;
+
+        const grammarBlock = analysis && analysis.grammar
+          ? `
+            <div class="grammar-box">
+              <div class="grammar-box-title">长难句语法拆解 · IELTS Syntax</div>
+              <p class="grammar-sentence">“${escapeHtml(analysis.grammar.sentence)}”</p>
+              <p class="grammar-breakdown">${escapeHtml(analysis.grammar.breakdown)}</p>
+            </div>
+          `
+          : '';
+
+        return `
+          <div class="para-card ${isCurrent ? 'is-current' : ''}" data-para-card="${idx}">
+            <div class="para-card-head">
+              <span class="para-num-badge">段落 ¶${idx + 1}</span>
+              ${state.paraViewMode === 'all' ? `<button type="button" class="btn btn-sm btn-ghost" data-jump-para="${idx}">定位原文 ↗</button>` : ''}
+            </div>
+            <p class="para-source-quote">${escapeHtml(enText)}</p>
+            <div class="analysis-label">中文精译</div>
+            ${zhBlock}
+            ${grammarBlock}
+          </div>
+        `;
+      }
+
+      function bindParaPanelEvents() {
+        const singleBtn = document.getElementById('paraModeSingleBtn');
+        const allBtn = document.getElementById('paraModeAllBtn');
+        const prevBtn = document.getElementById('paraPrevBtn');
+        const nextBtn = document.getElementById('paraNextBtn');
+
+        if (singleBtn) {
+          singleBtn.addEventListener('click', () => {
+            state.paraViewMode = 'single';
+            renderParaPanel();
+          });
+        }
+        if (allBtn) {
+          allBtn.addEventListener('click', () => {
+            state.paraViewMode = 'all';
+            renderParaPanel();
+          });
+        }
+        if (prevBtn) {
+          prevBtn.addEventListener('click', () => {
+            selectParagraph(state.selectedParaIndex - 1, false);
+            const block = document.querySelector(`[data-para-block="${state.selectedParaIndex}"]`);
+            if (block) block.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          });
+        }
+        if (nextBtn) {
+          nextBtn.addEventListener('click', () => {
+            selectParagraph(state.selectedParaIndex + 1, false);
+            const block = document.querySelector(`[data-para-block="${state.selectedParaIndex}"]`);
+            if (block) block.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          });
+        }
+
+        els.panelPara.querySelectorAll('[data-jump-para]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const idx = Number(btn.dataset.jumpPara);
+            selectParagraph(idx, false);
+            const block = document.querySelector(`[data-para-block="${idx}"]`);
+            if (block) block.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          });
+        });
+
+        els.panelPara.querySelectorAll('[data-translate-para]').forEach((btn) => {
+          btn.addEventListener('click', async () => {
+            const idx = Number(btn.dataset.translatePara);
+            const enText = state.currentArticle?.paragraphs?.[idx];
+            if (!enText) return;
+            btn.disabled = true;
+            btn.textContent = '翻译中…';
+            const zh = await translateEnToZh(enText);
+            if (zh) {
+              state.paraTransCache.set(`${state.currentArticle.id}_${idx}`, zh);
+              renderParaPanel();
+            } else {
+              btn.disabled = false;
+              btn.textContent = '重试翻译';
+              showToast('翻译服务暂时不可用，请稍后重试');
+            }
+          });
+        });
+      }
+
+      // Quiz Rendering & Events
       function renderQuizItemsHtml(quizzes) {
         const itemsHtml = quizzes
           .map((q, qIdx) => {
@@ -2117,6 +2226,12 @@
         const bodyEl = document.getElementById('articleBody');
         if (bodyEl) {
           bodyEl.addEventListener('click', (e) => {
+            const paraBtn = e.target.closest('[data-select-para]');
+            if (paraBtn) {
+              closePopover();
+              selectParagraph(Number(paraBtn.dataset.selectPara), true);
+              return;
+            }
             const token = e.target.closest('.word-token');
             if (!token) return;
             handleWordClick(token);
@@ -2137,9 +2252,7 @@
             state.customArticles = state.customArticles.filter((a) => a.id !== state.currentArticle.id);
             saveCustomArticles();
             renderArticleSelector();
-            if (state.allArticles.length) {
-              renderArticle(state.allArticles[0]);
-            }
+            if (state.allArticles.length) renderArticle(state.allArticles[0]);
             showToast('已删除自定义文章');
           });
         }
@@ -2180,7 +2293,6 @@
           input.addEventListener('change', (e) => {
             const qIdx = Number(e.target.name.replace('quiz_q_', ''));
             state.quizAnswers[qIdx] = Number(e.target.value);
-            // Update selected class cleanly
             const item = e.target.closest('.quiz-item');
             item.querySelectorAll('.quiz-option').forEach((opt) => opt.classList.remove('is-selected'));
             e.target.closest('.quiz-option').classList.add('is-selected');
@@ -2215,7 +2327,119 @@
         }
       }
 
-      // Highlight word in article and open Word Workbench
+      // Floating Popover Positioning & Rendering
+      function positionPopover(anchorEl) {
+        if (!anchorEl || !els.wordPopover.classList.contains('is-open')) return;
+        const rect = anchorEl.getBoundingClientRect();
+        const popW = els.wordPopover.offsetWidth || 316;
+        const popH = els.wordPopover.offsetHeight || 200;
+        const pad = 12;
+
+        let left = rect.left + rect.width / 2 - popW / 2;
+        left = Math.max(pad, Math.min(window.innerWidth - popW - pad, left));
+
+        // Prefer below word; flip above if near bottom
+        let top = rect.bottom + 8;
+        if (top + popH > window.innerHeight - pad && rect.top - popH - 8 > pad) {
+          top = rect.top - popH - 8;
+        }
+        top = Math.max(pad, Math.min(window.innerHeight - popH - pad, top));
+
+        els.wordPopover.style.left = `${Math.round(left)}px`;
+        els.wordPopover.style.top = `${Math.round(top)}px`;
+      }
+
+      function closePopover() {
+        els.wordPopover.classList.remove('is-open');
+        state.popoverAnchorEl = null;
+      }
+
+      function renderPopover() {
+        if (!state.popoverAnchorEl || !state.selectedWordData) return;
+        const data = state.selectedWordData;
+        els.wordPopover.classList.add('is-open');
+
+        if (data.source === 'loading') {
+          els.wordPopover.innerHTML = `
+            <div class="pop-head">
+              <h3 class="pop-word">${escapeHtml(data.word)}</h3>
+              <button type="button" class="pop-close" id="popCloseBtn" aria-label="关闭">×</button>
+            </div>
+            <div style="display:flex;align-items:center;gap:8px;padding:10px 0;font-size:13px;color:var(--ink-muted);">
+              <span class="spinner" style="margin:0;width:16px;height:16px;"></span>
+              <span>正在翻译与查词…</span>
+            </div>
+          `;
+          document.getElementById('popCloseBtn')?.addEventListener('click', closePopover);
+          positionPopover(state.popoverAnchorEl);
+          return;
+        }
+
+        const saved = isWordSaved(data.word);
+        const ukIpa = data.phoneticUK || '';
+        const zh = data.meaningZh || '';
+        const en = data.meaningEn || '';
+
+        els.wordPopover.innerHTML = `
+          <div class="pop-head">
+            <h3 class="pop-word">${escapeHtml(data.word)}</h3>
+            <div class="pop-head-actions">
+              <button type="button" class="save-word-btn ${saved ? 'is-saved' : ''}" id="popSaveBtn" style="padding:3px 8px;font-size:11.5px;">
+                ${saved ? '★ 已收藏' : '☆ 收藏'}
+              </button>
+              <button type="button" class="pop-close" id="popCloseBtn" aria-label="关闭">×</button>
+            </div>
+          </div>
+
+          <div class="pop-meta">
+            <span class="source-pill ${data.source === 'ielts' ? 'is-ielts' : 'is-api'}">
+              ${data.source === 'ielts' ? '雅思核心词' : '即时翻译'}
+            </span>
+            ${data.pos ? `<span class="pos-pill">${escapeHtml(data.pos)}</span>` : ''}
+            ${ukIpa ? `<span class="phonetic-ipa">${escapeHtml(ukIpa)}</span>` : ''}
+          </div>
+
+          <div style="display:flex;gap:6px;margin-bottom:10px;">
+            <button type="button" class="speak-btn" data-pop-speak="${escapeHtml(data.word)}" data-accent="en-GB">🔊 英音</button>
+            <button type="button" class="speak-btn" data-pop-speak="${escapeHtml(data.word)}" data-accent="en-US">🔊 美音</button>
+          </div>
+
+          ${zh ? `<p class="pop-meaning-zh">${escapeHtml(zh)}</p>` : ''}
+          ${en && data.source !== 'ielts' ? `<p class="pop-meaning-en">${escapeHtml(en)}</p>` : ''}
+          ${!zh && !en && data.message ? `<p class="pop-meaning-en">${escapeHtml(data.message)}</p>` : ''}
+
+          ${data.mnemonic ? `<div class="pop-mnemonic"><strong>记忆：</strong>${escapeHtml(data.mnemonic)}</div>` : ''}
+
+          <div class="pop-footer">
+            <button type="button" class="pop-link-btn" id="popOpenRightBtn">右侧展开完整精讲 →</button>
+            <a
+              href="https://dictionary.cambridge.org/dictionary/english-chinese-simplified/${encodeURIComponent(data.word)}"
+              target="_blank"
+              rel="noopener noreferrer"
+              style="color:var(--ink-muted);text-decoration:none;"
+            >剑桥 ↗</a>
+          </div>
+        `;
+
+        document.getElementById('popCloseBtn')?.addEventListener('click', closePopover);
+        document.getElementById('popSaveBtn')?.addEventListener('click', () => {
+          toggleWordInWordbook(data);
+        });
+        document.getElementById('popOpenRightBtn')?.addEventListener('click', () => {
+          closePopover();
+          switchTab('word');
+          if (window.innerWidth <= 980) {
+            els.workbenchCol.classList.add('is-mobile-sheet');
+          }
+        });
+        els.wordPopover.querySelectorAll('[data-pop-speak]').forEach((btn) => {
+          btn.addEventListener('click', () => speakWord(btn.dataset.popSpeak, btn.dataset.accent, btn));
+        });
+
+        positionPopover(state.popoverAnchorEl);
+      }
+
+      // Word Click Handling (Popover + Right Panel Sync)
       function handleWordClick(tokenEl) {
         document.querySelectorAll('.word-token.is-active').forEach((el) => el.classList.remove('is-active'));
         tokenEl.classList.add('is-active');
@@ -2225,22 +2449,23 @@
         const paragraph = state.currentArticle?.paragraphs?.[pIdx] || '';
         const sentence = extractSentence(paragraph, rawWord);
 
-        inspectWord(rawWord, sentence);
+        // Also gently sync paragraph selection without hijacking tab
+        if (!Number.isNaN(pIdx) && pIdx !== state.selectedParaIndex) {
+          selectParagraph(pIdx, false);
+        }
+
+        state.popoverAnchorEl = tokenEl;
+        inspectWord(rawWord, sentence, { openPopover: true });
       }
 
-      async function inspectWord(rawWord, sentence = '') {
+      async function inspectWord(rawWord, sentence = '', options = { openPopover: false }) {
         const clean = normalizeWord(rawWord);
         if (!clean) return;
-
-        switchTab('word');
-        if (window.innerWidth <= 980) {
-          els.workbenchCol.classList.add('is-mobile-sheet');
-        }
 
         state.selectedWord = rawWord;
         state.selectedSentence = sentence;
 
-        // 1. 0ms pre-generated IELTS lookup
+        // 1. 0ms Pre-generated IELTS lookup
         const preHit = lookupPreGenerated(rawWord);
         if (preHit) {
           state.selectedWordData = {
@@ -2256,27 +2481,67 @@
             collocations: preHit.collocations || []
           };
           renderWordPanel();
+          if (options.openPopover) renderPopover();
+          else switchTab('word');
           return;
         }
 
-        // 2. Fallback to Free Dictionary API
+        // 2. Fallback: Free EN->ZH translation + Free Dictionary API
         state.selectedWordData = { source: 'loading', word: clean };
         renderWordPanel();
+        if (options.openPopover) renderPopover();
+        else switchTab('word');
 
-        const apiResult = await fetchDictionaryApi(clean);
-        // Guard against race condition if user clicked another word meanwhile
+        const apiResult = await fetchWordWithTranslation(clean);
         if (normalizeWord(state.selectedWord) !== clean) return;
 
         state.selectedWordData = apiResult;
         renderWordPanel();
+        if (options.openPopover && state.popoverAnchorEl) renderPopover();
       }
 
-      async function fetchDictionaryApi(word) {
+      async function fetchWordWithTranslation(word) {
         const key = word.toLowerCase();
         if (state.apiCache.has(key)) return state.apiCache.get(key);
 
+        const [zhTranslation, dictData] = await Promise.all([
+          translateEnToZh(key),
+          fetchDictionaryApiOnly(key)
+        ]);
+
+        let result;
+        if (dictData) {
+          result = {
+            ...dictData,
+            meaningZh: zhTranslation || ''
+          };
+        } else if (zhTranslation) {
+          result = {
+            source: 'api',
+            word: key,
+            clickedForm: word,
+            phoneticUK: '',
+            phoneticUS: '',
+            pos: '',
+            meaningZh: zhTranslation,
+            meaningEn: '',
+            meanings: [],
+            synonyms: []
+          };
+        } else {
+          result = {
+            source: 'error',
+            word: key,
+            message: '暂未查询到该词条的释义，请检查网络或点击剑桥词典查看。'
+          };
+        }
+
+        state.apiCache.set(key, result);
+        return result;
+      }
+
+      async function fetchDictionaryApiOnly(key) {
         const candidates = [key];
-        // Simple lemmatization fallbacks if inflected form is not directly indexed
         if (key.endsWith('ies') && key.length > 4) candidates.push(key.slice(0, -3) + 'y');
         if (key.endsWith('es') && key.length > 4) candidates.push(key.slice(0, -2));
         if (key.endsWith('s') && key.length > 3) candidates.push(key.slice(0, -1));
@@ -2306,13 +2571,12 @@
                 })),
                 synonyms: (m.synonyms || []).slice(0, 6)
               }));
-
               const allSyns = [...new Set(meanings.flatMap((m) => m.synonyms))].slice(0, 6);
               const firstDef = meanings[0]?.definitions[0]?.definition || '';
-              const parsed = {
+              return {
                 source: 'api',
                 word: entry.word || candidate,
-                clickedForm: word,
+                clickedForm: key,
                 phoneticUK: firstPhonetic,
                 phoneticUS: firstPhonetic,
                 pos: meanings.map((m) => m.partOfSpeech).filter(Boolean).join(' / '),
@@ -2320,29 +2584,15 @@
                 meanings,
                 synonyms: allSyns
               };
-              state.apiCache.set(key, parsed);
-              return parsed;
             }
           } catch {
-            // network error or CORS
-            return {
-              source: 'error',
-              word: key,
-              message: '网络连接异常，暂时无法请求 Free Dictionary API。'
-            };
+            return null;
           }
         }
-
-        const notFound = {
-          source: 'error',
-          word: key,
-          message: 'Free Dictionary API 暂未收录该词条（可能是专有名词或特殊缩写）。'
-        };
-        state.apiCache.set(key, notFound);
-        return notFound;
+        return null;
       }
 
-      // Render Tab 1: Word Analysis Panel
+      // Render Tab 2: Word Analysis Panel
       function renderWordPanel() {
         const data = state.selectedWordData;
 
@@ -2370,10 +2620,10 @@
           els.panelWord.innerHTML = `
             <div class="word-empty">
               <div class="word-empty-intro">
-                <strong>逐词精读指南</strong><br />
-                点击左侧正文中的任意英文单词，即可在此查看解析。<br />
-                • 带有<span style="border-bottom:1.5px dotted var(--accent-red);padding:0 2px;">淡下划线</span>的雅思核心词将 <strong>0 延迟</strong>展示预生成精讲（语境释义、词根记忆、同义替换与高频搭配）。<br />
-                • 其他单词将自动调用免密钥英英词典，同样支持英/美音朗读与生词本收藏。
+                <strong>逐词精讲 & 弹窗翻译</strong><br />
+                点击左侧任意英文单词，会在词旁弹出<strong>中文翻译小窗</strong>，并同步到此面板：<br />
+                • <span style="border-bottom:1.5px dotted var(--accent-red);padding:0 2px;">淡下划线</span>核心词 <strong>0 延迟</strong>呈现词根联想记忆、同义替换与高频搭配。<br />
+                • 其他任意单词自动获取中文翻译 + 英英释义 + 英/美音朗读。
               </div>
               ${chipsHtml}
             </div>
@@ -2385,7 +2635,6 @@
               const btn = e.target.closest('.vocab-chip');
               if (!btn) return;
               const targetWord = btn.dataset.chipWord;
-              // Try to find and highlight first matching token in article
               const pre = lookupPreGenerated(targetWord);
               const forms = pre && Array.isArray(pre.forms)
                 ? pre.forms.map((f) => f.toLowerCase())
@@ -2399,9 +2648,13 @@
 
               if (matchedToken) {
                 matchedToken.scrollIntoView({ behavior: 'smooth', block: 'center' });
-                handleWordClick(matchedToken);
+                document.querySelectorAll('.word-token.is-active').forEach((el) => el.classList.remove('is-active'));
+                matchedToken.classList.add('is-active');
+                const pIdx = Number(matchedToken.dataset.pidx);
+                const sentence = extractSentence(state.currentArticle?.paragraphs?.[pIdx] || '', matchedToken.dataset.word);
+                inspectWord(matchedToken.dataset.word, sentence, { openPopover: false });
               } else {
-                inspectWord(targetWord, '');
+                inspectWord(targetWord, '', { openPopover: false });
               }
             });
           }
@@ -2412,7 +2665,7 @@
           els.panelWord.innerHTML = `
             <div class="loading-state">
               <div class="spinner"></div>
-              正在查询 <strong>${escapeHtml(data.word)}</strong> 的英英释义…
+              正在获取 <strong>${escapeHtml(data.word)}</strong> 的中文翻译与词典释义…
             </div>
           `;
           return;
@@ -2424,9 +2677,7 @@
             <div class="word-card-header">
               <div>
                 <h2 class="word-headword">${escapeHtml(data.word)}</h2>
-                <div class="word-badges">
-                  <span class="source-pill is-api">未命中词库</span>
-                </div>
+                <div class="word-badges"><span class="source-pill is-api">未命中词库</span></div>
               </div>
             </div>
             <div class="phonetic-row">
@@ -2481,11 +2732,19 @@
             ` : ''}
           `;
         } else {
-          // Free Dictionary API view
+          const zhBlock = data.meaningZh
+            ? `
+              <div class="analysis-block">
+                <div class="analysis-label">中文翻译</div>
+                <p class="meaning-zh">${escapeHtml(data.meaningZh)}</p>
+              </div>
+            `
+            : '';
+
           const meaningsHtml = (data.meanings || [])
             .map((m) => `
               <div class="analysis-block">
-                <div class="analysis-label">${escapeHtml(m.partOfSpeech || 'Definition')}</div>
+                <div class="analysis-label">${escapeHtml(m.partOfSpeech || 'English Definition')}</div>
                 <ol class="api-def-list">
                   ${m.definitions.map((d) => `
                     <li>
@@ -2509,7 +2768,7 @@
             `
             : '';
 
-          bodyHtml = meaningsHtml + synHtml;
+          bodyHtml = zhBlock + meaningsHtml + synHtml;
         }
 
         const contextHtml = state.selectedSentence
@@ -2527,7 +2786,7 @@
               <h2 class="word-headword">${escapeHtml(data.word)}</h2>
               <div class="word-badges">
                 <span class="source-pill ${data.source === 'ielts' ? 'is-ielts' : 'is-api'}">
-                  ${data.source === 'ielts' ? '雅思核心词精讲' : 'Free Dictionary API'}
+                  ${data.source === 'ielts' ? '雅思核心词精讲' : '即时翻译 + 英英词典'}
                 </span>
                 ${data.pos ? `<span class="pos-pill">${escapeHtml(data.pos)}</span>` : ''}
                 ${formNote}
@@ -2568,26 +2827,20 @@
 
       function bindWordPanelEvents() {
         els.panelWord.querySelectorAll('.speak-btn').forEach((btn) => {
-          btn.addEventListener('click', () => {
-            speakWord(btn.dataset.speakWord, btn.dataset.accent, btn);
-          });
+          btn.addEventListener('click', () => speakWord(btn.dataset.speakWord, btn.dataset.accent, btn));
         });
 
-        const backBtn = document.getElementById('backToOverviewBtn');
-        if (backBtn) {
-          backBtn.addEventListener('click', () => {
-            state.selectedWord = null;
-            state.selectedWordData = null;
-            document.querySelectorAll('.word-token.is-active').forEach((el) => el.classList.remove('is-active'));
-            renderWordPanel();
-          });
-        }
+        document.getElementById('backToOverviewBtn')?.addEventListener('click', () => {
+          state.selectedWord = null;
+          state.selectedWordData = null;
+          closePopover();
+          document.querySelectorAll('.word-token.is-active').forEach((el) => el.classList.remove('is-active'));
+          renderWordPanel();
+        });
 
         const saveBtn = document.getElementById('toggleSaveWordBtn');
         if (saveBtn && state.selectedWordData) {
-          saveBtn.addEventListener('click', () => {
-            toggleWordInWordbook(state.selectedWordData);
-          });
+          saveBtn.addEventListener('click', () => toggleWordInWordbook(state.selectedWordData));
         }
       }
 
@@ -2621,9 +2874,8 @@
         saveWordbook();
         refreshSavedHighlightsInArticle();
         renderWordPanel();
-        if (state.activeTab === 'wordbook') {
-          renderWordbookPanel();
-        }
+        if (state.popoverAnchorEl) renderPopover();
+        if (state.activeTab === 'wordbook') renderWordbookPanel();
       }
 
       function refreshSavedHighlightsInArticle() {
@@ -2635,7 +2887,7 @@
         });
       }
 
-      // Render Tab 2: My Wordbook (List + Flashcards)
+      // Render Tab 3: Wordbook
       function renderWordbookPanel() {
         const total = state.wordbook.length;
         const toolbarHtml = `
@@ -2656,7 +2908,7 @@
             ${toolbarHtml}
             <div class="empty-box">
               生词本还是空的。<br />
-              点击左侧外刊正文中的任意单词，再点击右上角 <strong>☆ 收藏生词</strong>，即可永久保存在本地浏览器，并随时导出 CSV 或开启闪卡复习。
+              点击左侧外刊正文中的任意单词，在弹出的翻译小窗或右侧面板点击 <strong>☆ 收藏</strong>，即可永久保存在本地浏览器，并随时导出 CSV 或开启闪卡复习。
             </div>
           `;
           bindWordbookToolbarEvents();
@@ -2704,7 +2956,6 @@
             <div class="wb-list">${listHtml}</div>
           `;
         } else {
-          // Flashcard Mode
           const deck = getFlashcardDeck();
           if (deck.length === 0) {
             els.panelWordbook.innerHTML = `
@@ -2813,38 +3064,25 @@
       }
 
       function bindWordbookToolbarEvents() {
-        const listBtn = document.getElementById('wbViewListBtn');
-        const fcBtn = document.getElementById('wbViewFcBtn');
-        const exportBtn = document.getElementById('exportCsvBtn');
-        const clearBtn = document.getElementById('clearWordbookBtn');
-
-        if (listBtn) {
-          listBtn.addEventListener('click', () => {
-            state.wordbookView = 'list';
-            renderWordbookPanel();
-          });
-        }
-        if (fcBtn) {
-          fcBtn.addEventListener('click', () => {
-            state.wordbookView = 'flashcard';
-            state.fcFlipped = false;
-            renderWordbookPanel();
-          });
-        }
-        if (exportBtn) {
-          exportBtn.addEventListener('click', exportWordbookCsv);
-        }
-        if (clearBtn) {
-          clearBtn.addEventListener('click', () => {
-            if (!window.confirm(`确定要清空全部 ${state.wordbook.length} 个生词吗？此操作不可撤销。`)) return;
-            state.wordbook = [];
-            saveWordbook();
-            refreshSavedHighlightsInArticle();
-            renderWordPanel();
-            renderWordbookPanel();
-            showToast('生词本已清空');
-          });
-        }
+        document.getElementById('wbViewListBtn')?.addEventListener('click', () => {
+          state.wordbookView = 'list';
+          renderWordbookPanel();
+        });
+        document.getElementById('wbViewFcBtn')?.addEventListener('click', () => {
+          state.wordbookView = 'flashcard';
+          state.fcFlipped = false;
+          renderWordbookPanel();
+        });
+        document.getElementById('exportCsvBtn')?.addEventListener('click', exportWordbookCsv);
+        document.getElementById('clearWordbookBtn')?.addEventListener('click', () => {
+          if (!window.confirm(`确定要清空全部 ${state.wordbook.length} 个生词吗？此操作不可撤销。`)) return;
+          state.wordbook = [];
+          saveWordbook();
+          refreshSavedHighlightsInArticle();
+          renderWordPanel();
+          renderWordbookPanel();
+          showToast('生词本已清空');
+        });
       }
 
       function bindWordbookContentEvents() {
@@ -2853,7 +3091,6 @@
           searchInput.addEventListener('input', (e) => {
             state.wordbookQuery = e.target.value;
             renderWordbookPanel();
-            // restore focus & cursor
             const nextInput = document.getElementById('wbSearchInput');
             if (nextInput) {
               nextInput.focus();
@@ -2866,14 +3103,12 @@
           btn.addEventListener('click', () => {
             const w = btn.dataset.inspectWord;
             const savedItem = state.wordbook.find((x) => x.word === w);
-            inspectWord(w, savedItem?.sentence || '');
+            inspectWord(w, savedItem?.sentence || '', { openPopover: false });
           });
         });
 
         els.panelWordbook.querySelectorAll('[data-wb-speak]').forEach((btn) => {
-          btn.addEventListener('click', () => {
-            speakWord(btn.dataset.wbSpeak, btn.dataset.accent, btn);
-          });
+          btn.addEventListener('click', () => speakWord(btn.dataset.wbSpeak, btn.dataset.accent, btn));
         });
 
         els.panelWordbook.querySelectorAll('[data-wb-remove]').forEach((btn) => {
@@ -2888,7 +3123,6 @@
           });
         });
 
-        // Flashcard events
         const fcEl = document.getElementById('flashcardEl');
         if (fcEl) {
           fcEl.addEventListener('click', (e) => {
@@ -2912,72 +3146,50 @@
           });
         });
 
-        const prevBtn = document.getElementById('fcPrevBtn');
-        const nextBtn = document.getElementById('fcNextBtn');
-        const masterBtn = document.getElementById('fcToggleMasteredBtn');
-        const shuffleBtn = document.getElementById('fcShuffleBtn');
-        const hideChk = document.getElementById('fcHideMasteredChk');
-        const showAllBtn = document.getElementById('fcShowAllBtn');
-
-        if (prevBtn) {
-          prevBtn.addEventListener('click', () => {
-            state.fcIndex -= 1;
+        document.getElementById('fcPrevBtn')?.addEventListener('click', () => {
+          state.fcIndex -= 1;
+          state.fcFlipped = false;
+          renderWordbookPanel();
+        });
+        document.getElementById('fcNextBtn')?.addEventListener('click', () => {
+          state.fcIndex += 1;
+          state.fcFlipped = false;
+          renderWordbookPanel();
+        });
+        document.getElementById('fcToggleMasteredBtn')?.addEventListener('click', () => {
+          const deck = getFlashcardDeck();
+          const current = deck[state.fcIndex];
+          if (!current) return;
+          const target = state.wordbook.find((x) => x.word === current.word);
+          if (target) {
+            target.mastered = !target.mastered;
+            saveWordbook();
             state.fcFlipped = false;
             renderWordbookPanel();
-          });
-        }
-        if (nextBtn) {
-          nextBtn.addEventListener('click', () => {
-            state.fcIndex += 1;
-            state.fcFlipped = false;
-            renderWordbookPanel();
-          });
-        }
-        if (masterBtn) {
-          masterBtn.addEventListener('click', () => {
-            const deck = getFlashcardDeck();
-            const current = deck[state.fcIndex];
-            if (!current) return;
-            const target = state.wordbook.find((x) => x.word === current.word);
-            if (target) {
-              target.mastered = !target.mastered;
-              saveWordbook();
-              state.fcFlipped = false;
-              renderWordbookPanel();
-            }
-          });
-        }
-        if (shuffleBtn) {
-          shuffleBtn.addEventListener('click', () => {
-            state.fcShuffled = !state.fcShuffled;
-            if (state.fcShuffled) {
-              state.fcOrder = state.wordbook.map((x) => x.word).sort(() => Math.random() - 0.5);
-            } else {
-              state.fcOrder = [];
-            }
-            state.fcIndex = 0;
-            state.fcFlipped = false;
-            renderWordbookPanel();
-          });
-        }
-        if (hideChk) {
-          hideChk.addEventListener('change', (e) => {
-            state.fcHideMastered = e.target.checked;
-            state.fcIndex = 0;
-            state.fcFlipped = false;
-            renderWordbookPanel();
-          });
-        }
-        if (showAllBtn) {
-          showAllBtn.addEventListener('click', () => {
-            state.fcHideMastered = false;
-            state.fcIndex = 0;
-            renderWordbookPanel();
-          });
-        }
+          }
+        });
+        document.getElementById('fcShuffleBtn')?.addEventListener('click', () => {
+          state.fcShuffled = !state.fcShuffled;
+          state.fcOrder = state.fcShuffled ? state.wordbook.map((x) => x.word).sort(() => Math.random() - 0.5) : [];
+          state.fcIndex = 0;
+          state.fcFlipped = false;
+          renderWordbookPanel();
+        });
+        document.getElementById('fcHideMasteredChk')?.addEventListener('change', (e) => {
+          state.fcHideMastered = e.target.checked;
+          state.fcIndex = 0;
+          state.fcFlipped = false;
+          renderWordbookPanel();
+        });
+        document.getElementById('fcShowAllBtn')?.addEventListener('click', () => {
+          state.fcHideMastered = false;
+          state.fcIndex = 0;
+          state.fcFlipped = false;
+          renderWordbookPanel();
+        });
       }
 
-      // Export Wordbook to CSV (with UTF-8 BOM for Excel)
+      // Export Wordbook CSV
       function exportWordbookCsv() {
         if (!state.wordbook.length) return;
         const headers = ['单词', '英式音标', '词性', '释义', '记忆法', '同义替换', '高频搭配', '原句', '来源文章', '已掌握', '收藏时间'];
@@ -3010,24 +3222,30 @@
         showToast(`已导出 ${state.wordbook.length} 个生词到 CSV`);
       }
 
-      // Tabs & Mobile Sheet
+      // Tabs
       function switchTab(tab) {
         state.activeTab = tab;
-        const isWord = tab === 'word';
-        els.tabBtnWord.classList.toggle('is-active', isWord);
-        els.tabBtnWord.setAttribute('aria-selected', String(isWord));
-        els.tabBtnWordbook.classList.toggle('is-active', !isWord);
-        els.tabBtnWordbook.setAttribute('aria-selected', String(!isWord));
+        const map = {
+          para: [els.tabBtnPara, els.panelPara],
+          word: [els.tabBtnWord, els.panelWord],
+          wordbook: [els.tabBtnWordbook, els.panelWordbook]
+        };
 
-        els.panelWord.classList.toggle('is-hidden', !isWord);
-        els.panelWordbook.classList.toggle('is-hidden', isWord);
+        Object.entries(map).forEach(([key, [btn, panel]]) => {
+          const active = key === tab;
+          btn.classList.toggle('is-active', active);
+          btn.setAttribute('aria-selected', String(active));
+          panel.classList.toggle('is-hidden', !active);
+        });
 
-        if (!isWord) renderWordbookPanel();
-        else renderWordPanel();
+        if (tab === 'para') renderParaPanel();
+        else if (tab === 'word') renderWordPanel();
+        else renderWordbookPanel();
       }
 
       // Custom Article Modal
       function openCustomModal() {
+        closePopover();
         els.customModal.classList.add('is-open');
         els.customTitle.focus();
       }
@@ -3049,10 +3267,7 @@
           return;
         }
 
-        const paragraphs = rawBody
-          .split(/\n\s*\n|\n/)
-          .map((p) => p.trim())
-          .filter(Boolean);
+        const paragraphs = rawBody.split(/\n\s*\n|\n/).map((p) => p.trim()).filter(Boolean);
 
         const newArticle = {
           id: `custom-${Date.now()}`,
@@ -3065,6 +3280,7 @@
           standfirst: '',
           summaryZh,
           paragraphs,
+          paragraphAnalyses: [],
           vocabulary: {},
           quizzes: [],
           isCustom: true
@@ -3079,7 +3295,7 @@
         els.customArticleForm.reset();
         els.customSection.value = 'Custom';
         closeCustomModal();
-        showToast('自定义文章已导入，点击任意单词即可查词');
+        showToast('自定义文章已导入，点击任意单词可弹窗翻译');
       }
 
       // Load articles.json
@@ -3090,7 +3306,6 @@
           const payload = await res.json();
           const list = Array.isArray(payload) ? payload : (payload.articles || []);
 
-          // Sort descending by date and keep at most 60 archives
           state.archiveArticles = list
             .slice()
             .sort((a, b) => String(b.date || '').localeCompare(String(a.date || '')))
@@ -3102,7 +3317,7 @@
           } else {
             els.readingPane.innerHTML = `<div class="error-banner">暂无归档文章。您可以点击右上角 <strong>＋ 粘贴自定义文章</strong> 开始精读。</div>`;
           }
-        } catch (err) {
+        } catch {
           renderArticleSelector();
           if (state.customArticles.length > 0) {
             renderArticle(state.customArticles[0]);
@@ -3112,16 +3327,15 @@
           els.readingPane.innerHTML = `
             <div class="error-banner">
               <strong>无法读取 <code>./data/articles.json</code></strong><br />
-              如果您是直接双击打开本地 HTML 文件（<code>file://</code> 协议），浏览器出于安全限制会拦截本地 JSON 读取。<br />
-              请在项目根目录运行任意静态服务器后访问，例如：<br />
-              <code>python3 -m http.server 8000 -d public</code> 或 <code>npx serve public</code><br />
-              您也可以直接点击右上角 <strong>＋ 粘贴自定义文章</strong> 立即体验精读与生词本功能。
+              如果您是直接双击打开本地 HTML 文件（<code>file://</code> 协议），浏览器会拦截本地 JSON 读取。<br />
+              请通过静态服务器或 GitHub Pages 访问，或在项目根目录运行：<br />
+              <code>python3 -m http.server 8000 -d public</code>
             </div>
           `;
         }
       }
 
-      // Global Event Bindings
+      // Global Events
       function bindGlobalEvents() {
         els.articleSelect.addEventListener('change', (e) => {
           const found = state.allArticles.find((a) => a.id === e.target.value);
@@ -3131,6 +3345,7 @@
           }
         });
 
+        els.tabBtnPara.addEventListener('click', () => switchTab('para'));
         els.tabBtnWord.addEventListener('click', () => switchTab('word'));
         els.tabBtnWordbook.addEventListener('click', () => switchTab('wordbook'));
 
@@ -3140,14 +3355,37 @@
         els.customModal.addEventListener('click', (e) => {
           if (e.target === els.customModal) closeCustomModal();
         });
+
+        // Close floating word popover on outside click, Esc, or scroll
+        document.addEventListener('click', (e) => {
+          if (!els.wordPopover.classList.contains('is-open')) return;
+          if (e.target.closest('#wordPopover') || e.target.closest('.word-token')) return;
+          closePopover();
+        });
+
         document.addEventListener('keydown', (e) => {
-          if (e.key === 'Escape' && els.customModal.classList.contains('is-open')) {
-            closeCustomModal();
+          if (e.key === 'Escape') {
+            if (els.customModal.classList.contains('is-open')) closeCustomModal();
+            else if (els.wordPopover.classList.contains('is-open')) closePopover();
           }
         });
+
+        window.addEventListener('scroll', () => {
+          if (els.wordPopover.classList.contains('is-open') && state.popoverAnchorEl) {
+            positionPopover(state.popoverAnchorEl);
+          }
+        }, { passive: true });
+
+        window.addEventListener('resize', () => {
+          if (els.wordPopover.classList.contains('is-open') && state.popoverAnchorEl) {
+            positionPopover(state.popoverAnchorEl);
+          }
+        });
+
         els.customArticleForm.addEventListener('submit', handleCustomArticleSubmit);
 
         els.mobileFabBtn.addEventListener('click', () => {
+          closePopover();
           els.workbenchCol.classList.toggle('is-mobile-sheet');
         });
         els.closeMobileSheetBtn.addEventListener('click', () => {
@@ -3155,7 +3393,6 @@
         });
       }
 
-      // Bootstrap
       function init() {
         initVoices();
         loadWordbook();

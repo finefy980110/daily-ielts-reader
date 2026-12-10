@@ -35,6 +35,136 @@
         "However, the Met Office said the recent warm years indicated the current level of global heating was close to 1.5C, unless fossil fuels were quickly phased out.",
         "With 2026 expected to finish at 1.5C, and November being the first month on record in which the average world temperature was 2C above preindustrial era, Dunstone said the world would “certainly cross 1.5C by the end of this decade”."
       ],
+      "paragraphAnalyses": [
+        {
+          "index": 0,
+          "translationZh": "英国气象局表示，明年预计将成为有记录以来最热的一年，全球气温预计将比工业化前水平高出 1.7°C。",
+          "grammar": {
+            "sentence": "Next year is forecast to be the hottest on record, with global temperatures predicted to be 1.7C above preindustrial levels, the UK Met Office has said.",
+            "breakdown": "主干：Next year is forecast to be the hottest on record（被动语态 be forecast to do，常用于学术与新闻预测）。亮点结构：with + 名词 (global temperatures) + 过去分词短语 (predicted to be...) 构成 with 复合结构作伴随状语，极为适合雅思 Task 1 数据补充描写。"
+          }
+        },
+        {
+          "index": 1,
+          "translationZh": "负责英国气象局年度全球气温预测团队的亚当·斯凯夫教授称，2027 年“几乎肯定”会成为自 1850 年有观测记录以来最炎热的年份。",
+          "grammar": {
+            "sentence": "Prof Adam Scaife, who leads the team behind the Met Office's annual global temperature forecast, said 2027 was “virtually certain” to be the hottest year since records began in 1850.",
+            "breakdown": "主干：Prof Adam Scaife said (that) 2027 was virtually certain to be...；两个逗号之间为 who 引导的非限制性定语从句，交代说话人权威身份；since records began in 1850 为时间状语从句，是表达“有记录以来”的地道替代表达。"
+          }
+        },
+        {
+          "index": 2,
+          "translationZh": "2027 年的这一预测紧随一连串高温年份之后，其中包括 2024 年创纪录地比工业化前水平高出 1.55°C。",
+          "grammar": null
+        },
+        {
+          "index": 3,
+          "translationZh": "该预测基于全球气候模型的数值模拟。与日常天气预报不同，长期预测利用的是演变缓慢的气候影响因素，尤其是海洋温度和温室气体浓度。",
+          "grammar": {
+            "sentence": "Unlike day-to-day weather forecasts, the longer-range predictions use slowly evolving influences on the climate, particularly ocean temperatures and greenhouse gas concentrations.",
+            "breakdown": "Unlike... 介词短语置于句首形成对比；slowly evolving 为“副词 + 现在分词”作前置定语修饰 influences；particularly 后接同位列举，清晰界定核心变量，适合雅思阅读细节定位题。"
+          }
+        },
+        {
+          "index": 4,
+          "translationZh": "更高分辨率的气候模型以及卫星测量技术的改进，使英国气象局能够做出更加精准的预测。",
+          "grammar": null
+        },
+        {
+          "index": 5,
+          "translationZh": "由于 2026 年预计将以高于工业化前水平约 1.5°C 收官（尽管最终可能更高），目前尚不清楚 2026 年是否会打破最热年份纪录。如果预测成真，2027 年将成为全球平均气温连续第五年比工业化前水平至少高出 1.4°C。",
+          "grammar": {
+            "sentence": "As 2026 is expected to finish at about 1.5C above preindustrial levels, though it could end higher, it is not yet clear whether 2026 will break the record for hottest year.",
+            "breakdown": "复合长句：As 引导原因状语从句，中间插入 though 引导的让步状语从句；主句采用“it is not yet clear whether...”形式主语结构（whether 引导真正的主语从句）。下一句中 If forecasts hold（如果预测成立）是极地道的学术条件表达。"
+          }
+        },
+        {
+          "index": 6,
+          "translationZh": "主导此次预测的尼克·邓斯通博士表示，这凸显了气候变暖的惊人速度。",
+          "grammar": {
+            "sentence": "Dr Nick Dunstone, who led the forecast, said this highlighted the pace at which the climate was warming.",
+            "breakdown": "the pace at which... 为“介词 + 关系代词”引导的定语从句（源自 at a pace），比 the pace that... 更加正式，是雅思写作 7.5+ 的典型语法加分项。"
+          }
+        },
+        {
+          "index": 7,
+          "translationZh": "这一气温上升的首要原因，是燃烧化石燃料导致大气中温室气体不断增加。",
+          "grammar": null
+        },
+        {
+          "index": 8,
+          "translationZh": "以热带太平洋海面温度异常偏高为特征的厄尔尼诺现象，也在推高当前的全球平均气温。不过，英国气象局指出，与温室气体的长期影响相比，厄尔尼诺的作用只是暂时且微小的。",
+          "grammar": {
+            "sentence": "El Niño, characterised by exceptionally warm sea-surface temperatures in the tropical Pacific, is also contributing to the current high global average temperatures.",
+            "breakdown": "过去分词短语 characterised by... 作非限制性后置定语，紧凑地给出专有名词（El Niño）的科学定义，避免另起一句，非常适合雅思写作中解释复杂概念。"
+          }
+        },
+        {
+          "index": 9,
+          "translationZh": "“这 1.7°C 的升温几乎全部源于工业化前时代以来的温室气体影响。厄尔尼诺只是一次暂时的助推，”邓斯通说。",
+          "grammar": null
+        },
+        {
+          "index": 10,
+          "translationZh": "斯凯夫补充道：“一条实用的经验法则是，厄尔尼诺每升高 1 度，就会使次年的全球平均气温额外增加多达 0.1 度。”",
+          "grammar": null
+        },
+        {
+          "index": 11,
+          "translationZh": "“这意味着，即便我们在预测中完全剥离厄尔尼诺的影响，2027 年仍将是有记录以来最热的年份之一，因为大气中不断升高的温室气体浓度正持续推动全球气温攀升。”",
+          "grammar": {
+            "sentence": "This means that even if we were to strip out the effects of El Niño from our forecast, 2027 would still be one of the warmest years on record because of the increased concentration of greenhouse gases in the atmosphere, which pushes global temperature upwards.",
+            "breakdown": "核心虚拟语气：even if we were to do..., ... would still be... 表示对当前/未来极小可能情境的假设（“即便剥离……”）；句尾 which 引导非限制性定语从句，指代前面整个名词短语（温室气体浓度升高）所带来的后果。"
+          }
+        },
+        {
+          "index": 12,
+          "translationZh": "纽卡斯尔大学气候变化影响教授海莉·福勒表示：“英国气象局预测 2027 年全球平均气温将比工业化前水平高出 1.7°C，这确实令人震惊。”",
+          "grammar": null
+        },
+        {
+          "index": 13,
+          "translationZh": "“就在我们首次经历全年气温突破 1.5°C 仅仅三年后，如今我们正面临彻底刷新这一纪录的严峻前景。”",
+          "grammar": null
+        },
+        {
+          "index": 14,
+          "translationZh": "“我们绝不能对气温纪录不断被打破感到麻木。在迅速减少化石燃料排放的同时，我们迫切需要对气候适应措施进行大规模投资。”",
+          "grammar": {
+            "sentence": "We urgently need substantial investment in climate adaptation, alongside rapid reductions in emissions from fossil fuels.",
+            "breakdown": "雅思环保类大作文（Task 2）绝佳高分模板句：用 alongside（与……并重）自然串联两大对策（climate adaptation 气候适应 + rapid reductions in emissions 快速减排），名词化表达简洁有力。"
+          }
+        },
+        {
+          "index": 15,
+          "translationZh": "“一年升温 1.7°C 的前景应当给各国政府敲响警钟，提醒我们面对即将到来的极端天气，目前的准备是多么严重不足。”",
+          "grammar": {
+            "sentence": "The prospect of a year at 1.7C should be a wake-up call for governments about just how woefully underprepared we are for the extreme weather that lies ahead.",
+            "breakdown": "about 后接 how 引导的宾语从句（how woefully underprepared we are），强调程度之深；that lies ahead 为定语从句修饰 extreme weather（即将到来的极端天气），表达生动自然。"
+          }
+        },
+        {
+          "index": 16,
+          "translationZh": "《巴黎协定》设定的 1.5°C 目标被广泛理解为指长期平均值，而非单个年份。这意味着，有几个年份超过 1.5°C 并不构成对该协定雄心的违背。",
+          "grammar": {
+            "sentence": "The Paris agreement target of 1.5C is widely accepted to refer to a long-term average, rather than an individual year.",
+            "breakdown": "be widely accepted to do sth（被广泛认为……）是雅思阅读常见客观转述句型；rather than 引导对比，准确界定概念边界，是解答判断题（T/F/NG）的关键逻辑信号词。"
+          }
+        },
+        {
+          "index": 17,
+          "translationZh": "然而，英国气象局表示，近年来的持续高温表明，除非化石燃料被迅速逐步淘汰，否则当前全球变暖的实际水平已非常接近 1.5°C。",
+          "grammar": null
+        },
+        {
+          "index": 18,
+          "translationZh": "鉴于 2026 年预计将以 1.5°C 收官，且今年 11 月成为有记录以来首个全球平均气温高于工业化前水平 2°C 的月份，邓斯通表示，世界“必将在本十年末跨越 1.5°C 门槛”。",
+          "grammar": {
+            "sentence": "With 2026 expected to finish at 1.5C, and November being the first month on record in which the average world temperature was 2C above preindustrial era, Dunstone said the world would “certainly cross 1.5C by the end of this decade”.",
+            "breakdown": "高密度新闻长难句：句首由 With 引导两个并列的复合结构（2026 expected to... 与 November being...），第二个结构内嵌 in which 引导的定语从句修饰 the first month on record，共同构成主句结论的强力事实依据。"
+          }
+        }
+      ],
       "vocabulary": {
         "forecast": {
           "word": "forecast",
