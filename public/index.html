@@ -1969,6 +1969,7 @@
             <time datetime="${escapeHtml(article.date || '')}">${escapeHtml(article.date || '')}</time>
             <span class="meta-dot">·</span>
             ${sourceHtml}
+            ${article.difficulty ? `<span class="meta-dot">·</span><span style="color:var(--ink-primary);font-weight:600;">预估难度 ${escapeHtml(article.difficulty)}</span>` : ''}
             <span class="meta-dot">·</span>
             <span>约 ${wordCount} 词 · 精读 ${readMins} 分钟</span>
             ${article.isCustom ? `<button type="button" class="btn btn-sm btn-ghost" id="deleteCustomArticleBtn" style="margin-left:auto;color:var(--accent-red);">删除此自定义文章</button>` : ''}
