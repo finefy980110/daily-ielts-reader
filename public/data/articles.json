@@ -1,0 +1,382 @@
+{
+  "meta": {
+    "maxArticles": 60,
+    "updatedAt": "2026-12-10"
+  },
+  "articles": [
+    {
+      "id": "2026-12-10-met-office-2027-hottest-year",
+      "date": "2026-12-10",
+      "section": "Environment",
+      "source": "The Guardian",
+      "sourceUrl": "https://www.theguardian.com/environment/2026/dec/10/truly-alarming-met-office-forecasts-2027-will-be-hottest-year-on-record",
+      "author": "Pippa Neill",
+      "title": "'Truly alarming': Met Office forecasts 2027 will be hottest year on record",
+      "standfirst": "Global temperatures expected to average 1.7C above preindustrial levels, with El Niño adding to warming caused by greenhouse gases",
+      "summaryZh": "英国气象局（Met Office）发布最新年度气候预测：2027 年“几乎肯定”将成为自 1850 年有记录以来最热的一年，全球平均气温预计将比工业化前水平高出 1.7°C。科学家指出，尽管厄尔尼诺现象起到了短暂推高作用，但升温的根本驱动力仍是化石燃料燃烧导致的温室气体累积。专家警告各国政府对即将到来的极端天气准备严重不足，呼吁在加速减排的同时大幅投入气候适应建设。",
+      "paragraphs": [
+        "Next year is forecast to be the hottest on record, with global temperatures predicted to be 1.7C above preindustrial levels, the UK Met Office has said.",
+        "Prof Adam Scaife, who leads the team behind the Met Office's annual global temperature forecast, said 2027 was “virtually certain” to be the hottest year since records began in 1850.",
+        "The 2027 forecast follows a series of warm years, including the record-breaking rise to 1.55C above preindustrial levels in 2024.",
+        "The forecast is based on simulations using global climate models. Unlike day-to-day weather forecasts, the longer-range predictions use slowly evolving influences on the climate, particularly ocean temperatures and greenhouse gas concentrations.",
+        "Higher-resolution models and improvements in satellite measurements have allowed the Met Office to make more accurate predictions.",
+        "As 2026 is expected to finish at about 1.5C above preindustrial levels, though it could end higher, it is not yet clear whether 2026 will break the record for hottest year. If forecasts hold, 2027 would be the fifth consecutive year with a global average temperature at least 1.4C above preindustrial levels.",
+        "Dr Nick Dunstone, who led the forecast, said this highlighted the pace at which the climate was warming.",
+        "The primary cause of this temperature rise is the increase of greenhouse gases in the atmosphere due to the burning of fossil fuels.",
+        "El Niño, characterised by exceptionally warm sea-surface temperatures in the tropical Pacific, is also contributing to the current high global average temperatures. However, the Met Office said its effect was temporary and small compared with the long-term influence of greenhouse gases.",
+        "“Almost all of the 1.7C is the impact of greenhouse gases since the preindustrial era. El Niño is only a temporary boost,” said Dunstone.",
+        "Scaife added: “A good rule of thumb is that each degree of El Niño adds up to 0.1 degrees to the following year's global mean temperature.",
+        "“This means that even if we were to strip out the effects of El Niño from our forecast, 2027 would still be one of the warmest years on record because of the increased concentration of greenhouse gases in the atmosphere, which pushes global temperature upwards.”",
+        "Hayley Fowler, a professor of climate change impacts at Newcastle University, said: “The Met Office forecast of a global average temperature of 1.7C above preindustrial levels for 2027 is truly alarming.",
+        "“Just three years after we first experienced a calendar year above 1.5C, we are now facing the prospect of obliterating that record.",
+        "“We cannot afford to become desensitised to the relentless breaking of temperature records. We urgently need substantial investment in climate adaptation, alongside rapid reductions in emissions from fossil fuels.",
+        "“The prospect of a year at 1.7C should be a wake-up call for governments about just how woefully underprepared we are for the extreme weather that lies ahead.”",
+        "The Paris agreement target of 1.5C is widely accepted to refer to a long-term average, rather than an individual year. This means several years above 1.5C would not constitute a breach of its ambition.",
+        "However, the Met Office said the recent warm years indicated the current level of global heating was close to 1.5C, unless fossil fuels were quickly phased out.",
+        "With 2026 expected to finish at 1.5C, and November being the first month on record in which the average world temperature was 2C above preindustrial era, Dunstone said the world would “certainly cross 1.5C by the end of this decade”."
+      ],
+      "vocabulary": {
+        "forecast": {
+          "word": "forecast",
+          "lemma": "forecast",
+          "forms": ["forecast", "forecasts", "forecasted", "forecasting"],
+          "phoneticUK": "/ˈfɔː.kɑːst/",
+          "phoneticUS": "/ˈfɔːr.kæst/",
+          "pos": "v. / n.",
+          "meaningZh": "预测，预报（本文指基于气候模型对未来气温趋势作出科学预测）",
+          "mnemonic": "fore-（提前）+ cast（投掷、估算）→ 提前推算出来的结果，即“预报、预测”。",
+          "synonyms": ["predict", "project", "anticipate", "estimate"],
+          "collocations": ["be forecast to do sth", "long-range forecast", "economic/climate forecast"]
+        },
+        "preindustrial": {
+          "word": "preindustrial",
+          "lemma": "preindustrial",
+          "forms": ["preindustrial", "pre-industrial"],
+          "phoneticUK": "/ˌpriː.ɪnˈdʌs.tri.əl/",
+          "phoneticUS": "/ˌpriː.ɪnˈdʌs.tri.əl/",
+          "pos": "adj.",
+          "meaningZh": "工业化前的（气候学常指 1850–1900 年工业革命大规模碳排放前的基准期）",
+          "mnemonic": "pre-（在……之前）+ industrial（工业的）→ 工业化之前的。",
+          "synonyms": ["pre-modern", "before industrialisation", "baseline"],
+          "collocations": ["above preindustrial levels", "preindustrial era", "preindustrial baseline"]
+        },
+        "virtually": {
+          "word": "virtually",
+          "lemma": "virtually",
+          "forms": ["virtually"],
+          "phoneticUK": "/ˈvɜː.tʃu.ə.li/",
+          "phoneticUS": "/ˈvɜːr.tʃu.ə.li/",
+          "pos": "adv.",
+          "meaningZh": "几乎，事实上（雅思高频程度副词，表“接近 100% 但保留科学严谨性”）",
+          "mnemonic": "virtual（实质上的、虚拟的）+ -ly → 在实质上几乎等同于，即“几乎”。",
+          "synonyms": ["practically", "almost", "nearly", "effectively"],
+          "collocations": ["virtually certain", "virtually impossible", "virtually identical"]
+        },
+        "simulations": {
+          "word": "simulation",
+          "lemma": "simulation",
+          "forms": ["simulation", "simulations"],
+          "phoneticUK": "/ˌsɪm.jəˈleɪ.ʃən/",
+          "phoneticUS": "/ˌsɪm.jəˈleɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "模拟，仿真（本文指利用计算机气候模型对地球系统运行进行的数值模拟）",
+          "mnemonic": "词根 simul-（相同、类似，同 similar）+ -ation → 造出相似的情境来演练。",
+          "synonyms": ["modelling", "imitation", "emulation", "replication"],
+          "collocations": ["computer simulations", "climate model simulations", "run a simulation"]
+        },
+        "concentrations": {
+          "word": "concentration",
+          "lemma": "concentration",
+          "forms": ["concentration", "concentrations"],
+          "phoneticUK": "/ˌkɒn.sənˈtreɪ.ʃən/",
+          "phoneticUS": "/ˌkɑːn.sənˈtreɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "浓度，含量（科学语境熟词僻义：不是“专注力”，而是气体在大气中的浓度）",
+          "mnemonic": "con-（共同）+ centr-（中心）+ -ation → 聚集到一起的密度，引申为化学/大气“浓度”。",
+          "synonyms": ["density", "level", "proportion", "intensity"],
+          "collocations": ["greenhouse gas concentrations", "high concentration of", "atmospheric concentration"]
+        },
+        "resolution": {
+          "word": "resolution",
+          "lemma": "resolution",
+          "forms": ["resolution", "higher-resolution"],
+          "phoneticUK": "/ˌrez.əˈluː.ʃən/",
+          "phoneticUS": "/ˌrez.əˈluː.ʃən/",
+          "pos": "n.",
+          "meaningZh": "分辨率，清晰度（本文指气候模型网格划分更精细，能捕捉更小尺度变化）",
+          "mnemonic": "re-（彻底）+ solv-（解开、分解）+ -tion → 把细节分辨得清清楚楚的能力。",
+          "synonyms": ["clarity", "precision", "granularity", "definition"],
+          "collocations": ["higher-resolution models", "high-resolution imagery", "spatial resolution"]
+        },
+        "consecutive": {
+          "word": "consecutive",
+          "lemma": "consecutive",
+          "forms": ["consecutive"],
+          "phoneticUK": "/kənˈsek.jə.tɪv/",
+          "phoneticUS": "/kənˈsek.jə.tɪv/",
+          "pos": "adj.",
+          "meaningZh": "连续不断的，接连的（雅思图表写作 Task 1 与阅读高频词）",
+          "mnemonic": "con-（一起）+ secut-（跟随，同 sequence）+ -ive → 一个紧跟着一个的。",
+          "synonyms": ["successive", "back-to-back", "uninterrupted", "in a row"],
+          "collocations": ["fifth consecutive year", "for three consecutive months", "consecutive days"]
+        },
+        "primary": {
+          "word": "primary",
+          "lemma": "primary",
+          "forms": ["primary"],
+          "phoneticUK": "/ˈpraɪ.mə.ri/",
+          "phoneticUS": "/ˈpraɪ.mer.i/",
+          "pos": "adj.",
+          "meaningZh": "首要的，最主要的（常用于因果分析，区分主因与次因）",
+          "mnemonic": "词根 prim-（第一，同 prime、primitive）+ -ary → 排在第一位的。",
+          "synonyms": ["principal", "main", "chief", "foremost"],
+          "collocations": ["primary cause", "primary driver", "of primary importance"]
+        },
+        "atmosphere": {
+          "word": "atmosphere",
+          "lemma": "atmosphere",
+          "forms": ["atmosphere", "atmospheric"],
+          "phoneticUK": "/ˈæt.mə.sfɪər/",
+          "phoneticUS": "/ˈæt.mə.sfɪr/",
+          "pos": "n.",
+          "meaningZh": "大气层，大气（环境类雅思核心词，区别于“氛围、气氛”）",
+          "mnemonic": "希腊语 atmos（蒸汽、气体）+ sphere（球体）→ 包裹地球的气体球层。",
+          "synonyms": ["air", "stratosphere", "biosphere", "climate system"],
+          "collocations": ["in the atmosphere", "release into the atmosphere", "upper atmosphere"]
+        },
+        "characterised": {
+          "word": "characterise",
+          "lemma": "characterise",
+          "forms": ["characterise", "characterised", "characterized", "characterising"],
+          "phoneticUK": "/ˈkær.ək.tə.raɪz/",
+          "phoneticUS": "/ˈker.ək.tə.raɪz/",
+          "pos": "v.",
+          "meaningZh": "以……为特征，具有……特点（英式拼写 -ise，常见于被动语态作后置定语）",
+          "mnemonic": "character（特征、性格）+ -ise（动词后缀）→ 赋予特征。",
+          "synonyms": ["distinguish", "mark", "define", "typify"],
+          "collocations": ["be characterised by", "characterise a phenomenon", "widely characterised as"]
+        },
+        "exceptionally": {
+          "word": "exceptionally",
+          "lemma": "exceptionally",
+          "forms": ["exceptionally"],
+          "phoneticUK": "/ɪkˈsep.ʃən.əl.i/",
+          "phoneticUS": "/ɪkˈsep.ʃən.əl.i/",
+          "pos": "adv.",
+          "meaningZh": "异常地，格外地（比 very 更具学术色彩的高分副词）",
+          "mnemonic": "exception（例外）+ -al + -ly → 超出常规例外的程度。",
+          "synonyms": ["unusually", "extraordinarily", "remarkably", "abnormally"],
+          "collocations": ["exceptionally warm", "exceptionally high levels", "exceptionally rare"]
+        },
+        "temporary": {
+          "word": "temporary",
+          "lemma": "temporary",
+          "forms": ["temporary"],
+          "phoneticUK": "/ˈtem.pər.ər.i/",
+          "phoneticUS": "/ˈtem.pə.rer.i/",
+          "pos": "adj.",
+          "meaningZh": "暂时的，短期的（文中与 long-term 形成鲜明对比）",
+          "mnemonic": "词根 tempor-（时间，同 contemporary 当代的）+ -ary → 只维持一段时间的。",
+          "synonyms": ["short-lived", "transient", "brief", "provisional"],
+          "collocations": ["a temporary boost", "temporary relief", "temporary measure"]
+        },
+        "mean": {
+          "word": "mean",
+          "lemma": "mean",
+          "forms": ["mean"],
+          "phoneticUK": "/miːn/",
+          "phoneticUS": "/miːn/",
+          "pos": "adj. / n.",
+          "meaningZh": "平均的；平均值（雅思学术阅读高频熟词僻义，等价于 average）",
+          "mnemonic": "源自拉丁语 medianus（中间的），引申为一组数据的“中间值、平均值”。",
+          "synonyms": ["average", "median", "midpoint", "standard"],
+          "collocations": ["global mean temperature", "annual mean", "mean sea level"]
+        },
+        "alarming": {
+          "word": "alarming",
+          "lemma": "alarming",
+          "forms": ["alarming", "alarmed"],
+          "phoneticUK": "/əˈlɑː.mɪŋ/",
+          "phoneticUS": "/əˈlɑːr.mɪŋ/",
+          "pos": "adj.",
+          "meaningZh": "令人担忧的，触目惊心的（雅思写作评价严峻趋势的常用形容词）",
+          "mnemonic": "alarm（警报）+ -ing → 让人拉响警报般的惊恐。",
+          "synonyms": ["concerning", "disturbing", "worrying", "startling"],
+          "collocations": ["truly alarming", "at an alarming rate", "alarming trend"]
+        },
+        "prospect": {
+          "word": "prospect",
+          "lemma": "prospect",
+          "forms": ["prospect", "prospects"],
+          "phoneticUK": "/ˈprɒs.pekt/",
+          "phoneticUS": "/ˈprɑː.spekt/",
+          "pos": "n.",
+          "meaningZh": "前景，可能性，预期（中性词，既可指好前景，也可如本文指严峻的可能局面）",
+          "mnemonic": "pro-（向前）+ spect-（看，同 inspect、respect）→ 向前看所见到的景象。",
+          "synonyms": ["likelihood", "possibility", "outlook", "scenario"],
+          "collocations": ["face the prospect of", "the prospect of", "bleak/bright prospect"]
+        },
+        "obliterating": {
+          "word": "obliterate",
+          "lemma": "obliterate",
+          "forms": ["obliterate", "obliterating", "obliterated"],
+          "phoneticUK": "/əˈblɪt.ər.eɪt/",
+          "phoneticUS": "/əˈblɪt.ə.reɪt/",
+          "pos": "v.",
+          "meaningZh": "彻底抹去，大幅打破（本文用于修辞：彻底碾压/刷新原有的高温纪录）",
+          "mnemonic": "ob-（覆盖、消除）+ liter-（文字、字母，同 literature）+ -ate → 把字迹彻底抹掉，引申为“彻底摧毁/刷新”。",
+          "synonyms": ["shatter", "wipe out", "eradicate", "surpass decisively"],
+          "collocations": ["obliterate a record", "obliterate all traces", "completely obliterated"]
+        },
+        "desensitised": {
+          "word": "desensitise",
+          "lemma": "desensitise",
+          "forms": ["desensitise", "desensitised", "desensitized"],
+          "phoneticUK": "/ˌdiːˈsen.sɪ.taɪz/",
+          "phoneticUS": "/ˌdiːˈsen.sə.taɪz/",
+          "pos": "v.",
+          "meaningZh": "使麻木，使变得不再敏感（本文指公众对屡破纪录的高温产生“审美疲劳/麻木”）",
+          "mnemonic": "de-（去除）+ sensit-（感觉、敏感）+ -ise → 去掉敏感度，即“变得麻木”。",
+          "synonyms": ["numb", "inure", "harden", "blunt"],
+          "collocations": ["become desensitised to", "desensitised to violence/crisis", "public desensitisation"]
+        },
+        "relentless": {
+          "word": "relentless",
+          "lemma": "relentless",
+          "forms": ["relentless", "relentlessly"],
+          "phoneticUK": "/rɪˈlent.ləs/",
+          "phoneticUS": "/rɪˈlent.ləs/",
+          "pos": "adj.",
+          "meaningZh": "持续不断的，毫不留情的（形容气候变暖、压力或变化势头不减）",
+          "mnemonic": "relent（缓和、心软）+ -less（无）→ 毫不缓和的、无休止的。",
+          "synonyms": ["unrelenting", "incessant", "persistent", "unremitting"],
+          "collocations": ["relentless breaking of records", "relentless rise", "relentless pressure"]
+        },
+        "substantial": {
+          "word": "substantial",
+          "lemma": "substantial",
+          "forms": ["substantial", "substantially"],
+          "phoneticUK": "/səbˈstæn.ʃəl/",
+          "phoneticUS": "/səbˈstæn.ʃəl/",
+          "pos": "adj.",
+          "meaningZh": "大量的，可观的，实质性的（雅思写作与阅读中替代 big / large 的核心词）",
+          "mnemonic": "substance（实质、物质）+ -ial → 有实质分量的，即“可观的、重大的”。",
+          "synonyms": ["considerable", "significant", "sizable", "marked"],
+          "collocations": ["substantial investment", "substantial reduction", "substantial evidence"]
+        },
+        "adaptation": {
+          "word": "adaptation",
+          "lemma": "adaptation",
+          "forms": ["adaptation", "adaptations"],
+          "phoneticUK": "/ˌæd.æpˈteɪ.ʃən/",
+          "phoneticUS": "/ˌæd.æpˈteɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "适应，气候适应措施（气候政策两大支柱之一：mitigation 减缓 vs. adaptation 适应）",
+          "mnemonic": "ad-（去、向）+ apt（合适的）+ -ation → 调整自身以适应新环境。",
+          "synonyms": ["adjustment", "acclimatisation", "modification", "resilience-building"],
+          "collocations": ["climate adaptation", "adaptation strategy", "investment in adaptation"]
+        },
+        "emissions": {
+          "word": "emission",
+          "lemma": "emission",
+          "forms": ["emission", "emissions"],
+          "phoneticUK": "/iˈmɪʃ.ən/",
+          "phoneticUS": "/iˈmɪʃ.ən/",
+          "pos": "n.",
+          "meaningZh": "排放，排放物（环保主题必考词，常用复数形式指温室气体/碳排放）",
+          "mnemonic": "e-（向外）+ miss-（送、发射，同 transmit）+ -ion → 向外释放出的气体。",
+          "synonyms": ["discharge", "release", "output", "pollutants"],
+          "collocations": ["reductions in emissions", "carbon emissions", "net-zero emissions"]
+        },
+        "woefully": {
+          "word": "woefully",
+          "lemma": "woefully",
+          "forms": ["woefully", "woeful"],
+          "phoneticUK": "/ˈwəʊ.fəl.i/",
+          "phoneticUS": "/ˈwoʊ.fəl.i/",
+          "pos": "adv.",
+          "meaningZh": "令人痛心地，严重不足地（常与 inadequate / underprepared 搭配表强烈批评）",
+          "mnemonic": "woe（悲痛、灾难）+ -ful + -ly → 糟糕到令人堪忧的程度。",
+          "synonyms": ["dismally", "severely", "deplorably", "pathetically"],
+          "collocations": ["woefully underprepared", "woefully inadequate", "woefully short of"]
+        },
+        "constitute": {
+          "word": "constitute",
+          "lemma": "constitute",
+          "forms": ["constitute", "constitutes", "constituted"],
+          "phoneticUK": "/ˈkɒn.stɪ.tjuːt/",
+          "phoneticUS": "/ˈkɑːn.stə.tuːt/",
+          "pos": "v.",
+          "meaningZh": "构成，被视为，组成（法律与学术写作中精准表达“等同于某种性质”的动词）",
+          "mnemonic": "con-（共同）+ stit-（站立、建立，同 institute）+ -ute → 共同确立并构成。",
+          "synonyms": ["amount to", "represent", "comprise", "make up"],
+          "collocations": ["constitute a breach", "constitute a threat", "constitute the majority"]
+        },
+        "breach": {
+          "word": "breach",
+          "lemma": "breach",
+          "forms": ["breach", "breaches", "breached"],
+          "phoneticUK": "/briːtʃ/",
+          "phoneticUS": "/briːtʃ/",
+          "pos": "n. / v.",
+          "meaningZh": "违背，突破，破坏（既可指违反协议/法律，也可指突破气候阈值）",
+          "mnemonic": "与 break（打破）同源，名词化表示“缺口、违约、突破”。",
+          "synonyms": ["violation", "infringement", "transgression", "contravention"],
+          "collocations": ["a breach of its ambition", "breach a threshold", "in breach of contract"]
+        },
+        "phased": {
+          "word": "phase out",
+          "lemma": "phase",
+          "forms": ["phase", "phased", "phasing"],
+          "phoneticUK": "/feɪz/",
+          "phoneticUS": "/feɪz/",
+          "pos": "phr. v.",
+          "meaningZh": "逐步淘汰，分阶段废除（雅思环保与能源转型写作高频短语动词）",
+          "mnemonic": "phase（阶段）+ out（退出）→ 分阶段有序退出，区别于一次性骤停。",
+          "synonyms": ["gradually eliminate", "wind down", "discontinue", "retire"],
+          "collocations": ["phase out fossil fuels", "be quickly phased out", "phase in renewables"]
+        }
+      },
+      "quizzes": [
+        {
+          "id": 1,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "According to the UK Met Office, El Niño is the primary driver behind the predicted 1.7C global temperature rise in 2027.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 8–10 段明确指出，升温的首要原因（primary cause）是燃烧化石燃料导致大气中温室气体增加；厄尔尼诺（El Niño）只是“暂时且相对较小”的助推作用（temporary boost / small compared with the long-term influence of greenhouse gases），与题干表述直接矛盾。"
+        },
+        {
+          "id": 2,
+          "type": "MULTIPLE CHOICE",
+          "question": "What has enabled the Met Office to produce more accurate long-range climate predictions?",
+          "options": [
+            "A. More frequent day-to-day weather observations across Europe",
+            "B. Higher-resolution climate models and improved satellite measurements",
+            "C. Removing El Niño effects entirely from global temperature records",
+            "D. Revised international reporting rules under the Paris agreement"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 B。原文第 5 段直接说明：“Higher-resolution models and improvements in satellite measurements have allowed the Met Office to make more accurate predictions.”（更高分辨率的模型和卫星测量的改进使英国气象局能做出更准确的预测）。A 项混淆了日常天气预报；C 项仅为专家假设性说明；D 项原文未提及。"
+        },
+        {
+          "id": 3,
+          "type": "MULTIPLE CHOICE",
+          "question": "What does the article indicate about the Paris agreement's 1.5C target?",
+          "options": [
+            "A. A single calendar year exceeding 1.5C constitutes an official breach of the agreement.",
+            "B. Several years above 1.5C do not technically breach the target, yet crossing the long-term threshold appears imminent without rapid fossil-fuel phase-out.",
+            "C. November's 2C record proves the world has already permanently crossed the 1.5C long-term average.",
+            "D. Substantial investment in climate adaptation alone will prevent global heating from exceeding 1.5C."
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 B。原文最后三段指出，《巴黎协定》的 1.5°C 目标指长期平均值而非单一年度，因此数个年份超过 1.5°C 并不构成对其目标的违背（would not constitute a breach）；但英国气象局同时警告，除非迅速逐步淘汰化石燃料，世界“必将在本十年末跨越 1.5°C 门槛”。A 与原文相反，C 夸大为“已永久跨越”，D 混淆了气候适应与减排的作用。"
+        }
+      ]
+    }
+  ]
+}
