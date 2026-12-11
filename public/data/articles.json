@@ -1,9 +1,794 @@
 {
   "meta": {
     "maxArticles": 60,
-    "updatedAt": "2026-12-10"
+    "updatedAt": "2026-12-11"
   },
   "articles": [
+    {
+      "id": "2026-12-10-human-skin-map-eczema-psoriasis",
+      "date": "2026-12-10",
+      "section": "Science",
+      "source": "The Guardian",
+      "sourceUrl": "https://www.theguardian.com/science/2026/dec/10/human-skin-map-eczema-psoriasis-treatment-glands-rogue-immune-cells",
+      "author": "Ian Sample",
+      "difficulty": "Band 7.0–7.5",
+      "title": "'Remarkable' map of human skin raises hope of new treatments for eczema and psoriasis",
+      "standfirst": "Scientists find skin glands can act as secret bunkers for rogue immune cells, explaining why conditions recur in same spot after medications stopped",
+      "summaryZh": "科学家借助人工智能对 370 万个皮肤细胞进行基因测序，绘制出高分辨率人类皮肤分子图谱，揭开了湿疹和牛皮癣停药后总在同一部位复发的谜团。研究发现，皮肤中的皮脂腺与汗腺会充当失控免疫细胞的“秘密掩体”，这一突破有望推动从根源阻断慢性皮肤病复发的靶向疗法研发。",
+      "paragraphs": [
+        "For millions of people with eczema or psoriasis, the mystery is miserably familiar: why does the itchy skin return at the exact same spots as soon as they stop medication?",
+        "It's a question scientists may finally have answered after creating a high-resolution molecular map of human skin from millions of healthy and diseased skin cells.",
+        "The map reveals that tiny oil and sweat glands in the skin can operate as secret bunkers for rogue immune cells thought to drive chronic skin conditions. Treatments tend to contain the cells, but when patients come off their medication, the cells can spring back into action.",
+        "“It is probably why it comes back in the same places,” said Dr Lloyd Steele, first author on the study and a researcher at the Wellcome Sanger Institute near Cambridge.",
+        "The work, described as “remarkable” by one researcher who was not involved in the project, raises hopes for a new generation of treatments that not only keep eczema and psoriasis at bay, but prevent the conditions from recurring.",
+        "Eczema and psoriasis affect hundreds of millions of people worldwide. About a fifth of children and a tenth of adults have eczema, while about 2% of people have psoriasis.",
+        "In eczema, the skin becomes dry, itchy and inflamed, often because the skin is weakened and the immune system overreacts when infections, irritants and allergens penetrate the surface layer.",
+        "Psoriasis causes red, flaky patches of skin and is thought to be driven by the immune system mistakenly attacking skin cells. This drives the body to make fresh cells much faster than usual, leading to patches on the skin. Treatments for eczema and psoriasis range from emollients and steroid creams to tablets and injectable drugs that dampen down the immune system.",
+        "Writing in Nature Medicine, the researchers describe how they gathered genetic information from 3.7m individual cells in more than 100 sections of skin. They then used artificial intelligence to identify 26 distinct micro-environments, or niches, on the skin. Six of these were linked to eczema or psoriasis, including two that had never been spotted by examining cells under a microscope.",
+        "The first niche centred on sebaceous or oil glands that produce the sebum coating and lubricating skin and hair. The glands harboured what are called resident memory T-cells, or Trm cells, which can drive chronic inflammation. The second niche was around sweat glands in eczema patients. These glands held plasma immune cells that can produce antibodies against microbes on the skin's surface.",
+        "To see if Trm cells drove relapses in eczema, the researchers studied the skin of patients at the molecular level as they came off dupilumab, a strong drug used to treat severe cases. After having clear skin for a year, the disease returned, as the immune cells emerged from the sebaceous gland ducts and spread into surrounding tissue. While not proof, it suggests the cells are key players in eczema returning at the same spots it affected before.",
+        "Prof Muzlifah Haniffa, co-senior author at the Wellcome Sanger Institute, said the map amounted to a “Rosetta stone for skin disease” and that in future the same approach could be applied to any disease and any tissue to help find new treatments.",
+        "Dr Paola Di Meglio, a senior lecturer in cutaneous immunology at King's College London, said it was a “remarkable study” that gave new insights into the hidden cells that drove common conditions such as eczema and psoriasis, which often recur on the same patches of skin.",
+        "“Turning this deeper knowledge of what may drive localised disease reoccurrence into targeted therapies will offer genuine potential for better treatments aimed at stopping the disease from coming back,” she said. “Beyond the discoveries themselves, this atlas is a major open-access resource that the global skin research community will be poring over for years to come.”"
+      ],
+      "paragraphAnalyses": [
+        {
+          "index": 0,
+          "translationZh": "对于数百万名湿疹或银屑病（牛皮癣）患者而言，这个谜团令人苦恼却又无比熟悉：为何一旦停药，皮肤瘙痒就会在完全相同的部位卷土重来？",
+          "grammar": {
+            "sentence": "For millions of people with eczema or psoriasis, the mystery is miserably familiar: why does the itchy skin return at the exact same spots as soon as they stop medication?",
+            "breakdown": "句首 For millions of people... 介词短语交代受众范围；冒号后以特殊疑问句具体解释 the mystery，形成强烈的读者共鸣；as soon as 引导时间状语从句，精准点出“停药即复发”的核心临床痛点。"
+          }
+        },
+        {
+          "index": 1,
+          "translationZh": "在利用数百万个健康与病变皮肤细胞绘制出高分辨率的人类皮肤分子图谱后，科学家或许终于找到了这个问题的答案。",
+          "grammar": null
+        },
+        {
+          "index": 2,
+          "translationZh": "该图谱揭示，皮肤中微小的皮脂腺和汗腺能够充当“秘密掩体”，藏匿那些被认为引发慢性皮肤病的失控免疫细胞。现有疗法往往能暂时遏制这些细胞，但一旦患者停药，它们便会立刻恢复活跃。",
+          "grammar": {
+            "sentence": "The map reveals that tiny oil and sweat glands in the skin can operate as secret bunkers for rogue immune cells thought to drive chronic skin conditions.",
+            "breakdown": "主干：The map reveals that...；that 引导宾语从句，其中 operate as secret bunkers 为生动隐喻（“充当秘密掩体”）；句末过去分词短语 thought to drive chronic skin conditions 作后置定语修饰 rogue immune cells（相当于 which are thought to drive...），兼顾句式紧凑与科学严谨。"
+          }
+        },
+        {
+          "index": 3,
+          "translationZh": "“这很可能是皮肤病总在原地复发的原因，”该研究第一作者、剑桥附近威康桑格研究所研究员劳埃德·斯蒂尔博士表示。",
+          "grammar": null
+        },
+        {
+          "index": 4,
+          "translationZh": "这项被一位未参与该项目的学者称为“非凡之作”的研究，为新一代疗法带来了希望——新疗法不仅能控制湿疹和银屑病症状，还有望从根本上防止其复发。",
+          "grammar": {
+            "sentence": "The work, described as “remarkable” by one researcher who was not involved in the project, raises hopes for a new generation of treatments that not only keep eczema and psoriasis at bay, but prevent the conditions from recurring.",
+            "breakdown": "主干：The work raises hopes for a new generation of treatments；两逗号之间为过去分词短语 described as... 作插入式后置定语，其内部嵌入 who 引导的定语从句强调第三方评价的独立性；句尾 that 引导定语从句修饰 treatments，内含 not only..., but (also)... 并列结构，精准表达“既能控制症状、又能预防复发”的递进效果。"
+          }
+        },
+        {
+          "index": 5,
+          "translationZh": "湿疹和银屑病影响着全球数亿人口。大约五分之一的儿童和十分之一的成年人患有湿疹，而银屑病的全球患病率约为 2%。",
+          "grammar": null
+        },
+        {
+          "index": 6,
+          "translationZh": "患湿疹时，皮肤会变得干燥、发痒并出现炎症，这通常是因为皮肤屏障功能受损，当感染源、刺激物和过敏原穿透表层时，免疫系统便会产生过度反应。",
+          "grammar": {
+            "sentence": "In eczema, the skin becomes dry, itchy and inflamed, often because the skin is weakened and the immune system overreacts when infections, irritants and allergens penetrate the surface layer.",
+            "breakdown": "多重状语从句嵌套结构：主句描述表层症状（becomes 后接三个并列形容词）；because 引导原因状语从句，由 and 连接两个因果分句，其中第二个分句内嵌 when 引导的时间/条件状语从句说明免疫过度反应的诱因，适合雅思阅读生理机制流程梳理。"
+          }
+        },
+        {
+          "index": 7,
+          "translationZh": "银屑病则会引发泛红、脱屑的皮肤斑块，据信是免疫系统误将自身皮肤细胞当作攻击目标所致。这会促使人体以远高于正常水平的速度生成新细胞，进而在皮肤表面形成斑块。目前针对湿疹和银屑病的治疗手段涵盖润肤剂、类固醇药膏，以及能够抑制免疫系统的口服片剂与注射药物。",
+          "grammar": {
+            "sentence": "Psoriasis causes red, flaky patches of skin and is thought to be driven by the immune system mistakenly attacking skin cells.",
+            "breakdown": "被动语态与复合动名词亮点句：主语 Psoriasis 带并列谓语 causes... and is thought to be driven by...；介词 by 后接带逻辑主语（the immune system）与副词修饰（mistakenly）的动名词短语 attacking skin cells，简洁清晰地交代病理机制。"
+          }
+        },
+        {
+          "index": 8,
+          "translationZh": "研究人员在《自然·医学》杂志发表论文，详细介绍了他们如何从 100 多份皮肤切片的 370 万个单细胞中采集遗传信息。随后，他们利用人工智能识别出皮肤上 26 个不同的微环境（即“生态位”），其中 6 个与湿疹或银屑病相关，更有 2 个此前从未在显微镜下通过观察细胞而被发现。",
+          "grammar": {
+            "sentence": "Six of these were linked to eczema or psoriasis, including two that had never been spotted by examining cells under a microscope.",
+            "breakdown": "数量对比与限定修饰：主干 Six of these were linked to...；including two 引出局部补充，后接 that 引导的定语从句修饰 two，且从句使用过去完成时被动语态（had never been spotted by doing...），凸显 AI 方法相较传统显微观测的突破。"
+          }
+        },
+        {
+          "index": 9,
+          "translationZh": "第一个微环境集中在分泌皮脂以覆盖并润滑皮肤与毛发的皮脂腺周围；这些腺体藏匿着被称为“组织驻留记忆 T 细胞”（Trm 细胞）的免疫细胞，它们会引发慢性炎症。第二个微环境则位于湿疹患者的汗腺周围，这些汗腺中聚集着能针对皮肤表面微生物产生抗体的浆细胞。",
+          "grammar": {
+            "sentence": "The first niche centred on sebaceous or oil glands that produce the sebum coating and lubricating skin and hair.",
+            "breakdown": "层级修饰结构：centred on... 作谓语；that 引导定语从句修饰 glands；从句宾语 the sebum 后紧跟并列现在分词短语 coating and lubricating skin and hair 作后置定语，说明皮脂的功能，是学术写作中紧凑解释专业名词的典范。"
+          }
+        },
+        {
+          "index": 10,
+          "translationZh": "为验证 Trm 细胞是否推动了湿疹复发，研究人员对停止使用强效重症治疗药物度普利尤单抗（dupilumab）的患者进行了分子层面的皮肤追踪。患者皮肤在保持一年无症状后再次复发，此时免疫细胞正从皮脂腺导管中涌出并扩散至周围组织。虽然这尚不能构成绝对证明，但有力表明这些细胞正是湿疹在原有部位复发的关键推手。",
+          "grammar": {
+            "sentence": "To see if Trm cells drove relapses in eczema, the researchers studied the skin of patients at the molecular level as they came off dupilumab, a strong drug used to treat severe cases.",
+            "breakdown": "研究设计表述长句：句首不定式短语 To see if... 表明实验目的；主句中 at the molecular level 作方式状语，as 引导时间状语从句；句末 a strong drug used to treat severe cases 为 dupilumab 的同位语，其中嵌套的过去分词短语 used to... 补充说明药物用途。"
+          }
+        },
+        {
+          "index": 11,
+          "translationZh": "威康桑格研究所共同资深作者穆兹利法·哈尼法教授表示，这张图谱堪称“破译皮肤病的罗塞塔石碑”，未来同样的方法还可推广至任何疾病与任何人体组织，助力寻找新疗法。",
+          "grammar": null
+        },
+        {
+          "index": 12,
+          "translationZh": "伦敦国王学院皮肤免疫学高级讲师保拉·迪梅廖博士评价称，这是一项“卓越的研究”，为揭示引发湿疹、银屑病等常在固定皮肤区域复发的常见疾病背后的隐匿细胞提供了全新洞见。",
+          "grammar": {
+            "sentence": "Dr Paola Di Meglio, a senior lecturer in cutaneous immunology at King's College London, said it was a “remarkable study” that gave new insights into the hidden cells that drove common conditions such as eczema and psoriasis, which often recur on the same patches of skin.",
+            "breakdown": "三层定语从句连环嵌套：a senior lecturer... 作同位语介绍学者头衔；宾语从句中依次出现三层修饰——that gave new insights... 修饰 study，that drove common conditions... 修饰 hidden cells，句末非限制性定语从句 which often recur... 进一步修饰 eczema and psoriasis。"
+          }
+        },
+        {
+          "index": 13,
+          "translationZh": "“将关于局部疾病复发诱因的这一深层认知转化为靶向疗法，有望切实催生更有效的治疗方案，从而彻底阻止疾病复发，”她说道，“除了这些科学发现本身，这本细胞图谱更是一项重大的开放获取资源，未来多年都将成为全球皮肤研究界潜心钻研的宝库。”",
+          "grammar": {
+            "sentence": "“Turning this deeper knowledge of what may drive localised disease reoccurrence into targeted therapies will offer genuine potential for better treatments aimed at stopping the disease from coming back,” she said.",
+            "breakdown": "高分议论文主语模板：由动名词短语 Turning [this deeper knowledge...] into [targeted therapies] 充当整句主语，其中介词 of 后接 what 引导的宾语从句；谓语为 will offer genuine potential for...，句末过去分词短语 aimed at stopping... 作后置定语修饰 treatments。"
+          }
+        }
+      ],
+      "vocabulary": {
+        "molecular": {
+          "word": "molecular",
+          "lemma": "molecular",
+          "forms": [
+            "molecular"
+          ],
+          "phoneticUK": "/məˈlek.jə.lər/",
+          "phoneticUS": "/məˈlek.jə.lər/",
+          "pos": "adj.",
+          "meaningZh": "分子的，分子层面的（医学与生命科学高频词，常指超越肉眼或普通显微镜的微观层面）",
+          "mnemonic": "molecule（分子，词根 mole- 小块 + -cule 小东西）+ -ar（……的）→ 分子层面的。",
+          "synonyms": [
+            "microscopic",
+            "cellular",
+            "subatomic",
+            "biochemical"
+          ],
+          "collocations": [
+            "molecular map",
+            "at the molecular level",
+            "molecular biology"
+          ]
+        },
+        "rogue": {
+          "word": "rogue",
+          "lemma": "rogue",
+          "forms": [
+            "rogue"
+          ],
+          "phoneticUK": "/rəʊɡ/",
+          "phoneticUS": "/roʊɡ/",
+          "pos": "adj. / n.",
+          "meaningZh": "失控的，异常偏离正常轨道的（本文指不听从免疫调控、诱发疾病的异常免疫细胞）",
+          "mnemonic": "原指离群发狂的独行大象或无赖，引申为“脱离集体规范、不受控制的”。",
+          "synonyms": [
+            "errant",
+            "wayward",
+            "malfunctioning",
+            "uncontrolled"
+          ],
+          "collocations": [
+            "rogue immune cells",
+            "go rogue",
+            "rogue gene/software"
+          ]
+        },
+        "chronic": {
+          "word": "chronic",
+          "lemma": "chronic",
+          "forms": [
+            "chronic",
+            "chronically"
+          ],
+          "phoneticUK": "/ˈkrɒn.ɪk/",
+          "phoneticUS": "/ˈkrɑː.nɪk/",
+          "pos": "adj.",
+          "meaningZh": "慢性的，长期迁延的（雅思医学与社会问题必考词，与 acute“急性的”相对）",
+          "mnemonic": "词根 chron-（时间，同 synchronize 同步、chronology 年表）+ -ic → 持续很长时间的，即“慢性的”。",
+          "synonyms": [
+            "persistent",
+            "long-term",
+            "prolonged",
+            "deep-rooted"
+          ],
+          "collocations": [
+            "chronic skin conditions",
+            "chronic inflammation",
+            "chronic illness"
+          ]
+        },
+        "contain": {
+          "word": "contain",
+          "lemma": "contain",
+          "forms": [
+            "contain",
+            "contains",
+            "contained",
+            "containing"
+          ],
+          "phoneticUK": "/kənˈteɪn/",
+          "phoneticUS": "/kənˈteɪn/",
+          "pos": "v.",
+          "meaningZh": "控制，遏制，抑制（雅思高频熟词僻义：此处不是“包含”，而是把细胞/病情压制住）",
+          "mnemonic": "con-（一起）+ tain（握住、留住，同 retain）→ 把事物牢牢按在边界内，引申为“遏制、控制”。",
+          "synonyms": [
+            "suppress",
+            "restrain",
+            "curb",
+            "keep in check"
+          ],
+          "collocations": [
+            "contain the cells",
+            "contain an outbreak",
+            "contain inflation/spread"
+          ]
+        },
+        "medication": {
+          "word": "medication",
+          "lemma": "medication",
+          "forms": [
+            "medication",
+            "medications"
+          ],
+          "phoneticUK": "/ˌmed.ɪˈkeɪ.ʃən/",
+          "phoneticUS": "/ˌmed.əˈkeɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "药物，药物治疗（比 medicine 更偏正式医疗语境，尤指按疗程服用的处方药）",
+          "mnemonic": "medic-（医治，同 medical）+ -ation（名词后缀）→ 用于治疗的药物或疗程。",
+          "synonyms": [
+            "pharmaceuticals",
+            "prescription drugs",
+            "remedy",
+            "treatment"
+          ],
+          "collocations": [
+            "stop medication",
+            "come off medication",
+            "prescribe medication"
+          ]
+        },
+        "recurring": {
+          "word": "recur",
+          "lemma": "recur",
+          "forms": [
+            "recur",
+            "recurs",
+            "recurred",
+            "recurring"
+          ],
+          "phoneticUK": "/rɪˈkɜːr/",
+          "phoneticUS": "/rɪˈkɜːr/",
+          "pos": "v.",
+          "meaningZh": "复发，反复出现（雅思阅读医学与生态类文章高频动词，名词为 recurrence / reoccurrence）",
+          "mnemonic": "re-（再次）+ cur（跑、发生，同 occur、current）→ 再次跑回来发生，即“复发、重现”。",
+          "synonyms": [
+            "reappear",
+            "return",
+            "resurface",
+            "reoccur"
+          ],
+          "collocations": [
+            "prevent conditions from recurring",
+            "recur on the same patches",
+            "recurring theme/symptom"
+          ]
+        },
+        "overreacts": {
+          "word": "overreact",
+          "lemma": "overreact",
+          "forms": [
+            "overreact",
+            "overreacts",
+            "overreacted",
+            "overreacting"
+          ],
+          "phoneticUK": "/ˌəʊ.və.riˈækt/",
+          "phoneticUS": "/ˌoʊ.vɚ.riˈækt/",
+          "pos": "v.",
+          "meaningZh": "反应过度，过激反应（生理上指免疫系统对无害物质产生过度防御）",
+          "mnemonic": "over-（过度）+ react（反应）→ 反应超过正常限度。",
+          "synonyms": [
+            "overrespond",
+            "exaggerate",
+            "hyper-respond",
+            "react excessively"
+          ],
+          "collocations": [
+            "the immune system overreacts",
+            "overreact to allergens",
+            "tend to overreact"
+          ]
+        },
+        "irritants": {
+          "word": "irritant",
+          "lemma": "irritant",
+          "forms": [
+            "irritant",
+            "irritants"
+          ],
+          "phoneticUK": "/ˈɪr.ɪ.tənt/",
+          "phoneticUS": "/ˈɪr.ə.tənt/",
+          "pos": "n.",
+          "meaningZh": "刺激物，引起发炎或不适的物质（如化学洗涤剂、烟尘等）",
+          "mnemonic": "irritate（刺激、激怒）+ -ant（表“……的物质”，同 pollutant 污染物）→ 刺激物。",
+          "synonyms": [
+            "provocateur",
+            "trigger",
+            "sensitiser",
+            "skin-aggravating agent"
+          ],
+          "collocations": [
+            "environmental irritants",
+            "avoid harsh irritants",
+            "chemical irritants"
+          ]
+        },
+        "allergens": {
+          "word": "allergen",
+          "lemma": "allergen",
+          "forms": [
+            "allergen",
+            "allergens"
+          ],
+          "phoneticUK": "/ˈæl.ə.dʒən/",
+          "phoneticUS": "/ˈæl.ɚ.dʒən/",
+          "pos": "n.",
+          "meaningZh": "过敏原，致敏物（如花粉、尘螨或特定食物蛋白）",
+          "mnemonic": "aller-（源自 allergy 过敏）+ -gen（产生……的物质，同 pathogen 病原体）→ 诱发过敏的物质。",
+          "synonyms": [
+            "sensitiser",
+            "antigen",
+            "trigger",
+            "reactive substance"
+          ],
+          "collocations": [
+            "airborne allergens",
+            "exposure to allergens",
+            "food allergens"
+          ]
+        },
+        "penetrate": {
+          "word": "penetrate",
+          "lemma": "penetrate",
+          "forms": [
+            "penetrate",
+            "penetrates",
+            "penetrated",
+            "penetrating"
+          ],
+          "phoneticUK": "/ˈpen.ɪ.treɪt/",
+          "phoneticUS": "/ˈpen.ə.treɪt/",
+          "pos": "v.",
+          "meaningZh": "穿透，渗入，进入（本文指外界过敏原突破皮肤表层屏障；也可用于商业“渗透市场”）",
+          "mnemonic": "词根 penetr-（深入内部）+ -ate → 穿过表层进入内部。",
+          "synonyms": [
+            "pierce",
+            "infiltrate",
+            "permeate",
+            "breach"
+          ],
+          "collocations": [
+            "penetrate the surface layer",
+            "penetrate the barrier",
+            "penetrate a market"
+          ]
+        },
+        "dampen": {
+          "word": "dampen",
+          "lemma": "dampen",
+          "forms": [
+            "dampen",
+            "dampens",
+            "dampened",
+            "dampening"
+          ],
+          "phoneticUK": "/ˈdæm.pən/",
+          "phoneticUS": "/ˈdæm.pən/",
+          "pos": "v.",
+          "meaningZh": "抑制，削弱，平息（常与 down 连用，既可指抑制免疫反应，也可指“打击热情、抑制需求”）",
+          "mnemonic": "damp（潮湿的、使减弱）+ -en（动词后缀：使……）→ 泼水降温使火焰减弱，即“抑制、削弱”。",
+          "synonyms": [
+            "suppress",
+            "subdue",
+            "moderate",
+            "tone down"
+          ],
+          "collocations": [
+            "dampen down the immune system",
+            "dampen enthusiasm",
+            "dampen economic demand"
+          ]
+        },
+        "distinct": {
+          "word": "distinct",
+          "lemma": "distinct",
+          "forms": [
+            "distinct"
+          ],
+          "phoneticUK": "/dɪˈstɪŋkt/",
+          "phoneticUS": "/dɪˈstɪŋkt/",
+          "pos": "adj.",
+          "meaningZh": "截然不同的，清晰可辨的（雅思阅读定位与分类题高频核心词）",
+          "mnemonic": "dis-（分开）+ stinct（刺、标记，同 instinct、extinct）→ 被清晰划分开来的，即“截然不同的”。",
+          "synonyms": [
+            "separate",
+            "discrete",
+            "distinguishable",
+            "well-defined"
+          ],
+          "collocations": [
+            "distinct micro-environments",
+            "two distinct categories",
+            "a distinct advantage"
+          ]
+        },
+        "niches": {
+          "word": "niche",
+          "lemma": "niche",
+          "forms": [
+            "niche",
+            "niches"
+          ],
+          "phoneticUK": "/niːʃ/",
+          "phoneticUS": "/nɪtʃ/",
+          "pos": "n.",
+          "meaningZh": "（生物或细胞）微环境，生态位；利基市场（生物学中指特定细胞或物种赖以生存的局部小环境）",
+          "mnemonic": "源自法语 nicher（筑巢），原指墙上放雕像的“壁龛”，引申为生物“生态位”或细胞专属“微环境”。",
+          "synonyms": [
+            "micro-environment",
+            "habitat",
+            "compartment",
+            "specialised role"
+          ],
+          "collocations": [
+            "cellular niches",
+            "ecological niche",
+            "carve out a niche"
+          ]
+        },
+        "lubricating": {
+          "word": "lubricate",
+          "lemma": "lubricate",
+          "forms": [
+            "lubricate",
+            "lubricates",
+            "lubricated",
+            "lubricating"
+          ],
+          "phoneticUK": "/ˈluː.brɪ.keɪt/",
+          "phoneticUS": "/ˈluː.brə.keɪt/",
+          "pos": "v.",
+          "meaningZh": "润滑，涂油滋润（本文指皮脂对皮肤与毛发的天然滋润保护作用）",
+          "mnemonic": "拉丁词根 lubric-（滑的）+ -ate → 使表面变得光滑滋润。",
+          "synonyms": [
+            "moisturise",
+            "grease",
+            "oil",
+            "smooth"
+          ],
+          "collocations": [
+            "lubricate skin and hair",
+            "lubricating fluid",
+            "keep joints lubricated"
+          ]
+        },
+        "harboured": {
+          "word": "harbour",
+          "lemma": "harbour",
+          "forms": [
+            "harbour",
+            "harboured",
+            "harbored",
+            "harbouring"
+          ],
+          "phoneticUK": "/ˈhɑː.bər/",
+          "phoneticUS": "/ˈhɑːr.bɚ/",
+          "pos": "v.",
+          "meaningZh": "窝藏，潜伏着，体内携带（高频熟词僻义：名词是“海港”，动词指为细胞/病原体提供藏身之处，或心怀情绪）",
+          "mnemonic": "harbour（海港，船只避风躲藏之地）作动词 → 给……提供躲藏地，即“藏匿、携带”。",
+          "synonyms": [
+            "shelter",
+            "house",
+            "conceal",
+            "carry"
+          ],
+          "collocations": [
+            "harbour immune cells",
+            "harbour bacteria/viruses",
+            "harbour doubts"
+          ]
+        },
+        "inflammation": {
+          "word": "inflammation",
+          "lemma": "inflammation",
+          "forms": [
+            "inflammation"
+          ],
+          "phoneticUK": "/ˌɪn.fləˈmeɪ.ʃən/",
+          "phoneticUS": "/ˌɪn.fləˈmeɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "炎症，发炎（免疫医学核心名词，形容词为 inflamed / inflammatory）",
+          "mnemonic": "in-（向内）+ flamm-（火焰，同 flame）+ -ation → 身体内部像着火一样红肿发热，即“炎症”。",
+          "synonyms": [
+            "swelling",
+            "irritation",
+            "redness",
+            "immune flare-up"
+          ],
+          "collocations": [
+            "chronic inflammation",
+            "reduce inflammation",
+            "trigger inflammation"
+          ]
+        },
+        "antibodies": {
+          "word": "antibody",
+          "lemma": "antibody",
+          "forms": [
+            "antibody",
+            "antibodies"
+          ],
+          "phoneticUK": "/ˈæn.ti.bɒd.i/",
+          "phoneticUS": "/ˈæn.t̬i.bɑː.di/",
+          "pos": "n.",
+          "meaningZh": "抗体（免疫系统产生的用于识别并中和外来细菌、病毒等抗原的蛋白质）",
+          "mnemonic": "anti-（对抗）+ body（体、物质）→ 人体内用来对抗外来入侵者的物质，即“抗体”。",
+          "synonyms": [
+            "immunoglobulin",
+            "protective protein",
+            "immune marker",
+            "antitoxin"
+          ],
+          "collocations": [
+            "produce antibodies",
+            "antibodies against microbes",
+            "antibody response"
+          ]
+        },
+        "microbes": {
+          "word": "microbe",
+          "lemma": "microbe",
+          "forms": [
+            "microbe",
+            "microbes"
+          ],
+          "phoneticUK": "/ˈmaɪ.krəʊb/",
+          "phoneticUS": "/ˈmaɪ.kroʊb/",
+          "pos": "n.",
+          "meaningZh": "微生物，细菌（泛指需借助显微镜才能看到的微小生物，涵盖细菌、真菌等）",
+          "mnemonic": "micro-（微小）+ bio（生命）→ 肉眼看不见的微小生命体。",
+          "synonyms": [
+            "microorganism",
+            "bacterium",
+            "germ",
+            "pathogen"
+          ],
+          "collocations": [
+            "skin-surface microbes",
+            "harmful microbes",
+            "gut microbes"
+          ]
+        },
+        "relapses": {
+          "word": "relapse",
+          "lemma": "relapse",
+          "forms": [
+            "relapse",
+            "relapses",
+            "relapsed"
+          ],
+          "phoneticUK": "/rɪˈlæps/",
+          "phoneticUS": "/rɪˈlæps/",
+          "pos": "n. / v.",
+          "meaningZh": "（疾病好转后的）复发，旧病重犯（雅思阅读医疗与成瘾话题核心词）",
+          "mnemonic": "re-（重新）+ lapse（滑落，同 collapse 倒塌）→ 病情刚有起色又滑落回老样子，即“复发”。",
+          "synonyms": [
+            "recurrence",
+            "flare-up",
+            "setback",
+            "regression"
+          ],
+          "collocations": [
+            "drive relapses in eczema",
+            "suffer a relapse",
+            "prevent relapse"
+          ]
+        },
+        "emerged": {
+          "word": "emerge",
+          "lemma": "emerge",
+          "forms": [
+            "emerge",
+            "emerged",
+            "emerges",
+            "emerging"
+          ],
+          "phoneticUK": "/ɪˈmɜːdʒ/",
+          "phoneticUS": "/ɪˈmɝːdʒ/",
+          "pos": "v.",
+          "meaningZh": "浮现，涌出，冒出（既可指细胞从腺体导管中离开并显现，也可指新趋势/证据逐渐显露）",
+          "mnemonic": "e-（向外）+ merge（沉没、浸入，同 submerge 潜入）→ 从水下或隐蔽处向外冒出，即“浮现”。",
+          "synonyms": [
+            "surface",
+            "issue forth",
+            "appear",
+            "come to light"
+          ],
+          "collocations": [
+            "emerge from the ducts",
+            "emerge as a key factor",
+            "new evidence emerges"
+          ]
+        },
+        "insights": {
+          "word": "insight",
+          "lemma": "insight",
+          "forms": [
+            "insight",
+            "insights"
+          ],
+          "phoneticUK": "/ˈɪn.saɪt/",
+          "phoneticUS": "/ˈɪn.saɪt/",
+          "pos": "n.",
+          "meaningZh": "洞察，深刻见解，新认知（雅思学术评价科研价值最常用的核心词之一）",
+          "mnemonic": "in-（向内）+ sight（看见）→ 看透事物表象直达内部的眼光，即“洞察力、深刻见解”。",
+          "synonyms": [
+            "understanding",
+            "revelation",
+            "perspective",
+            "breakthrough"
+          ],
+          "collocations": [
+            "give new insights into",
+            "gain insight into",
+            "valuable scientific insights"
+          ]
+        },
+        "localised": {
+          "word": "localised",
+          "lemma": "localised",
+          "forms": [
+            "localised",
+            "localized"
+          ],
+          "phoneticUK": "/ˈləʊ.kəl.aɪzd/",
+          "phoneticUS": "/ˈloʊ.kəl.aɪzd/",
+          "pos": "adj.",
+          "meaningZh": "局部的，局限在特定位置的（本文指湿疹和牛皮癣总在固定部位局限性复发）",
+          "mnemonic": "local（地方的、局部的）+ -ised → 被限制在特定局部区域内的。",
+          "synonyms": [
+            "confined",
+            "spot-specific",
+            "regional",
+            "restricted"
+          ],
+          "collocations": [
+            "localised disease reoccurrence",
+            "localised inflammation",
+            "remain localised"
+          ]
+        },
+        "therapies": {
+          "word": "therapy",
+          "lemma": "therapy",
+          "forms": [
+            "therapy",
+            "therapies"
+          ],
+          "phoneticUK": "/ˈθer.ə.pi/",
+          "phoneticUS": "/ˈθer.ə.pi/",
+          "pos": "n.",
+          "meaningZh": "疗法，治疗方案（侧重系统性、针对性的医疗手段，如免疫疗法、靶向疗法）",
+          "mnemonic": "源自希腊语 therapeia（照料、医治），常见衍生词如 therapeutic（有疗效的）。",
+          "synonyms": [
+            "treatment",
+            "remedy",
+            "intervention",
+            "regimen"
+          ],
+          "collocations": [
+            "targeted therapies",
+            "gene/immune therapy",
+            "undergo therapy"
+          ]
+        },
+        "targeted": {
+          "word": "targeted",
+          "lemma": "targeted",
+          "forms": [
+            "targeted"
+          ],
+          "phoneticUK": "/ˈtɑː.ɡɪ.tɪd/",
+          "phoneticUS": "/ˈtɑːr.ɡɪ.t̬ɪd/",
+          "pos": "adj.",
+          "meaningZh": "有针对性的，靶向的（既可用于医学“靶向药物”，也适合雅思政策类写作“精准施策”）",
+          "mnemonic": "target（目标、靶子）+ -ed → 精确瞄准特定靶点的。",
+          "synonyms": [
+            "precision",
+            "focused",
+            "tailored",
+            "directed"
+          ],
+          "collocations": [
+            "targeted therapies",
+            "targeted intervention",
+            "highly targeted approach"
+          ]
+        },
+        "poring": {
+          "word": "pore",
+          "lemma": "pore",
+          "forms": [
+            "pore",
+            "poring",
+            "pored"
+          ],
+          "phoneticUK": "/pɔːr/",
+          "phoneticUS": "/pɔːr/",
+          "pos": "v.",
+          "meaningZh": "专心研读，仔细审视（常与 over 搭配构成 pore over，属 Band 8.0 高阶动词）",
+          "mnemonic": "名词 pore 是“毛孔”，而动词 pore over 表示把目光像钻进毛孔般凑近细看，即“潜心钻研”。",
+          "synonyms": [
+            "scrutinise",
+            "study intently",
+            "examine closely",
+            "delve into"
+          ],
+          "collocations": [
+            "pore over an atlas/report",
+            "pore over data",
+            "pore over historical records"
+          ]
+        }
+      },
+      "quizzes": [
+        {
+          "id": 1,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "All six skin micro-environments linked to eczema or psoriasis had previously escaped detection under conventional microscopes.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 9 段（¶9）明确指出，人工智能识别出 26 个皮肤微环境，其中 6 个与湿疹或银屑病相关，“including two that had never been spotted by examining cells under a microscope”（包括 2 个此前从未在显微镜下发现的微环境）。题干中的“All six”（全部六个）属于雅思判断题典型的绝对化限定词偷换，与原文矛盾。"
+        },
+        {
+          "id": 2,
+          "type": "MULTIPLE CHOICE",
+          "question": "According to the study, why do eczema symptoms often return in the same spots after patients stop taking medication?",
+          "options": [
+            "A. The skin stops producing sufficient sebum to lubricate the surface layer.",
+            "B. Rogue immune cells sheltered inside oil glands re-emerge and spread into adjacent tissue.",
+            "C. Topical steroid creams permanently alter the structure of sweat gland ducts.",
+            "D. Microbes on the skin surface prevent fresh skin cells from forming."
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 B。原文第 3 段和第 11 段（¶3, ¶11）指出，治疗药物通常只是压制而非消灭这些失控的免疫细胞（contain the cells）；它们藏身于皮脂腺或汗腺等“秘密掩体”中，一旦停药（如停用 dupilumab），这些细胞就会从皮脂腺导管涌出并扩散到周围组织（emerged from the sebaceous gland ducts and spread into surrounding tissue），导致症状原地复发。A、C、D 均无原文依据或与原意相悖。"
+        },
+        {
+          "id": 3,
+          "type": "MULTIPLE CHOICE",
+          "question": "What do Prof Muzlifah Haniffa and Dr Paola Di Meglio both emphasise about the newly created skin atlas?",
+          "options": [
+            "A. It will immediately replace existing emollients and injectable drugs for all patients.",
+            "B. It proves conclusively that resident memory T-cells are the sole cause of psoriasis.",
+            "C. It lays the groundwork for developing more effective future therapies rather than offering an instant cure.",
+            "D. Its mapping technique is uniquely restricted to cutaneous conditions and cannot be transferred to other organs."
+          ],
+          "answer": 2,
+          "explanationZh": "答案为 C。原文第 12–14 段中，Prof Haniffa 将该图谱比作“皮肤病的罗塞塔石碑”，指出未来可用同类方法研究任何疾病和组织以寻找新疗法；Dr Di Meglio 则表示，把这一深层认知转化为靶向疗法将带来阻止疾病复发的巨大潜力，并称该开放资源将供全球研究界钻研多年。可见两位专家均强调其对未来新疗法的奠基价值，而非立竿见影的现成治愈方案。A、B 均属过度绝对化，D 与 Haniffa 所说“applied to any disease and any tissue”完全相反。"
+        }
+      ]
+    },
     {
       "id": "2026-12-10-met-office-2027-hottest-year",
       "date": "2026-12-10",
@@ -170,302 +955,604 @@
         "forecast": {
           "word": "forecast",
           "lemma": "forecast",
-          "forms": ["forecast", "forecasts", "forecasted", "forecasting"],
+          "forms": [
+            "forecast",
+            "forecasts",
+            "forecasted",
+            "forecasting"
+          ],
           "phoneticUK": "/ˈfɔː.kɑːst/",
           "phoneticUS": "/ˈfɔːr.kæst/",
           "pos": "v. / n.",
           "meaningZh": "预测，预报（本文指基于气候模型对未来气温趋势作出科学预测）",
           "mnemonic": "fore-（提前）+ cast（投掷、估算）→ 提前推算出来的结果，即“预报、预测”。",
-          "synonyms": ["predict", "project", "anticipate", "estimate"],
-          "collocations": ["be forecast to do sth", "long-range forecast", "economic/climate forecast"]
+          "synonyms": [
+            "predict",
+            "project",
+            "anticipate",
+            "estimate"
+          ],
+          "collocations": [
+            "be forecast to do sth",
+            "long-range forecast",
+            "economic/climate forecast"
+          ]
         },
         "preindustrial": {
           "word": "preindustrial",
           "lemma": "preindustrial",
-          "forms": ["preindustrial", "pre-industrial"],
+          "forms": [
+            "preindustrial",
+            "pre-industrial"
+          ],
           "phoneticUK": "/ˌpriː.ɪnˈdʌs.tri.əl/",
           "phoneticUS": "/ˌpriː.ɪnˈdʌs.tri.əl/",
           "pos": "adj.",
           "meaningZh": "工业化前的（气候学常指 1850–1900 年工业革命大规模碳排放前的基准期）",
           "mnemonic": "pre-（在……之前）+ industrial（工业的）→ 工业化之前的。",
-          "synonyms": ["pre-modern", "before industrialisation", "baseline"],
-          "collocations": ["above preindustrial levels", "preindustrial era", "preindustrial baseline"]
+          "synonyms": [
+            "pre-modern",
+            "before industrialisation",
+            "baseline"
+          ],
+          "collocations": [
+            "above preindustrial levels",
+            "preindustrial era",
+            "preindustrial baseline"
+          ]
         },
         "virtually": {
           "word": "virtually",
           "lemma": "virtually",
-          "forms": ["virtually"],
+          "forms": [
+            "virtually"
+          ],
           "phoneticUK": "/ˈvɜː.tʃu.ə.li/",
           "phoneticUS": "/ˈvɜːr.tʃu.ə.li/",
           "pos": "adv.",
           "meaningZh": "几乎，事实上（雅思高频程度副词，表“接近 100% 但保留科学严谨性”）",
           "mnemonic": "virtual（实质上的、虚拟的）+ -ly → 在实质上几乎等同于，即“几乎”。",
-          "synonyms": ["practically", "almost", "nearly", "effectively"],
-          "collocations": ["virtually certain", "virtually impossible", "virtually identical"]
+          "synonyms": [
+            "practically",
+            "almost",
+            "nearly",
+            "effectively"
+          ],
+          "collocations": [
+            "virtually certain",
+            "virtually impossible",
+            "virtually identical"
+          ]
         },
         "simulations": {
           "word": "simulation",
           "lemma": "simulation",
-          "forms": ["simulation", "simulations"],
+          "forms": [
+            "simulation",
+            "simulations"
+          ],
           "phoneticUK": "/ˌsɪm.jəˈleɪ.ʃən/",
           "phoneticUS": "/ˌsɪm.jəˈleɪ.ʃən/",
           "pos": "n.",
           "meaningZh": "模拟，仿真（本文指利用计算机气候模型对地球系统运行进行的数值模拟）",
           "mnemonic": "词根 simul-（相同、类似，同 similar）+ -ation → 造出相似的情境来演练。",
-          "synonyms": ["modelling", "imitation", "emulation", "replication"],
-          "collocations": ["computer simulations", "climate model simulations", "run a simulation"]
+          "synonyms": [
+            "modelling",
+            "imitation",
+            "emulation",
+            "replication"
+          ],
+          "collocations": [
+            "computer simulations",
+            "climate model simulations",
+            "run a simulation"
+          ]
         },
         "concentrations": {
           "word": "concentration",
           "lemma": "concentration",
-          "forms": ["concentration", "concentrations"],
+          "forms": [
+            "concentration",
+            "concentrations"
+          ],
           "phoneticUK": "/ˌkɒn.sənˈtreɪ.ʃən/",
           "phoneticUS": "/ˌkɑːn.sənˈtreɪ.ʃən/",
           "pos": "n.",
           "meaningZh": "浓度，含量（科学语境熟词僻义：不是“专注力”，而是气体在大气中的浓度）",
           "mnemonic": "con-（共同）+ centr-（中心）+ -ation → 聚集到一起的密度，引申为化学/大气“浓度”。",
-          "synonyms": ["density", "level", "proportion", "intensity"],
-          "collocations": ["greenhouse gas concentrations", "high concentration of", "atmospheric concentration"]
+          "synonyms": [
+            "density",
+            "level",
+            "proportion",
+            "intensity"
+          ],
+          "collocations": [
+            "greenhouse gas concentrations",
+            "high concentration of",
+            "atmospheric concentration"
+          ]
         },
         "resolution": {
           "word": "resolution",
           "lemma": "resolution",
-          "forms": ["resolution", "higher-resolution"],
+          "forms": [
+            "resolution",
+            "higher-resolution"
+          ],
           "phoneticUK": "/ˌrez.əˈluː.ʃən/",
           "phoneticUS": "/ˌrez.əˈluː.ʃən/",
           "pos": "n.",
           "meaningZh": "分辨率，清晰度（本文指气候模型网格划分更精细，能捕捉更小尺度变化）",
           "mnemonic": "re-（彻底）+ solv-（解开、分解）+ -tion → 把细节分辨得清清楚楚的能力。",
-          "synonyms": ["clarity", "precision", "granularity", "definition"],
-          "collocations": ["higher-resolution models", "high-resolution imagery", "spatial resolution"]
+          "synonyms": [
+            "clarity",
+            "precision",
+            "granularity",
+            "definition"
+          ],
+          "collocations": [
+            "higher-resolution models",
+            "high-resolution imagery",
+            "spatial resolution"
+          ]
         },
         "consecutive": {
           "word": "consecutive",
           "lemma": "consecutive",
-          "forms": ["consecutive"],
+          "forms": [
+            "consecutive"
+          ],
           "phoneticUK": "/kənˈsek.jə.tɪv/",
           "phoneticUS": "/kənˈsek.jə.tɪv/",
           "pos": "adj.",
           "meaningZh": "连续不断的，接连的（雅思图表写作 Task 1 与阅读高频词）",
           "mnemonic": "con-（一起）+ secut-（跟随，同 sequence）+ -ive → 一个紧跟着一个的。",
-          "synonyms": ["successive", "back-to-back", "uninterrupted", "in a row"],
-          "collocations": ["fifth consecutive year", "for three consecutive months", "consecutive days"]
+          "synonyms": [
+            "successive",
+            "back-to-back",
+            "uninterrupted",
+            "in a row"
+          ],
+          "collocations": [
+            "fifth consecutive year",
+            "for three consecutive months",
+            "consecutive days"
+          ]
         },
         "primary": {
           "word": "primary",
           "lemma": "primary",
-          "forms": ["primary"],
+          "forms": [
+            "primary"
+          ],
           "phoneticUK": "/ˈpraɪ.mə.ri/",
           "phoneticUS": "/ˈpraɪ.mer.i/",
           "pos": "adj.",
           "meaningZh": "首要的，最主要的（常用于因果分析，区分主因与次因）",
           "mnemonic": "词根 prim-（第一，同 prime、primitive）+ -ary → 排在第一位的。",
-          "synonyms": ["principal", "main", "chief", "foremost"],
-          "collocations": ["primary cause", "primary driver", "of primary importance"]
+          "synonyms": [
+            "principal",
+            "main",
+            "chief",
+            "foremost"
+          ],
+          "collocations": [
+            "primary cause",
+            "primary driver",
+            "of primary importance"
+          ]
         },
         "atmosphere": {
           "word": "atmosphere",
           "lemma": "atmosphere",
-          "forms": ["atmosphere", "atmospheric"],
+          "forms": [
+            "atmosphere",
+            "atmospheric"
+          ],
           "phoneticUK": "/ˈæt.mə.sfɪər/",
           "phoneticUS": "/ˈæt.mə.sfɪr/",
           "pos": "n.",
           "meaningZh": "大气层，大气（环境类雅思核心词，区别于“氛围、气氛”）",
           "mnemonic": "希腊语 atmos（蒸汽、气体）+ sphere（球体）→ 包裹地球的气体球层。",
-          "synonyms": ["air", "stratosphere", "biosphere", "climate system"],
-          "collocations": ["in the atmosphere", "release into the atmosphere", "upper atmosphere"]
+          "synonyms": [
+            "air",
+            "stratosphere",
+            "biosphere",
+            "climate system"
+          ],
+          "collocations": [
+            "in the atmosphere",
+            "release into the atmosphere",
+            "upper atmosphere"
+          ]
         },
         "characterised": {
           "word": "characterise",
           "lemma": "characterise",
-          "forms": ["characterise", "characterised", "characterized", "characterising"],
+          "forms": [
+            "characterise",
+            "characterised",
+            "characterized",
+            "characterising"
+          ],
           "phoneticUK": "/ˈkær.ək.tə.raɪz/",
           "phoneticUS": "/ˈker.ək.tə.raɪz/",
           "pos": "v.",
           "meaningZh": "以……为特征，具有……特点（英式拼写 -ise，常见于被动语态作后置定语）",
           "mnemonic": "character（特征、性格）+ -ise（动词后缀）→ 赋予特征。",
-          "synonyms": ["distinguish", "mark", "define", "typify"],
-          "collocations": ["be characterised by", "characterise a phenomenon", "widely characterised as"]
+          "synonyms": [
+            "distinguish",
+            "mark",
+            "define",
+            "typify"
+          ],
+          "collocations": [
+            "be characterised by",
+            "characterise a phenomenon",
+            "widely characterised as"
+          ]
         },
         "exceptionally": {
           "word": "exceptionally",
           "lemma": "exceptionally",
-          "forms": ["exceptionally"],
+          "forms": [
+            "exceptionally"
+          ],
           "phoneticUK": "/ɪkˈsep.ʃən.əl.i/",
           "phoneticUS": "/ɪkˈsep.ʃən.əl.i/",
           "pos": "adv.",
           "meaningZh": "异常地，格外地（比 very 更具学术色彩的高分副词）",
           "mnemonic": "exception（例外）+ -al + -ly → 超出常规例外的程度。",
-          "synonyms": ["unusually", "extraordinarily", "remarkably", "abnormally"],
-          "collocations": ["exceptionally warm", "exceptionally high levels", "exceptionally rare"]
+          "synonyms": [
+            "unusually",
+            "extraordinarily",
+            "remarkably",
+            "abnormally"
+          ],
+          "collocations": [
+            "exceptionally warm",
+            "exceptionally high levels",
+            "exceptionally rare"
+          ]
         },
         "temporary": {
           "word": "temporary",
           "lemma": "temporary",
-          "forms": ["temporary"],
+          "forms": [
+            "temporary"
+          ],
           "phoneticUK": "/ˈtem.pər.ər.i/",
           "phoneticUS": "/ˈtem.pə.rer.i/",
           "pos": "adj.",
           "meaningZh": "暂时的，短期的（文中与 long-term 形成鲜明对比）",
           "mnemonic": "词根 tempor-（时间，同 contemporary 当代的）+ -ary → 只维持一段时间的。",
-          "synonyms": ["short-lived", "transient", "brief", "provisional"],
-          "collocations": ["a temporary boost", "temporary relief", "temporary measure"]
+          "synonyms": [
+            "short-lived",
+            "transient",
+            "brief",
+            "provisional"
+          ],
+          "collocations": [
+            "a temporary boost",
+            "temporary relief",
+            "temporary measure"
+          ]
         },
         "mean": {
           "word": "mean",
           "lemma": "mean",
-          "forms": ["mean"],
+          "forms": [
+            "mean"
+          ],
           "phoneticUK": "/miːn/",
           "phoneticUS": "/miːn/",
           "pos": "adj. / n.",
           "meaningZh": "平均的；平均值（雅思学术阅读高频熟词僻义，等价于 average）",
           "mnemonic": "源自拉丁语 medianus（中间的），引申为一组数据的“中间值、平均值”。",
-          "synonyms": ["average", "median", "midpoint", "standard"],
-          "collocations": ["global mean temperature", "annual mean", "mean sea level"]
+          "synonyms": [
+            "average",
+            "median",
+            "midpoint",
+            "standard"
+          ],
+          "collocations": [
+            "global mean temperature",
+            "annual mean",
+            "mean sea level"
+          ]
         },
         "alarming": {
           "word": "alarming",
           "lemma": "alarming",
-          "forms": ["alarming", "alarmed"],
+          "forms": [
+            "alarming",
+            "alarmed"
+          ],
           "phoneticUK": "/əˈlɑː.mɪŋ/",
           "phoneticUS": "/əˈlɑːr.mɪŋ/",
           "pos": "adj.",
           "meaningZh": "令人担忧的，触目惊心的（雅思写作评价严峻趋势的常用形容词）",
           "mnemonic": "alarm（警报）+ -ing → 让人拉响警报般的惊恐。",
-          "synonyms": ["concerning", "disturbing", "worrying", "startling"],
-          "collocations": ["truly alarming", "at an alarming rate", "alarming trend"]
+          "synonyms": [
+            "concerning",
+            "disturbing",
+            "worrying",
+            "startling"
+          ],
+          "collocations": [
+            "truly alarming",
+            "at an alarming rate",
+            "alarming trend"
+          ]
         },
         "prospect": {
           "word": "prospect",
           "lemma": "prospect",
-          "forms": ["prospect", "prospects"],
+          "forms": [
+            "prospect",
+            "prospects"
+          ],
           "phoneticUK": "/ˈprɒs.pekt/",
           "phoneticUS": "/ˈprɑː.spekt/",
           "pos": "n.",
           "meaningZh": "前景，可能性，预期（中性词，既可指好前景，也可如本文指严峻的可能局面）",
           "mnemonic": "pro-（向前）+ spect-（看，同 inspect、respect）→ 向前看所见到的景象。",
-          "synonyms": ["likelihood", "possibility", "outlook", "scenario"],
-          "collocations": ["face the prospect of", "the prospect of", "bleak/bright prospect"]
+          "synonyms": [
+            "likelihood",
+            "possibility",
+            "outlook",
+            "scenario"
+          ],
+          "collocations": [
+            "face the prospect of",
+            "the prospect of",
+            "bleak/bright prospect"
+          ]
         },
         "obliterating": {
           "word": "obliterate",
           "lemma": "obliterate",
-          "forms": ["obliterate", "obliterating", "obliterated"],
+          "forms": [
+            "obliterate",
+            "obliterating",
+            "obliterated"
+          ],
           "phoneticUK": "/əˈblɪt.ər.eɪt/",
           "phoneticUS": "/əˈblɪt.ə.reɪt/",
           "pos": "v.",
           "meaningZh": "彻底抹去，大幅打破（本文用于修辞：彻底碾压/刷新原有的高温纪录）",
           "mnemonic": "ob-（覆盖、消除）+ liter-（文字、字母，同 literature）+ -ate → 把字迹彻底抹掉，引申为“彻底摧毁/刷新”。",
-          "synonyms": ["shatter", "wipe out", "eradicate", "surpass decisively"],
-          "collocations": ["obliterate a record", "obliterate all traces", "completely obliterated"]
+          "synonyms": [
+            "shatter",
+            "wipe out",
+            "eradicate",
+            "surpass decisively"
+          ],
+          "collocations": [
+            "obliterate a record",
+            "obliterate all traces",
+            "completely obliterated"
+          ]
         },
         "desensitised": {
           "word": "desensitise",
           "lemma": "desensitise",
-          "forms": ["desensitise", "desensitised", "desensitized"],
+          "forms": [
+            "desensitise",
+            "desensitised",
+            "desensitized"
+          ],
           "phoneticUK": "/ˌdiːˈsen.sɪ.taɪz/",
           "phoneticUS": "/ˌdiːˈsen.sə.taɪz/",
           "pos": "v.",
           "meaningZh": "使麻木，使变得不再敏感（本文指公众对屡破纪录的高温产生“审美疲劳/麻木”）",
           "mnemonic": "de-（去除）+ sensit-（感觉、敏感）+ -ise → 去掉敏感度，即“变得麻木”。",
-          "synonyms": ["numb", "inure", "harden", "blunt"],
-          "collocations": ["become desensitised to", "desensitised to violence/crisis", "public desensitisation"]
+          "synonyms": [
+            "numb",
+            "inure",
+            "harden",
+            "blunt"
+          ],
+          "collocations": [
+            "become desensitised to",
+            "desensitised to violence/crisis",
+            "public desensitisation"
+          ]
         },
         "relentless": {
           "word": "relentless",
           "lemma": "relentless",
-          "forms": ["relentless", "relentlessly"],
+          "forms": [
+            "relentless",
+            "relentlessly"
+          ],
           "phoneticUK": "/rɪˈlent.ləs/",
           "phoneticUS": "/rɪˈlent.ləs/",
           "pos": "adj.",
           "meaningZh": "持续不断的，毫不留情的（形容气候变暖、压力或变化势头不减）",
           "mnemonic": "relent（缓和、心软）+ -less（无）→ 毫不缓和的、无休止的。",
-          "synonyms": ["unrelenting", "incessant", "persistent", "unremitting"],
-          "collocations": ["relentless breaking of records", "relentless rise", "relentless pressure"]
+          "synonyms": [
+            "unrelenting",
+            "incessant",
+            "persistent",
+            "unremitting"
+          ],
+          "collocations": [
+            "relentless breaking of records",
+            "relentless rise",
+            "relentless pressure"
+          ]
         },
         "substantial": {
           "word": "substantial",
           "lemma": "substantial",
-          "forms": ["substantial", "substantially"],
+          "forms": [
+            "substantial",
+            "substantially"
+          ],
           "phoneticUK": "/səbˈstæn.ʃəl/",
           "phoneticUS": "/səbˈstæn.ʃəl/",
           "pos": "adj.",
           "meaningZh": "大量的，可观的，实质性的（雅思写作与阅读中替代 big / large 的核心词）",
           "mnemonic": "substance（实质、物质）+ -ial → 有实质分量的，即“可观的、重大的”。",
-          "synonyms": ["considerable", "significant", "sizable", "marked"],
-          "collocations": ["substantial investment", "substantial reduction", "substantial evidence"]
+          "synonyms": [
+            "considerable",
+            "significant",
+            "sizable",
+            "marked"
+          ],
+          "collocations": [
+            "substantial investment",
+            "substantial reduction",
+            "substantial evidence"
+          ]
         },
         "adaptation": {
           "word": "adaptation",
           "lemma": "adaptation",
-          "forms": ["adaptation", "adaptations"],
+          "forms": [
+            "adaptation",
+            "adaptations"
+          ],
           "phoneticUK": "/ˌæd.æpˈteɪ.ʃən/",
           "phoneticUS": "/ˌæd.æpˈteɪ.ʃən/",
           "pos": "n.",
           "meaningZh": "适应，气候适应措施（气候政策两大支柱之一：mitigation 减缓 vs. adaptation 适应）",
           "mnemonic": "ad-（去、向）+ apt（合适的）+ -ation → 调整自身以适应新环境。",
-          "synonyms": ["adjustment", "acclimatisation", "modification", "resilience-building"],
-          "collocations": ["climate adaptation", "adaptation strategy", "investment in adaptation"]
+          "synonyms": [
+            "adjustment",
+            "acclimatisation",
+            "modification",
+            "resilience-building"
+          ],
+          "collocations": [
+            "climate adaptation",
+            "adaptation strategy",
+            "investment in adaptation"
+          ]
         },
         "emissions": {
           "word": "emission",
           "lemma": "emission",
-          "forms": ["emission", "emissions"],
+          "forms": [
+            "emission",
+            "emissions"
+          ],
           "phoneticUK": "/iˈmɪʃ.ən/",
           "phoneticUS": "/iˈmɪʃ.ən/",
           "pos": "n.",
           "meaningZh": "排放，排放物（环保主题必考词，常用复数形式指温室气体/碳排放）",
           "mnemonic": "e-（向外）+ miss-（送、发射，同 transmit）+ -ion → 向外释放出的气体。",
-          "synonyms": ["discharge", "release", "output", "pollutants"],
-          "collocations": ["reductions in emissions", "carbon emissions", "net-zero emissions"]
+          "synonyms": [
+            "discharge",
+            "release",
+            "output",
+            "pollutants"
+          ],
+          "collocations": [
+            "reductions in emissions",
+            "carbon emissions",
+            "net-zero emissions"
+          ]
         },
         "woefully": {
           "word": "woefully",
           "lemma": "woefully",
-          "forms": ["woefully", "woeful"],
+          "forms": [
+            "woefully",
+            "woeful"
+          ],
           "phoneticUK": "/ˈwəʊ.fəl.i/",
           "phoneticUS": "/ˈwoʊ.fəl.i/",
           "pos": "adv.",
           "meaningZh": "令人痛心地，严重不足地（常与 inadequate / underprepared 搭配表强烈批评）",
           "mnemonic": "woe（悲痛、灾难）+ -ful + -ly → 糟糕到令人堪忧的程度。",
-          "synonyms": ["dismally", "severely", "deplorably", "pathetically"],
-          "collocations": ["woefully underprepared", "woefully inadequate", "woefully short of"]
+          "synonyms": [
+            "dismally",
+            "severely",
+            "deplorably",
+            "pathetically"
+          ],
+          "collocations": [
+            "woefully underprepared",
+            "woefully inadequate",
+            "woefully short of"
+          ]
         },
         "constitute": {
           "word": "constitute",
           "lemma": "constitute",
-          "forms": ["constitute", "constitutes", "constituted"],
+          "forms": [
+            "constitute",
+            "constitutes",
+            "constituted"
+          ],
           "phoneticUK": "/ˈkɒn.stɪ.tjuːt/",
           "phoneticUS": "/ˈkɑːn.stə.tuːt/",
           "pos": "v.",
           "meaningZh": "构成，被视为，组成（法律与学术写作中精准表达“等同于某种性质”的动词）",
           "mnemonic": "con-（共同）+ stit-（站立、建立，同 institute）+ -ute → 共同确立并构成。",
-          "synonyms": ["amount to", "represent", "comprise", "make up"],
-          "collocations": ["constitute a breach", "constitute a threat", "constitute the majority"]
+          "synonyms": [
+            "amount to",
+            "represent",
+            "comprise",
+            "make up"
+          ],
+          "collocations": [
+            "constitute a breach",
+            "constitute a threat",
+            "constitute the majority"
+          ]
         },
         "breach": {
           "word": "breach",
           "lemma": "breach",
-          "forms": ["breach", "breaches", "breached"],
+          "forms": [
+            "breach",
+            "breaches",
+            "breached"
+          ],
           "phoneticUK": "/briːtʃ/",
           "phoneticUS": "/briːtʃ/",
           "pos": "n. / v.",
           "meaningZh": "违背，突破，破坏（既可指违反协议/法律，也可指突破气候阈值）",
           "mnemonic": "与 break（打破）同源，名词化表示“缺口、违约、突破”。",
-          "synonyms": ["violation", "infringement", "transgression", "contravention"],
-          "collocations": ["a breach of its ambition", "breach a threshold", "in breach of contract"]
+          "synonyms": [
+            "violation",
+            "infringement",
+            "transgression",
+            "contravention"
+          ],
+          "collocations": [
+            "a breach of its ambition",
+            "breach a threshold",
+            "in breach of contract"
+          ]
         },
         "phased": {
           "word": "phase out",
           "lemma": "phase",
-          "forms": ["phase", "phased", "phasing"],
+          "forms": [
+            "phase",
+            "phased",
+            "phasing"
+          ],
           "phoneticUK": "/feɪz/",
           "phoneticUS": "/feɪz/",
           "pos": "phr. v.",
           "meaningZh": "逐步淘汰，分阶段废除（雅思环保与能源转型写作高频短语动词）",
           "mnemonic": "phase（阶段）+ out（退出）→ 分阶段有序退出，区别于一次性骤停。",
-          "synonyms": ["gradually eliminate", "wind down", "discontinue", "retire"],
-          "collocations": ["phase out fossil fuels", "be quickly phased out", "phase in renewables"]
+          "synonyms": [
+            "gradually eliminate",
+            "wind down",
+            "discontinue",
+            "retire"
+          ],
+          "collocations": [
+            "phase out fossil fuels",
+            "be quickly phased out",
+            "phase in renewables"
+          ]
         }
       },
       "quizzes": [
