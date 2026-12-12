@@ -5,6 +5,768 @@
   },
   "articles": [
     {
+      "id": "2017-06-12-attention-is-all-you-need",
+      "date": "2026-12-12",
+      "section": "AI Classic",
+      "source": "arXiv / NeurIPS 2017",
+      "sourceUrl": "https://arxiv.org/abs/1706.03762",
+      "author": "Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones, Aidan N. Gomez, Łukasz Kaiser, Illia Polosukhin",
+      "difficulty": "Band 7.5–8.5",
+      "title": "Attention Is All You Need",
+      "standfirst": "The landmark 2017 Google paper that introduced the Transformer architecture, dispensing with recurrence and convolutions entirely in favor of self-attention.",
+      "summaryZh": "这篇发表于 NeurIPS 2017 的奠基性论文提出了革命性的 Transformer 架构，彻底抛弃了传统的循环神经网络（RNN）与卷积神经网络（CNN），完全依靠自注意力机制（Self-Attention）捕捉序列中的全局依赖关系。该架构不仅在机器翻译质量上刷新了当时的最高纪录，还凭借高度并行化大幅缩短了训练时间，成为当今所有大语言模型（LLM）的核心基石。",
+      "paragraphs": [
+        "Abstract — The dominant sequence transduction models are based on complex recurrent or convolutional neural networks that include an encoder and a decoder. The best performing models also connect the encoder and decoder through an attention mechanism. We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely.",
+        "Experiments on two machine translation tasks show these models to be superior in quality while being more parallelizable and requiring significantly less time to train. Our model achieves 28.4 BLEU on the WMT 2014 English-to-German translation task, improving over the existing best results, including ensembles, by over 2 BLEU. On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature. We show that the Transformer generalizes well to other tasks by applying it successfully to English constituency parsing both with large and limited training data.",
+        "1. Introduction — Recurrent neural networks, long short-term memory and gated recurrent neural networks in particular, have been firmly established as state of the art approaches in sequence modeling and transduction problems such as language modeling and machine translation. Numerous efforts have since continued to push the boundaries of recurrent language models and encoder-decoder architectures.",
+        "Recurrent models typically factor computation along the symbol positions of the input and output sequences. Aligning the positions to steps in computation time, they generate a sequence of hidden states, as a function of the previous hidden state and the input for the current position. This inherently sequential nature precludes parallelization within training examples, which becomes critical at longer sequence lengths, as memory constraints limit batching across examples. Recent work has achieved significant improvements in computational efficiency through factorization tricks and conditional computation, while also improving model performance in case of the latter. The fundamental constraint of sequential computation, however, remains.",
+        "Attention mechanisms have become an integral part of compelling sequence modeling and transduction models in various tasks, allowing modeling of dependencies without regard to their distance in the input or output sequences. In all but a few cases, however, such attention mechanisms are used in conjunction with a recurrent network.",
+        "In this work we propose the Transformer, a model architecture eschewing recurrence and instead relying entirely on an attention mechanism to draw global dependencies between input and output. The Transformer allows for significantly more parallelization and can reach a new state of the art in translation quality after being trained for as little as twelve hours on eight P100 GPUs.",
+        "2. Background — The goal of reducing sequential computation also forms the foundation of the Extended Neural GPU, ByteNet and ConvS2S, all of which use convolutional neural networks as basic building block, computing hidden representations in parallel for all input and output positions. In these models, the number of operations required to relate signals from two arbitrary input or output positions grows in the distance between positions, linearly for ConvS2S and logarithmically for ByteNet. This makes it more difficult to learn dependencies between distant positions. In the Transformer this is reduced to a constant number of operations, albeit at the cost of reduced effective resolution due to averaging attention-weighted positions, an effect we counteract with Multi-Head Attention.",
+        "To the best of our knowledge, however, the Transformer is the first transduction model relying entirely on self-attention to compute representations of its input and output without using sequence-aligned RNNs or convolution.",
+        "3. Model Architecture — Most competitive neural sequence transduction models have an encoder-decoder structure. Here, the encoder maps an input sequence of symbol representations to a sequence of continuous representations. Given those representations, the decoder then generates an output sequence of symbols one element at a time. At each step the model is auto-regressive, consuming the previously generated symbols as additional input when generating the next. The Transformer follows this overall architecture using stacked self-attention and point-wise, fully connected layers for both the encoder and decoder.",
+        "The encoder is composed of a stack of N = 6 identical layers. Each layer has two sub-layers. The first is a multi-head self-attention mechanism, and the second is a simple, position-wise fully connected feed-forward network. We employ a residual connection around each of the two sub-layers, followed by layer normalization. The decoder is also composed of a stack of N = 6 identical layers. In addition to the two sub-layers in each encoder layer, the decoder inserts a third sub-layer, which performs multi-head attention over the output of the encoder stack. We also modify the self-attention sub-layer in the decoder stack to prevent positions from attending to subsequent positions. This masking ensures that the predictions for a given position can depend only on the known outputs at earlier positions.",
+        "An attention function can be described as mapping a query and a set of key-value pairs to an output, where the query, keys, values, and output are all vectors. The output is computed as a weighted sum of the values, where the weight assigned to each value is computed by a compatibility function of the query with the corresponding key. Instead of performing a single attention function with full-dimensional keys, values and queries, we found it beneficial to linearly project them multiple times with different, learned linear projections. Multi-head attention allows the model to jointly attend to information from different representation subspaces at different positions. With a single attention head, averaging inhibits this.",
+        "Since our model contains no recurrence and no convolution, in order for the model to make use of the order of the sequence, we must inject some information about the relative or absolute position of the tokens in the sequence. To this end, we add positional encodings to the input embeddings at the bottoms of the encoder and decoder stacks. We chose sine and cosine functions of different frequencies because we hypothesized it would allow the model to easily learn to attend by relative positions, and because it may allow the model to extrapolate to sequence lengths longer than the ones encountered during training.",
+        "4. Why Self-Attention — Motivating our use of self-attention we consider three desiderata. One is the total computational complexity per layer. Another is the amount of computation that can be parallelized, as measured by the minimum number of sequential operations required. The third is the path length between long-range dependencies in the network. The shorter these paths between any combination of positions in the input and output sequences, the easier it is to learn long-range dependencies. A self-attention layer connects all positions with a constant number of sequentially executed operations, whereas a recurrent layer requires linear sequential operations.",
+        "As side benefit, self-attention could yield more interpretable models. We inspect attention distributions from our models and find that not only do individual attention heads clearly learn to perform different tasks, many appear to exhibit behavior related to the syntactic and semantic structure of the sentences.",
+        "5. Conclusion — In this work, we presented the Transformer, the first sequence transduction model based entirely on attention, replacing the recurrent layers most commonly used in encoder-decoder architectures with multi-headed self-attention. For translation tasks, the Transformer can be trained significantly faster than architectures based on recurrent or convolutional layers. We are excited about the future of attention-based models and plan to extend the Transformer to problems involving input and output modalities other than text and to investigate local, restricted attention mechanisms to efficiently handle large inputs and outputs such as images, audio and video."
+      ],
+      "paragraphAnalyses": [
+        {
+          "index": 0,
+          "translationZh": "【摘要】当前占主导地位的序列转导模型大多基于复杂的循环神经网络或卷积神经网络，且通常包含一个编码器和一个解码器。表现最优的模型还会通过注意力机制将编码器与解码器连接起来。在本文中，我们提出了一种全新的简洁网络架构——Transformer，它完全基于注意力机制，彻底摒弃了循环结构与卷积结构。",
+          "grammar": {
+            "sentence": "We propose a new simple network architecture, the Transformer, based solely on attention mechanisms, dispensing with recurrence and convolutions entirely.",
+            "breakdown": "主干：We propose a new simple network architecture；the Transformer 作同位语；based solely on... 为过去分词短语作后置定语修饰 architecture；句末现在分词短语 dispensing with... 作伴随状语，精准表达“彻底舍弃……”的学术含义，dispense with 是雅思高分替换词（替代 abandon/eliminate）。"
+          }
+        },
+        {
+          "index": 1,
+          "translationZh": "在两项机器翻译任务上的实验表明，这类模型不仅在翻译质量上更胜一筹，还具备更高的并行化程度，所需的训练时间也显著减少。在 WMT 2014 英译德任务中，我们的模型取得了 28.4 的 BLEU 分数，比包括集成模型在内的现有最佳结果高出 2 分以上。在 WMT 2014 英译法任务中，我们的模型在 8 块 GPU 上训练 3.5 天后便创下了 41.8 的单模型最先进 BLEU 分数，而其训练成本仅为文献中最佳模型的一小部分。此外，通过将该模型成功应用于大规模及有限训练数据下的英语成分句法分析，我们也证明了 Transformer 能够很好地泛化到其他任务中。",
+          "grammar": {
+            "sentence": "On the WMT 2014 English-to-French translation task, our model establishes a new single-model state-of-the-art BLEU score of 41.8 after training for 3.5 days on eight GPUs, a small fraction of the training costs of the best models from the literature.",
+            "breakdown": "主干：our model establishes a new... BLEU score of 41.8；after training... 作时间状语；句末名词短语 a small fraction of... 作同位语补充说明前面训练耗时的微不足道（fraction 表“极小一部分”是雅思阅读和写作高频表达）。"
+          }
+        },
+        {
+          "index": 2,
+          "translationZh": "【1. 引言】循环神经网络——尤其是长短期记忆网络（LSTM）和门控循环神经网络（GRU）——已被确立为序列建模及转导问题（如语言建模与机器翻译）的最先进方法。此后，大量研究持续推动着循环语言模型与编码器-解码器架构的性能边界。",
+          "grammar": null
+        },
+        {
+          "index": 3,
+          "translationZh": "循环模型通常沿着输入和输出序列的符号位置来分解计算。通过将序列位置与计算时间步对齐，它们会基于前一时刻的隐藏状态和当前位置的输入，依次生成一连串隐藏状态。这种固有的顺序性阻碍了训练样本内部的并行计算；当序列长度变长时，这一点会变得尤为致命，因为显存限制制约了跨样本的批处理规模。尽管近期研究通过因子分解技巧和条件计算在计算效率上取得了显著提升，并在后者中同时改善了模型性能，但顺序计算这一根本性制约依然存在。",
+          "grammar": {
+            "sentence": "This inherently sequential nature precludes parallelization within training examples, which becomes critical at longer sequence lengths, as memory constraints limit batching across examples.",
+            "breakdown": "主干：This inherently sequential nature precludes parallelization...；which 引导非限制性定语从句修饰前面整个主句现象；as 引导原因状语从句进一步解释为何长序列下并行受阻成为关键瓶颈。preclude（预先阻止、排除）为学术阅读高频动词。"
+          }
+        },
+        {
+          "index": 4,
+          "translationZh": "在各类任务中，注意力机制已成为极具潜力的序列建模与转导模型不可或缺的组成部分，它使得模型能够在不考虑输入或输出序列中距离远近的情况下建模依赖关系。然而，除了极少数例外情况外，这类注意力机制都是与循环网络结合使用的。",
+          "grammar": {
+            "sentence": "Attention mechanisms have become an integral part of compelling sequence modeling and transduction models in various tasks, allowing modeling of dependencies without regard to their distance in the input or output sequences.",
+            "breakdown": "主干：Attention mechanisms have become an integral part of...；现在分词短语 allowing modeling of... 作结果状语；without regard to... 为介词短语作方式状语，意为“无论……、不顾及……”。"
+          }
+        },
+        {
+          "index": 5,
+          "translationZh": "在本研究中，我们提出了 Transformer——一种避开循环结构、完全依赖注意力机制来刻画输入与输出之间全局依赖关系的模型架构。Transformer 实现了显著更高的并行化程度，在 8 块 P100 GPU 上仅训练短短 12 小时，就能在翻译质量上达到全新的最先进水平。",
+          "grammar": {
+            "sentence": "In this work we propose the Transformer, a model architecture eschewing recurrence and instead relying entirely on an attention mechanism to draw global dependencies between input and output.",
+            "breakdown": "主干：we propose the Transformer；a model architecture... 作同位语；两个并列的现在分词短语 eschewing recurrence 和 relying entirely on... 作后置定语修饰 architecture，一抑一扬对比鲜明；不定式 to draw... 作目的状语。"
+          }
+        },
+        {
+          "index": 6,
+          "translationZh": "【2. 研究背景】减少顺序计算同样是 Extended Neural GPU、ByteNet 和 ConvS2S 的核心目标，它们均以卷积神经网络作为基础构建模块，为所有输入和输出位置并行计算隐藏表征。在这些模型中，关联任意两个输入或输出位置信号所需的操作数会随位置距离的增加而增长——ConvS2S 呈线性增长，ByteNet 呈对数增长。这使得学习远距离位置之间的依赖关系变得更加困难。而在 Transformer 中，这一操作数被缩减为常数级，尽管其代价是由对注意力加权位置求平均所导致的有效分辨率下降，但我们通过多头注意力机制（Multi-Head Attention）抵消了这一影响。",
+          "grammar": {
+            "sentence": "In the Transformer this is reduced to a constant number of operations, albeit at the cost of reduced effective resolution due to averaging attention-weighted positions, an effect we counteract with Multi-Head Attention.",
+            "breakdown": "主干：this is reduced to a constant number of operations；albeit 引导让步状语（意为“尽管”，雅思写作高分连接词）；at the cost of... 表“以……为代价”；句末 an effect we counteract... 为同位语从句（省略了关系代词 that/which），counteract 表“抵消、中和”。"
+          }
+        },
+        {
+          "index": 7,
+          "translationZh": "然而，据我们所知，Transformer 是首个完全依赖自注意力来计算输入和输出表征，而不使用按序列对齐的 RNN 或卷积的转导模型。",
+          "grammar": null
+        },
+        {
+          "index": 8,
+          "translationZh": "【3. 模型架构】大多数具有竞争力的神经序列转导模型都采用编码器-解码器结构。在此结构中，编码器将输入符号表征序列映射为连续表征序列；随后，解码器基于这些连续表征，每次生成一个元素来输出符号序列。在每一步中，模型都是自回归的，即在生成下一个符号时会将先前已生成的符号作为额外输入。Transformer 沿用了这一整体架构，在编码器和解码器中均采用了堆叠的自注意力层与逐点全连接层。",
+          "grammar": {
+            "sentence": "At each step the model is auto-regressive, consuming the previously generated symbols as additional input when generating the next.",
+            "breakdown": "主干：the model is auto-regressive；现在分词短语 consuming... 作伴随状语具体解释“自回归（auto-regressive）”的工作机制；when generating the next 为“连词 + 现在分词”的时间状语省略结构（完整为 when it generates the next symbol）。"
+          }
+        },
+        {
+          "index": 9,
+          "translationZh": "编码器由 N = 6 个相同层堆叠而成，每层包含两个子层：第一层是多头自注意力机制，第二层是简单的逐位置全连接前馈网络。我们在每个子层周围使用残差连接，随后进行层归一化。解码器同样由 N = 6 个相同层堆叠而成。除了每个编码器层中的两个子层外，解码器还插入了第三个子层，用于对编码器栈的输出执行多头注意力。我们还修改了解码器栈中的自注意力子层，以防止当前位置关注到后续位置。这种掩码机制确保了对某一位置的预测只能依赖于更早位置的已知输出。",
+          "grammar": {
+            "sentence": "We also modify the self-attention sub-layer in the decoder stack to prevent positions from attending to subsequent positions.",
+            "breakdown": "主干：We modify the self-attention sub-layer...；不定式 to prevent... 作目的状语；prevent A from doing B 为经典固定搭配，attend to 在此语境中意为“关注、注意（某位置的上下文信息）”。"
+          }
+        },
+        {
+          "index": 10,
+          "translationZh": "注意力函数可以描述为将一个查询（query）和一组键值对（key-value pairs）映射到一个输出，其中查询、键、值和输出均为向量。输出通过值的加权和计算得出，而分配给每个值的权重则由查询与对应键的兼容性函数计算得到。我们发现，与其使用全维度的键、值和查询执行单次注意力函数，不如通过不同的学习线性投影将它们多次线性投影到低维空间。多头注意力机制使模型能够同时关注来自不同位置、不同表示子空间的信息；若仅使用单头注意力，求平均的操作会抑制这种能力。",
+          "grammar": {
+            "sentence": "Multi-head attention allows the model to jointly attend to information from different representation subspaces at different positions.",
+            "breakdown": "主干：Multi-head attention allows the model to... attend to information...；副词 jointly（共同地、联合地）修饰不定式，精准点明多头并行的核心优势；两个介词短语 from... 和 at... 层层限定信息来源。"
+          }
+        },
+        {
+          "index": 11,
+          "translationZh": "由于我们的模型既不包含循环也不包含卷积，为了让模型利用序列的顺序信息，我们必须在序列中注入关于词元相对或绝对位置的信息。为此，我们在编码器和解码器栈底部的输入嵌入向量中加入了“位置编码”。我们选用了不同频率的正弦和余弦函数，因为我们假设这能让模型轻松学会按相对位置进行关注，并且还可能使模型外推至比训练期间所见更长的序列长度。",
+          "grammar": {
+            "sentence": "We chose sine and cosine functions of different frequencies because we hypothesized it would allow the model to easily learn to attend by relative positions, and because it may allow the model to extrapolate to sequence lengths longer than the ones encountered during training.",
+            "breakdown": "主干：We chose sine and cosine functions...；由两个并列的 because 引导的原因状语从句组成（because..., and because...），逻辑清晰地阐述科研选型的双重动机；longer than the ones encountered... 为形容词短语后置修饰 sequence lengths，encountered 为过去分词作定语。"
+          }
+        },
+        {
+          "index": 12,
+          "translationZh": "【4. 为何选择自注意力】为了论证我们采用自注意力的合理性，我们考量了三个理想指标：第一是每层的总计算复杂度；第二是可并行化的计算量，以所需的最少顺序操作数来衡量；第三是网络中长距离依赖之间的路径长度。输入和输出序列中任意位置组合之间的路径越短，学习长距离依赖关系就越容易。自注意力层只需常数级的顺序操作即可连接所有位置，而循环层则需要线性级的顺序操作。",
+          "grammar": {
+            "sentence": "The shorter these paths between any combination of positions in the input and output sequences, the easier it is to learn long-range dependencies.",
+            "breakdown": "经典比较级句型“the + 比较级..., the + 比较级...”：越……就越……。前半句省略了系动词 are（The shorter these paths ... [are]），后半句用形式主语 it 代替真正主语 to learn long-range dependencies，结构凝练地道。"
+          }
+        },
+        {
+          "index": 13,
+          "translationZh": "作为一个额外优势，自注意力还能带来更具可解释性的模型。我们检查了模型中的注意力分布，发现不仅单个注意力头明确学会了执行不同的任务，许多注意力头还展现出与句子句法及语义结构相关的行为特征。",
+          "grammar": null
+        },
+        {
+          "index": 14,
+          "translationZh": "【5. 结语】在本研究中，我们提出了 Transformer——首个完全基于注意力的序列转导模型，用多头自注意力取代了编码器-解码器架构中最常用的循环层。在翻译任务上，Transformer 的训练速度远快于基于循环或卷积层的架构。我们对基于注意力模型的未来充满期待，并计划将 Transformer 拓展至文本以外的输入与输出模态问题，同时研究局部受限的注意力机制，以高效处理图像、音频和视频等大规模输入输出。",
+          "grammar": null
+        }
+      ],
+      "vocabulary": {
+        "dominant": {
+          "word": "dominant",
+          "lemma": "dominant",
+          "forms": [
+            "dominant"
+          ],
+          "phoneticUK": "/ˈdɒm.ɪ.nənt/",
+          "phoneticUS": "/ˈdɑː.mə.nənt/",
+          "pos": "adj.",
+          "meaningZh": "占主导地位的，主流的，支配性的（论文开篇即用 dominant 确立旧范式的地位，引出后文颠覆）",
+          "mnemonic": "词根 domin-（主人、统治，同 dominate / domain）+ -ant（……的）→ 处于统治地位的，即“占主导地位的”。",
+          "synonyms": [
+            "predominant",
+            "prevailing",
+            "leading",
+            "prevalent"
+          ],
+          "collocations": [
+            "dominant paradigm",
+            "dominant approach",
+            "remain dominant"
+          ]
+        },
+        "solely": {
+          "word": "solely",
+          "lemma": "solely",
+          "forms": [
+            "solely"
+          ],
+          "phoneticUK": "/ˈsəʊl.li/",
+          "phoneticUS": "/ˈsoʊl.li/",
+          "pos": "adv.",
+          "meaningZh": "完全地，仅仅，唯一地（强调 Transformer “仅靠”注意力机制，不依赖任何其他结构）",
+          "mnemonic": "sole（唯一的、单独的）+ -ly → 唯一地、完全地。",
+          "synonyms": [
+            "exclusively",
+            "entirely",
+            "purely",
+            "only"
+          ],
+          "collocations": [
+            "based solely on",
+            "rely solely on",
+            "solely responsible for"
+          ]
+        },
+        "dispensing": {
+          "word": "dispense",
+          "lemma": "dispense",
+          "forms": [
+            "dispense",
+            "dispensing",
+            "dispensed",
+            "dispenses"
+          ],
+          "phoneticUK": "/dɪˈspens/",
+          "phoneticUS": "/dɪˈspens/",
+          "pos": "v.",
+          "meaningZh": "省去，摒弃，免除（固定搭配 dispense with 意为“不再需要、彻底舍弃”）",
+          "mnemonic": "dis-（分开）+ pens（花费、称重）+ -e → 分发出去不用留着，引申为 dispense with“省去、舍弃”。",
+          "synonyms": [
+            "do away with",
+            "eliminate",
+            "discard",
+            "abandon"
+          ],
+          "collocations": [
+            "dispense with recurrence",
+            "dispense with formalities",
+            "completely dispense with"
+          ]
+        },
+        "superior": {
+          "word": "superior",
+          "lemma": "superior",
+          "forms": [
+            "superior"
+          ],
+          "phoneticUK": "/suːˈpɪə.ri.ər/",
+          "phoneticUS": "/suːˈpɪr.i.ɚ/",
+          "pos": "adj.",
+          "meaningZh": "更胜一筹的，优越的，更高的（学术比较常用 superior in quality 或 superior to）",
+          "mnemonic": "super-（在上面、超过）+ -ior（比较级后缀）→ 位置在上面的，即“更优越的”。",
+          "synonyms": [
+            "better",
+            "preferable",
+            "unsurpassed",
+            "preeminent"
+          ],
+          "collocations": [
+            "superior in quality",
+            "far superior to",
+            "technically superior"
+          ]
+        },
+        "fraction": {
+          "word": "fraction",
+          "lemma": "fraction",
+          "forms": [
+            "fraction",
+            "fractions"
+          ],
+          "phoneticUK": "/ˈfræk.ʃən/",
+          "phoneticUS": "/ˈfræk.ʃən/",
+          "pos": "n.",
+          "meaningZh": "极小一部分，微小份额，分数（a small fraction of 是雅思数据对比的高频黄金表达）",
+          "mnemonic": "词根 fract-（打碎、折断，同 fracture 骨折）+ -ion → 敲碎后的一小块，即“极小一部分”。",
+          "synonyms": [
+            "tiny portion",
+            "small proportion",
+            "tiny part",
+            "segment"
+          ],
+          "collocations": [
+            "a small fraction of",
+            "at a fraction of the cost",
+            "only a fraction"
+          ]
+        },
+        "generalizes": {
+          "word": "generalize",
+          "lemma": "generalize",
+          "forms": [
+            "generalize",
+            "generalizes",
+            "generalized",
+            "generalizing"
+          ],
+          "phoneticUK": "/ˈdʒen.ər.əl.aɪz/",
+          "phoneticUS": "/ˈdʒen.ɚ.əl.aɪz/",
+          "pos": "v.",
+          "meaningZh": "泛化，推广，概括（机器学习中指模型将在某任务/训练集上学到的能力推广到新任务上）",
+          "mnemonic": "general（普遍的、通用的）+ -ize（使……）→ 使适用于普遍情况，即“泛化、推广”。",
+          "synonyms": [
+            "transfer",
+            "extrapolate",
+            "broaden",
+            "apply broadly"
+          ],
+          "collocations": [
+            "generalize well to",
+            "generalize across tasks",
+            "ability to generalize"
+          ]
+        },
+        "inherently": {
+          "word": "inherently",
+          "lemma": "inherently",
+          "forms": [
+            "inherently"
+          ],
+          "phoneticUK": "/ɪnˈher.ənt.li/",
+          "phoneticUS": "/ɪnˈhɪr.ənt.li/",
+          "pos": "adv.",
+          "meaningZh": "固有地，内在地，天生地（指某种属性是事物本质自带、无法剥离的）",
+          "mnemonic": "in-（向内）+ her（粘附，同 adhere）+ -ent + -ly → 天生粘附在内部的属性，即“固有地”。",
+          "synonyms": [
+            "intrinsically",
+            "innately",
+            "fundamentally",
+            "essentially"
+          ],
+          "collocations": [
+            "inherently sequential",
+            "inherently flawed",
+            "inherently complex"
+          ]
+        },
+        "precludes": {
+          "word": "preclude",
+          "lemma": "preclude",
+          "forms": [
+            "preclude",
+            "precludes",
+            "precluded",
+            "precluding"
+          ],
+          "phoneticUK": "/prɪˈkluːd/",
+          "phoneticUS": "/prɪˈkluːd/",
+          "pos": "v.",
+          "meaningZh": "阻止，排除，使……成为不可能（比 prevent 更正式的学术书面词汇）",
+          "mnemonic": "pre-（预先）+ clud（关闭，同 exclude / include）+ -e → 提前把门关上，即“阻止、排除”。",
+          "synonyms": [
+            "prevent",
+            "rule out",
+            "prohibit",
+            "obviate"
+          ],
+          "collocations": [
+            "preclude parallelization",
+            "preclude the possibility",
+            "effectively preclude"
+          ]
+        },
+        "constraints": {
+          "word": "constraint",
+          "lemma": "constraint",
+          "forms": [
+            "constraint",
+            "constraints"
+          ],
+          "phoneticUK": "/kənˈstreɪnt/",
+          "phoneticUS": "/kənˈstreɪnt/",
+          "pos": "n.",
+          "meaningZh": "限制，制约因素，约束条件（雅思写作与阅读讨论资源/技术瓶颈的必备词）",
+          "mnemonic": "con-（共同）+ strain（拉紧，同 restrain）+ -t → 紧紧拉住捆绑，即“约束、限制”。",
+          "synonyms": [
+            "limitation",
+            "restriction",
+            "bottleneck",
+            "restraint"
+          ],
+          "collocations": [
+            "memory constraints",
+            "fundamental constraint",
+            "impose constraints on"
+          ]
+        },
+        "integral": {
+          "word": "integral",
+          "lemma": "integral",
+          "forms": [
+            "integral"
+          ],
+          "phoneticUK": "/ˈɪn.tɪ.ɡrəl/",
+          "phoneticUS": "/ˈɪn.t̬ə.ɡrəl/",
+          "pos": "adj.",
+          "meaningZh": "不可或缺的，核心组成的，完整的（an integral part of 是雅思写作替代 important part 的地道表达）",
+          "mnemonic": "词根 integr-（完整，同 integrate）+ -al → 构成完整整体所必需的，即“不可或缺的”。",
+          "synonyms": [
+            "essential",
+            "indispensable",
+            "vital",
+            "fundamental"
+          ],
+          "collocations": [
+            "an integral part of",
+            "integral component",
+            "integral to the process"
+          ]
+        },
+        "compelling": {
+          "word": "compelling",
+          "lemma": "compelling",
+          "forms": [
+            "compelling"
+          ],
+          "phoneticUK": "/kəmˈpel.ɪŋ/",
+          "phoneticUS": "/kəmˈpel.ɪŋ/",
+          "pos": "adj.",
+          "meaningZh": "极具说服力的，引人注目的，出色的",
+          "mnemonic": "com-（加强）+ pell（推、驱动）+ -ing → 强有力地推动人去相信或接受的，即“有说服力的”。",
+          "synonyms": [
+            "persuasive",
+            "convincing",
+            "impressive",
+            "powerful"
+          ],
+          "collocations": [
+            "compelling evidence",
+            "compelling models",
+            "compelling reason"
+          ]
+        },
+        "conjunction": {
+          "word": "conjunction",
+          "lemma": "conjunction",
+          "forms": [
+            "conjunction"
+          ],
+          "phoneticUK": "/kənˈdʒʌŋk.ʃən/",
+          "phoneticUS": "/kənˈdʒʌŋk.ʃən/",
+          "pos": "n.",
+          "meaningZh": "结合，联合，连词（固定短语 in conjunction with 意为“与……共同/结合使用”）",
+          "mnemonic": "con-（共同）+ junct（连接，同 junction 交叉口）+ -ion → 连接到一起，即“结合”。",
+          "synonyms": [
+            "combination",
+            "collaboration",
+            "tandem",
+            "association"
+          ],
+          "collocations": [
+            "in conjunction with",
+            "used in conjunction with",
+            "work in conjunction"
+          ]
+        },
+        "eschewing": {
+          "word": "eschew",
+          "lemma": "eschew",
+          "forms": [
+            "eschew",
+            "eschewing",
+            "eschewed",
+            "eschews"
+          ],
+          "phoneticUK": "/ɪsˈtʃuː/",
+          "phoneticUS": "/ɪsˈtʃuː/",
+          "pos": "v.",
+          "meaningZh": "刻意避开，回避，弃用（Band 8+ 高级书面动词，比 avoid 更显学术格调）",
+          "mnemonic": "谐音“一脚踢出（es-chew）”→ 坚决避开不用，即“回避、摒弃”。",
+          "synonyms": [
+            "avoid",
+            "shun",
+            "abstain from",
+            "forgo"
+          ],
+          "collocations": [
+            "eschew recurrence",
+            "eschew traditional methods",
+            "deliberately eschew"
+          ]
+        },
+        "arbitrary": {
+          "word": "arbitrary",
+          "lemma": "arbitrary",
+          "forms": [
+            "arbitrary"
+          ],
+          "phoneticUK": "/ˈɑː.bɪ.trər.i/",
+          "phoneticUS": "/ˈɑːr.bə.trer.i/",
+          "pos": "adj.",
+          "meaningZh": "任意的，随意的，武断的（数学与计算机语境常指“任意选取的”两个位置）",
+          "mnemonic": "词根 arbitr-（判断、仲裁，同 arbiter）+ -ary → 全凭个人主观判断决定的，即“任意的”。",
+          "synonyms": [
+            "random",
+            "discretionary",
+            "unconstrained",
+            "any"
+          ],
+          "collocations": [
+            "two arbitrary positions",
+            "arbitrary choice",
+            "seemingly arbitrary"
+          ]
+        },
+        "albeit": {
+          "word": "albeit",
+          "lemma": "albeit",
+          "forms": [
+            "albeit"
+          ],
+          "phoneticUK": "/ɔːlˈbiː.ɪt/",
+          "phoneticUS": "/ɑːlˈbiː.ɪt/",
+          "pos": "conj.",
+          "meaningZh": "尽管，虽然（后接短语或形容词，不接完整句子，是雅思写作加分极高的让步连词）",
+          "mnemonic": "all + be + it 的缩合形式（虽然它是……）→ 尽管，虽然。",
+          "synonyms": [
+            "although",
+            "though",
+            "even though",
+            "notwithstanding"
+          ],
+          "collocations": [
+            "albeit at the cost of",
+            "albeit slowly",
+            "albeit on a smaller scale"
+          ]
+        },
+        "counteract": {
+          "word": "counteract",
+          "lemma": "counteract",
+          "forms": [
+            "counteract",
+            "counteracts",
+            "counteracted",
+            "counteracting"
+          ],
+          "phoneticUK": "/ˌkaʊn.tərˈækt/",
+          "phoneticUS": "/ˌkaʊn.t̬ɚˈækt/",
+          "pos": "v.",
+          "meaningZh": "抵消，中和，对抗（指采取措施减轻或消除某种负面效应）",
+          "mnemonic": "counter-（相反、对抗）+ act（作用）→ 反向起作用，即“抵消”。",
+          "synonyms": [
+            "offset",
+            "neutralize",
+            "mitigate",
+            "compensate for"
+          ],
+          "collocations": [
+            "counteract this effect",
+            "counteract negative impacts",
+            "effectively counteract"
+          ]
+        },
+        "consume": {
+          "word": "consuming",
+          "lemma": "consume",
+          "forms": [
+            "consume",
+            "consuming",
+            "consumed",
+            "consumes"
+          ],
+          "phoneticUK": "/kənˈsjuːm/",
+          "phoneticUS": "/kənˈsuːm/",
+          "pos": "v.",
+          "meaningZh": "接收，读取，消耗（计算机语境常指算法“读入/消费”输入数据）",
+          "mnemonic": "con-（全部）+ sum（拿取，同 assume / resume）+ -e → 全部拿取进来用掉，即“消耗、读取”。",
+          "synonyms": [
+            "ingest",
+            "process",
+            "absorb",
+            "take in"
+          ],
+          "collocations": [
+            "consume input",
+            "time-consuming",
+            "consume resources"
+          ]
+        },
+        "subsequent": {
+          "word": "subsequent",
+          "lemma": "subsequent",
+          "forms": [
+            "subsequent"
+          ],
+          "phoneticUK": "/ˈsʌb.sɪ.kwənt/",
+          "phoneticUS": "/ˈsʌb.sɪ.kwənt/",
+          "pos": "adj.",
+          "meaningZh": "随后的，后面的，紧接着的（文中指解码器不能偷看“后续”未生成的词元位置）",
+          "mnemonic": "sub-（在后面、紧接着）+ sequ（跟随，同 sequence）+ -ent → 紧跟在后面的，即“随后的”。",
+          "synonyms": [
+            "following",
+            "later",
+            "ensuing",
+            "succeeding"
+          ],
+          "collocations": [
+            "subsequent positions",
+            "subsequent studies",
+            "in subsequent years"
+          ]
+        },
+        "compatibility": {
+          "word": "compatibility",
+          "lemma": "compatibility",
+          "forms": [
+            "compatibility"
+          ],
+          "phoneticUK": "/kəmˌpæt.əˈbɪl.ə.ti/",
+          "phoneticUS": "/kəmˌpæt̬.əˈbɪl.ə.t̬i/",
+          "pos": "n.",
+          "meaningZh": "兼容性，匹配度，相容性（在注意力机制中指 Query 与 Key 之间的相关性匹配程度）",
+          "mnemonic": "com-（共同）+ pat（承受、适应）+ -ible + -ity → 能够共同和谐共处的性质，即“兼容性、匹配度”。",
+          "synonyms": [
+            "alignment",
+            "affinity",
+            "match",
+            "consistency"
+          ],
+          "collocations": [
+            "compatibility function",
+            "high compatibility",
+            "ensure compatibility"
+          ]
+        },
+        "inhibits": {
+          "word": "inhibit",
+          "lemma": "inhibit",
+          "forms": [
+            "inhibit",
+            "inhibits",
+            "inhibited",
+            "inhibiting"
+          ],
+          "phoneticUK": "/ɪnˈhɪb.ɪt/",
+          "phoneticUS": "/ɪnˈhɪb.ɪt/",
+          "pos": "v.",
+          "meaningZh": "抑制，阻碍，约束（学术高频词，对应下文“单头注意力求平均会抑制多子空间表达”）",
+          "mnemonic": "in-（向内）+ hibit（握住，同 prohibit）→ 往里死死握住不让发挥，即“抑制”。",
+          "synonyms": [
+            "hinder",
+            "suppress",
+            "impede",
+            "restrict"
+          ],
+          "collocations": [
+            "inhibit learning",
+            "inhibit growth",
+            "significantly inhibit"
+          ]
+        },
+        "hypothesized": {
+          "word": "hypothesize",
+          "lemma": "hypothesize",
+          "forms": [
+            "hypothesize",
+            "hypothesized",
+            "hypothesizes",
+            "hypothesizing"
+          ],
+          "phoneticUK": "/haɪˈpɒθ.ə.saɪz/",
+          "phoneticUS": "/haɪˈpɑː.θə.saɪz/",
+          "pos": "v.",
+          "meaningZh": "假设，假定，推测（科研论文陈述设计动机或理论猜想的核心动词）",
+          "mnemonic": "hypo-（在下面、未证实的）+ thes（放置，同 thesis）+ -ize → 先提出一个尚未证实的论点，即“假设”。",
+          "synonyms": [
+            "theorize",
+            "speculate",
+            "posit",
+            "conjecture"
+          ],
+          "collocations": [
+            "hypothesize that",
+            "initially hypothesized",
+            "researchers hypothesize"
+          ]
+        },
+        "extrapolate": {
+          "word": "extrapolate",
+          "lemma": "extrapolate",
+          "forms": [
+            "extrapolate",
+            "extrapolated",
+            "extrapolates",
+            "extrapolating"
+          ],
+          "phoneticUK": "/ɪkˈstræp.ə.leɪt/",
+          "phoneticUS": "/ɪkˈstræp.ə.leɪt/",
+          "pos": "v.",
+          "meaningZh": "外推，推断，延伸适用（指从已知训练长度推广到更长的未知序列）",
+          "mnemonic": "extra-（超出、外部）+ pol（修饰、推算）+ -ate → 向已知范围之外推算延伸，即“外推”。",
+          "synonyms": [
+            "project",
+            "extend",
+            "infer",
+            "generalize"
+          ],
+          "collocations": [
+            "extrapolate to longer sequences",
+            "extrapolate from data",
+            "safely extrapolate"
+          ]
+        },
+        "desiderata": {
+          "word": "desiderata",
+          "lemma": "desideratum",
+          "forms": [
+            "desiderata",
+            "desideratum"
+          ],
+          "phoneticUK": "/dɪˌzɪd.əˈrɑː.tə/",
+          "phoneticUS": "/dɪˌzɪd.əˈreɪ.t̬ə/",
+          "pos": "n.",
+          "meaningZh": "理想要求，必备条件，亟需之物（desideratum 的复数，学术写作极高阶词汇）",
+          "mnemonic": "与 desire（渴望）同源 → 人们渴望达到的理想标准，即“必备条件、理想指标”。",
+          "synonyms": [
+            "requirements",
+            "criteria",
+            "essentials",
+            "prerequisites"
+          ],
+          "collocations": [
+            "consider three desiderata",
+            "key desiderata",
+            "design desiderata"
+          ]
+        },
+        "interpretable": {
+          "word": "interpretable",
+          "lemma": "interpretable",
+          "forms": [
+            "interpretable"
+          ],
+          "phoneticUK": "/ɪnˈtɜː.prɪ.tə.bəl/",
+          "phoneticUS": "/ɪnˈtɝː.prɪ.t̬ə.bəl/",
+          "pos": "adj.",
+          "meaningZh": "可解释的，可理解的（AI 领域核心术语，指模型决策过程透明、人类可剖析）",
+          "mnemonic": "interpret（解释、口译）+ -able（能够……的）→ 能够被解释清楚的。",
+          "synonyms": [
+            "explainable",
+            "transparent",
+            "intelligible",
+            "understandable"
+          ],
+          "collocations": [
+            "interpretable models",
+            "highly interpretable",
+            "human-interpretable"
+          ]
+        }
+      },
+      "quizzes": [
+        {
+          "id": 1,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "Before the Transformer, attention mechanisms were almost always combined with recurrent neural networks rather than used on their own.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 0,
+          "explanationZh": "答案为 TRUE。原文第 5 段（¶5，1. Introduction）明确指出：“In all but a few cases, however, such attention mechanisms are used in conjunction with a recurrent network.”（除极少数情况外，此类注意力机制都是与循环网络结合使用的），这与题干中的“almost always combined with recurrent neural networks”完全对应。"
+        },
+        {
+          "id": 2,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "The authors selected sinusoidal positional encodings exclusively because they achieved significantly higher BLEU scores than learned positional embeddings.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 12 段（¶12，Positional Encoding）指出，作者选择正弦和余弦函数的原因有两个：一是假设它能让模型更容易学会按相对位置关注（attend by relative positions），二是它可能让模型外推到比训练时更长的序列（extrapolate to sequence lengths longer than the ones encountered during training），而非“仅因为其 BLEU 分数显著更高”。"
+        },
+        {
+          "id": 3,
+          "type": "MULTIPLE CHOICE",
+          "question": "According to Section 4 (Why Self-Attention), what key advantage does a self-attention layer have over a recurrent layer when connecting any two positions in a sequence?",
+          "options": [
+            "A. It eliminates the need for any matrix multiplication during training.",
+            "B. It connects all positions using a constant number of sequential operations.",
+            "C. It prevents the model from learning long-range syntactic dependencies.",
+            "D. It requires linearly increasing operations as the distance between tokens grows."
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 B。原文第 13 段（¶13，4. Why Self-Attention）明确指出：“A self-attention layer connects all positions with a constant number of sequentially executed operations, whereas a recurrent layer requires linear sequential operations.”（自注意力层用常数级的顺序操作连接所有位置，而循环层需要线性级的顺序操作）。A 项无中生有；C 项与原文“easier to learn long-range dependencies”相反；D 项混淆了 ConvS2S 与自注意力。"
+        }
+      ]
+    },
+    {
       "id": "2026-12-11-ai-human-creative-writing-diversity",
       "date": "2026-12-11",
       "section": "Technology",
