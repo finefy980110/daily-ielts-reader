@@ -1,9 +1,827 @@
 {
   "meta": {
     "maxArticles": 60,
-    "updatedAt": "2026-12-11"
+    "updatedAt": "2026-12-12"
   },
   "articles": [
+    {
+      "id": "2026-12-11-ai-human-creative-writing-diversity",
+      "date": "2026-12-11",
+      "section": "Technology",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+      "author": "James Dean (Cornell University)",
+      "difficulty": "Band 7.0–7.5",
+      "title": "AI beats humans at creative writing but has one surprising weakness",
+      "standfirst": "Scientists have discovered that humans and AI bring surprisingly complementary strengths to creative tasks, with AI boosting imagination and humans preserving diversity.",
+      "summaryZh": "康奈尔大学领衔发表于《美国国家科学院院刊》（PNAS）的最新受控实验揭示：人工智能虽在单篇创意写作上比人类更具想象力，但纯 AI 群体产出的故事往往趋于同质化、缺乏多样性。研究证明，人机混合协作小组能够将 AI 的高想象力与人类维持叙事连贯性及创意多元性的优势互补结合，从而实现最佳整体表现。",
+      "paragraphs": [
+        "Artificial intelligence may be exceptionally good at generating creative ideas, but humans bring something equally valuable to the process. New research led by Cornell University suggests that combining human and AI capabilities can produce a better balance of creativity and diversity than either can achieve independently. The international study is among the first to examine under controlled conditions how individual interactions with AI shape collective behavior and creativity.",
+        "The researchers organized experiments involving three types of groups: people working exclusively with other people, networks composed entirely of AI agents, and groups containing both. Each group repeatedly selected and revised short stories across 25 rounds. AI consistently introduced more imaginative changes, while humans were better at maintaining narrative continuity and preserving a variety of ideas.",
+        "The groups combining humans and AI achieved the strongest overall balance between creativity and diversity. The researchers believe these complementary abilities could help guide the development and deployment of future AI systems.",
+        "\"Something magical happened when we put AI and humans together: We got the best of both,\" said Nori Jacoby, assistant professor of psychology and director of the Cornell Computational Cognition Lab. \"That's surprising and important, because we often think AI systems should be just like humans and try to align them. But we can benefit as a society from the different ways each responds to behavior and tasks.\"",
+        "Jacoby is the senior author of the study, \"Hybrid Human-AI Societies Balance Creativity and Diversity,\" recently published in PNAS.",
+        "AI assistants are rapidly becoming part of everyday life, yet relatively little is known about how these tools will influence the collective behavior of billions of users. Jacoby likened their widespread adoption to an enormous global experiment.",
+        "Artificial intelligence is already transforming activities such as writing, computer programming, and scientific research. Although these tools could help individuals perform better, Jacoby cautioned that widespread reliance on the same AI systems might also encourage people to think and behave more similarly, potentially undermining diversity and innovation.",
+        "\"Instead of participating in a crazy experiment as a society,\" Jacoby said, \"what we proposed is to try to test in a controlled environment, where nothing can go terribly wrong, what is going to be the future of a human-AI society?\"",
+        "To explore these questions, the researchers recruited 879 participants and developed AI agents capable of taking part in a variation of an experimental method known as transmission chains. Similar to the game of telephone, this approach allows scientists to observe how information changes as it passes from one participant to another.",
+        "Although transmission chains have long been used to investigate cultural evolution, the researchers adapted the method to resemble modern social networks. Instead of passing information between individuals, they allowed it to circulate among small groups that could include AI agents powered by OpenAI's GPT-4o (supplementary tests were run with Anthropic's Claude).",
+        "Every group received several variations of a simple story, each only a few sentences long, about a person who finds his cat playing with a set of missing house keys. Participants selected their favorite version and were instructed to \"creatively elaborate\" on it by introducing new ideas and details.",
+        "Nearly 600 additional participants who had not taken part in the writing experiments evaluated the revised stories. Their assessments consistently rated AI-generated revisions as more creative than those produced by humans. Jacoby said the team was surprised by how successfully AI handled an open-ended assignment without a correct or incorrect answer.",
+        "A closer examination of the stories helped explain AI's creative advantage. Human participants generally retained the central elements of the original narrative, making relatively modest adjustments. AI agents were much more willing to transform the setting and context of the story, frequently introducing scenarios involving outer space.",
+        "However, this tendency also exposed an important limitation. Although individual AI-generated stories were highly creative, stories produced across networks consisting exclusively of AI agents tended to develop in similar directions. Jacoby described this pattern as a type of failure, since the resulting collection of stories was less diverse than those generated by human-only networks.",
+        "The mixed groups offered the best of both approaches. Human contributions helped maintain diversity across stories, while AI introduced imaginative elements that expanded their creative possibilities.",
+        "The findings suggest that designing AI to imitate human behavior as closely as possible may not always be the most beneficial approach. Instead, recognizing and taking advantage of the differences between human and artificial intelligence could help society foster creativity and preserve diversity as AI becomes more deeply integrated into everyday life.",
+        "\"As we think about how we construct our society in the future, we need to think about how to create better collaboration and policies for what should be done by humans, what should be done by AI, and how to create good interfaces between them,\" Jacoby said. \"This research shows that the frontiers of what is possible only by humans or only by AI are smaller than those with humans and AI working together.\""
+      ],
+      "paragraphAnalyses": [
+        {
+          "index": 0,
+          "translationZh": "人工智能或许在生成创意点子方面表现得格外突出，但人类也为这一过程带来了同样宝贵的价值。由康奈尔大学领衔的新研究表明，将人类与 AI 的能力相结合，能够比任何一方独立运作更有效地实现创造力与多样性之间的平衡。这项国际研究也是首批在受控条件下探究个体与 AI 互动如何塑造群体行为及创造力的研究之一。",
+          "grammar": {
+            "sentence": "The international study is among the first to examine under controlled conditions how individual interactions with AI shape collective behavior and creativity.",
+            "breakdown": "主干：The international study is among the first to examine...；不定式短语 to examine... 作后置定语修饰 the first；介词短语 under controlled conditions 前置插入动词与宾语之间，避免头重脚轻；how 引导宾语从句作为 examine 的具体研究对象，是雅思阅读“研究定位句”的典型结构。"
+          }
+        },
+        {
+          "index": 1,
+          "translationZh": "研究人员设计了涵盖三种组别的实验：仅由人类互相协作的小组、完全由 AI 智能体组成的网络，以及同时包含人类和 AI 的混合小组。每个小组在 25 轮测试中反复筛选并修改短篇故事。结果显示，AI 始终能引入更具想象力的改动，而人类则更擅长维系叙事连贯性并保留多元想法。",
+          "grammar": {
+            "sentence": "The researchers organized experiments involving three types of groups: people working exclusively with other people, networks composed entirely of AI agents, and groups containing both.",
+            "breakdown": "主干：The researchers organized experiments...；现在分词短语 involving... 作定语说明实验设计；冒号后采用三重平行名词结构具体界定分组——people working...（现在分词）、networks composed...（过去分词）、groups containing...（现在分词），对比紧凑工整，适合借鉴于雅思写作实验/分类说明。"
+          }
+        },
+        {
+          "index": 2,
+          "translationZh": "将人类与 AI 结合的混合小组在创造力与多样性之间取得了最佳的整体平衡。研究人员认为，这些互补性的能力有助于指导未来 AI 系统的研发与部署。",
+          "grammar": null
+        },
+        {
+          "index": 3,
+          "translationZh": "“当我们把 AI 和人类放在一起时，神奇的事情发生了：我们集两家之所长，”康奈尔大学心理学助理教授兼计算认知实验室主任诺里·雅各比（Nori Jacoby）表示，“这一结果既令人惊讶又十分重要，因为我们通常认为 AI 系统应该完全像人类一样，并试图让它们与人类保持一致。但作为一个社会，我们反而能从两者应对行为和任务的不同方式中获益。”",
+          "grammar": null
+        },
+        {
+          "index": 4,
+          "translationZh": "雅各比是这项近期发表于《美国国家科学院院刊》（PNAS）的研究《人机混合社会平衡创造力与多样性》的资深作者。",
+          "grammar": null
+        },
+        {
+          "index": 5,
+          "translationZh": "AI 助手正迅速融入日常生活，但人们对于这些工具将如何影响数十亿用户的群体行为却知之甚少。雅各比将 AI 的广泛普及比作一场规模空前的全球实验。",
+          "grammar": {
+            "sentence": "AI assistants are rapidly becoming part of everyday life, yet relatively little is known about how these tools will influence the collective behavior of billions of users.",
+            "breakdown": "并列转折句：前半句陈述既成趋势（are rapidly becoming...），yet 引出科研痛点与认知空白（relatively little is known about...）；about 后接 how 引导的宾语从句，精准构成雅思阅读引言段常见的“现象普及 vs 机制未知”转折逻辑。"
+          }
+        },
+        {
+          "index": 6,
+          "translationZh": "人工智能已经在重塑写作、计算机编程和科学研究等活动。尽管这些工具能帮助个体表现得更出色，但雅各比警告称，广泛依赖同一批 AI 系统也可能促使人们的思维与行为方式趋同，从而潜在地削弱多样性与创新力。",
+          "grammar": {
+            "sentence": "Although these tools could help individuals perform better, Jacoby cautioned that widespread reliance on the same AI systems might also encourage people to think and behave more similarly, potentially undermining diversity and innovation.",
+            "breakdown": "让步转折经典长难句：Although 引导让步状语从句先肯定个体层面的正面效益；主句谓语 cautioned that... 引出潜在隐患；句末现在分词短语 potentially undermining diversity and innovation 作自然延伸的结果状语，堪称雅思 Task 2 辩证讨论科技影响的高分模板。"
+          }
+        },
+        {
+          "index": 7,
+          "translationZh": "“与其作为一个社会去参与一场疯狂的冒险实验，”雅各比说，“我们提议的是尝试在一个不会酿成严重后果的受控环境中，去测试未来人机共生社会将会呈现怎样的图景。”",
+          "grammar": null
+        },
+        {
+          "index": 8,
+          "translationZh": "为了探究这些问题，研究人员招募了 879 名参与者，并开发出能够参与“传递链”实验变体的 AI 智能体。类似于“传话游戏”，这种方法使科学家能够观察信息在参与者之间传递时如何发生变化。",
+          "grammar": {
+            "sentence": "To explore these questions, the researchers recruited 879 participants and developed AI agents capable of taking part in a variation of an experimental method known as transmission chains.",
+            "breakdown": "句首 To explore... 为目的状语；并列谓语 recruited... and developed... 交代研究工具与样本；形容词短语 capable of taking part in... 后置修饰 AI agents；句末过去分词短语 known as transmission chains 界定专有名词，是雅思阅读“术语定义及实验方法题”的高频考点。"
+          }
+        },
+        {
+          "index": 9,
+          "translationZh": "尽管“传递链”长期以来一直被用于研究文化演化，但研究人员对该方法进行了改良，使其更贴近现代社交网络。他们不再让信息仅在个体之间单向传递，而是让信息在可能包含由 OpenAI 的 GPT-4o 驱动的 AI 智能体的小群体中流转（此外还使用 Anthropic 的 Claude 进行了补充测试）。",
+          "grammar": {
+            "sentence": "Instead of passing information between individuals, they allowed it to circulate among small groups that could include AI agents powered by OpenAI's GPT-4o (supplementary tests were run with Anthropic's Claude).",
+            "breakdown": "句首 Instead of... 点明实验方法相对传统做法的改进；主干 they allowed it to circulate among small groups 后接 that 引导的定语从句；从句末尾嵌套过去分词短语 powered by OpenAI's GPT-4o 修饰 AI agents，逻辑层层递进。"
+          }
+        },
+        {
+          "index": 10,
+          "translationZh": "每个小组都会收到同一个简短故事的多个版本——每个版本仅有几句话，讲述一个人发现自己的猫在玩弄一串丢失的房门钥匙。参与者从中选出最喜欢的一版，并被要求通过引入新点子和细节来对其“发挥创意地扩展演绎”。",
+          "grammar": null
+        },
+        {
+          "index": 11,
+          "translationZh": "近 600 名未参与写作实验的额外受试者对修改后的故事进行了评估。他们的评分一致认为 AI 生成的改写版本比人类创作的版本更具创造力。雅各比表示，团队对 AI 在没有标准对错答案的开放式任务中展现出的出色表现感到意外。",
+          "grammar": {
+            "sentence": "Nearly 600 additional participants who had not taken part in the writing experiments evaluated the revised stories.",
+            "breakdown": "长主语识别训练句：主语 Nearly 600 additional participants 后紧跟 who 引导的长定语从句，且从句使用过去完成时 had not taken part（强调“评估前未参与写作”以保障盲评独立性），直到句末才出现主句谓语 evaluated，阅读时需跨越修饰语快速锁定主谓宾。"
+          }
+        },
+        {
+          "index": 12,
+          "translationZh": "对这些故事文本的进一步剖析有助于解释 AI 的创意优势所在。人类参与者通常会保留原叙事的核心要素，只做相对温和的调整；而 AI 智能体则更愿意彻底改变故事的背景与语境，频繁引入涉及外太空的情节。",
+          "grammar": null
+        },
+        {
+          "index": 13,
+          "translationZh": "然而，这种倾向也暴露出一个重要局限。尽管单篇由 AI 生成的故事极具创意，但完全由 AI 智能体组成的网络所产出的故事往往会朝着相似的方向演变。雅各比将这种模式描述为某种失败，因为最终形成的故事合集在多样性上反而低于纯人类网络生成的结果。",
+          "grammar": {
+            "sentence": "Although individual AI-generated stories were highly creative, stories produced across networks consisting exclusively of AI agents tended to develop in similar directions.",
+            "breakdown": "核心对比句：Although 引导让步状语从句指出个体优势（highly creative）；主句揭示集体缺陷——主语 stories 后连续嵌套两重分词定语（produced across networks + consisting exclusively of AI agents），再接谓语 tended to develop in similar directions，精准点破“个体出彩但群体趋同”的核心发现。"
+          }
+        },
+        {
+          "index": 14,
+          "translationZh": "混合小组则兼具了两种路径的优势。人类的参与有助于维持各故事之间的多样性，而 AI 则引入富有想象力的元素，拓展了故事的创意边界。",
+          "grammar": null
+        },
+        {
+          "index": 15,
+          "translationZh": "这些研究结果表明，将 AI 设计得尽可能模仿人类行为未必总是最有益的路线。相反，随着 AI 更深入地融入日常生活，认识并善用人类智能与人工智能之间的差异，才能帮助社会培育创造力并守护多样性。",
+          "grammar": {
+            "sentence": "Instead, recognizing and taking advantage of the differences between human and artificial intelligence could help society foster creativity and preserve diversity as AI becomes more deeply integrated into everyday life.",
+            "breakdown": "结论升华句：Instead 扭转前句否定；两个并列动名词短语 recognizing and taking advantage of... 共同充当主语；谓语 could help society foster... and preserve... 接双宾补并列结构；句末 as 引导时间/伴随状语从句，结构饱满，极适合作为雅思写作结尾段政策建议句。"
+          }
+        },
+        {
+          "index": 16,
+          "translationZh": "“在思考未来如何构建社会时，我们需要思索如何建立更佳的协作机制与政策，界定哪些工作应由人类承担、哪些应交由 AI 完成，以及如何在两者之间搭建良好的交互界面，”雅各比说道，“这项研究表明，仅靠人类或仅靠 AI 所能企及的前沿边界，都要小于人机协同所能共同开拓的空间。”",
+          "grammar": {
+            "sentence": "This research shows that the frontiers of what is possible only by humans or only by AI are smaller than those with humans and AI working together.",
+            "breakdown": "点睛主旨句：that 引导宾语从句；从句主语 the frontiers 后由 of + what 引导的介词宾语从句作限定成分；比较级 smaller than 后用代词 those 精准指代前文的 the frontiers，并由 with + 名词 + 现在分词（working together）构成独立主格结构，言简意赅地点明“1+1>2”的学术结论。"
+          }
+        }
+      ],
+      "vocabulary": {
+        "exceptionally": {
+          "word": "exceptionally",
+          "lemma": "exceptionally",
+          "forms": [
+            "exceptionally",
+            "exceptional"
+          ],
+          "phoneticUK": "/ɪkˈsep.ʃən.əl.i/",
+          "phoneticUS": "/ɪkˈsep.ʃən.əl.i/",
+          "pos": "adv.",
+          "meaningZh": "极其，格外，异常地（雅思高频高阶程度副词，用来替换单纯的 very 或 extremely）",
+          "mnemonic": "ex-（向外）+ cept（拿、抓，同 accept）+ -ional + -ly → 超出寻常范围地，即“格外、异常地”。",
+          "synonyms": [
+            "remarkably",
+            "extraordinarily",
+            "unusually",
+            "outstandingly"
+          ],
+          "collocations": [
+            "exceptionally good at",
+            "exceptionally rare",
+            "perform exceptionally well"
+          ]
+        },
+        "independently": {
+          "word": "independently",
+          "lemma": "independently",
+          "forms": [
+            "independently",
+            "independent"
+          ],
+          "phoneticUK": "/ˌɪn.dɪˈpen.dənt.li/",
+          "phoneticUS": "/ˌɪn.dɪˈpen.dənt.li/",
+          "pos": "adv.",
+          "meaningZh": "独立地，各自单独地（在科研对比语境中常与 collaboratively 构成反义对照）",
+          "mnemonic": "in-（否定）+ depend（依赖、悬挂）+ -ent + -ly → 不依附于他物地，即“独立地”。",
+          "synonyms": [
+            "autonomously",
+            "separately",
+            "individually",
+            "on one's own"
+          ],
+          "collocations": [
+            "achieve independently",
+            "operate independently",
+            "verify independently"
+          ]
+        },
+        "collective": {
+          "word": "collective",
+          "lemma": "collective",
+          "forms": [
+            "collective",
+            "collectively"
+          ],
+          "phoneticUK": "/kəˈlek.tɪv/",
+          "phoneticUS": "/kəˈlek.tɪv/",
+          "pos": "adj.",
+          "meaningZh": "集体的，群体的，共同的（本文重点对比 individual 与 collective 两个层面的行为差异）",
+          "mnemonic": "col-（共同）+ lect（收集、挑选）+ -ive → 汇集在一起的，即“集体的、群体的”。",
+          "synonyms": [
+            "communal",
+            "shared",
+            "group",
+            "aggregate"
+          ],
+          "collocations": [
+            "collective behavior",
+            "collective intelligence",
+            "collective effort"
+          ]
+        },
+        "exclusively": {
+          "word": "exclusively",
+          "lemma": "exclusively",
+          "forms": [
+            "exclusively",
+            "exclusive"
+          ],
+          "phoneticUK": "/ɪkˈskluː.sɪv.li/",
+          "phoneticUS": "/ɪkˈskluː.sɪv.li/",
+          "pos": "adv.",
+          "meaningZh": "专门地，排他地，仅仅（雅思阅读 T/F/NG 题极爱考察的绝对限定副词，等价于 only / solely）",
+          "mnemonic": "ex-（向外）+ clus（关闭，同 close）+ -ive + -ly → 把其他都关在门外，即“排他地、仅仅”。",
+          "synonyms": [
+            "solely",
+            "entirely",
+            "strictly",
+            "only"
+          ],
+          "collocations": [
+            "work exclusively with",
+            "consist exclusively of",
+            "reserved exclusively for"
+          ]
+        },
+        "continuity": {
+          "word": "continuity",
+          "lemma": "continuity",
+          "forms": [
+            "continuity",
+            "continuous"
+          ],
+          "phoneticUK": "/ˌkɒn.tɪˈnjuː.ə.ti/",
+          "phoneticUS": "/ˌkɑːn.tɪˈnuː.ə.t̬i/",
+          "pos": "n.",
+          "meaningZh": "连贯性，连续性（本文指人类在改写故事时保持情节脉络连续性的能力）",
+          "mnemonic": "con-（共同）+ tin（握持、保持）+ -uity → 始终握紧不断裂，即“连续性、连贯性”。",
+          "synonyms": [
+            "coherence",
+            "consistency",
+            "progression",
+            "uninterruptedness"
+          ],
+          "collocations": [
+            "narrative continuity",
+            "maintain continuity",
+            "sense of continuity"
+          ]
+        },
+        "preserving": {
+          "word": "preserve",
+          "lemma": "preserve",
+          "forms": [
+            "preserve",
+            "preserved",
+            "preserves",
+            "preserving"
+          ],
+          "phoneticUK": "/prɪˈzɜːv/",
+          "phoneticUS": "/prɪˈzɝːv/",
+          "pos": "v.",
+          "meaningZh": "保留，维护，保护（在文化和生态话题中极高频，可指留存多样性或保护遗产）",
+          "mnemonic": "pre-（提前）+ serve（保护、保存，同 conserve）→ 预先加以守护，即“保留、维护”。",
+          "synonyms": [
+            "maintain",
+            "safeguard",
+            "retain",
+            "uphold"
+          ],
+          "collocations": [
+            "preserve diversity",
+            "preserve cultural heritage",
+            "preserve a variety of"
+          ]
+        },
+        "complementary": {
+          "word": "complementary",
+          "lemma": "complementary",
+          "forms": [
+            "complementary"
+          ],
+          "phoneticUK": "/ˌkɒm.plɪˈmen.tər.i/",
+          "phoneticUS": "/ˌkɑːm.plɪˈmen.t̬ər.i/",
+          "pos": "adj.",
+          "meaningZh": "互补的，相辅相成的（注意拼写中间是 e 而非 i，complimentary 意为“赞美的/免费的”）",
+          "mnemonic": "com-（全部）+ ple（填满，同 complete）+ -ment + -ary → 彼此补足空缺使之完整，即“互补的”。",
+          "synonyms": [
+            "mutually reinforcing",
+            "reciprocal",
+            "interdependent",
+            "harmonious"
+          ],
+          "collocations": [
+            "complementary strengths",
+            "complementary abilities",
+            "play a complementary role"
+          ]
+        },
+        "deployment": {
+          "word": "deployment",
+          "lemma": "deployment",
+          "forms": [
+            "deployment",
+            "deploy",
+            "deployed",
+            "deploying"
+          ],
+          "phoneticUK": "/dɪˈplɔɪ.mənt/",
+          "phoneticUS": "/dɪˈplɔɪ.mənt/",
+          "pos": "n.",
+          "meaningZh": "部署，投入使用，有效配置（科技类外刊描写 AI 或新技术实际落地时的核心名词）",
+          "mnemonic": "de-（展开）+ ploy（折叠、运用）+ -ment → 将收拢的资源展开投入战场或生产，即“部署”。",
+          "synonyms": [
+            "implementation",
+            "rollout",
+            "application",
+            "utilisation"
+          ],
+          "collocations": [
+            "development and deployment",
+            "large-scale deployment",
+            "commercial deployment"
+          ]
+        },
+        "align": {
+          "word": "align",
+          "lemma": "align",
+          "forms": [
+            "align",
+            "aligned",
+            "aligning",
+            "aligns"
+          ],
+          "phoneticUK": "/əˈlaɪn/",
+          "phoneticUS": "/əˈlaɪn/",
+          "pos": "v.",
+          "meaningZh": "使一致，对齐，校准（在 AI 领域“AI alignment”专指让人工智能价值观与人类目标对齐）",
+          "mnemonic": "a-（朝向）+ line（直线）→ 排成一条直线，引申为“使保持一致、对齐”。",
+          "synonyms": [
+            "harmonise",
+            "synchronise",
+            "coordinate",
+            "match"
+          ],
+          "collocations": [
+            "align AI systems with humans",
+            "align with policy goals",
+            "closely aligned"
+          ]
+        },
+        "adoption": {
+          "word": "adoption",
+          "lemma": "adoption",
+          "forms": [
+            "adoption",
+            "adopt",
+            "adopted"
+          ],
+          "phoneticUK": "/əˈdɒp.ʃən/",
+          "phoneticUS": "/əˈdɑːp.ʃən/",
+          "pos": "n.",
+          "meaningZh": "采用，普及，接纳（雅思科技与商业阅读高频词，并非仅指“收养”，常指新技术的推广使用）",
+          "mnemonic": "ad-（朝向）+ opt（选择，同 option）+ -ion → 挑选并拿来使用，即“采用、普及”。",
+          "synonyms": [
+            "uptake",
+            "acceptance",
+            "embracing",
+            "implementation"
+          ],
+          "collocations": [
+            "widespread adoption",
+            "rapid adoption of AI",
+            "accelerate adoption"
+          ]
+        },
+        "cautioned": {
+          "word": "caution",
+          "lemma": "caution",
+          "forms": [
+            "caution",
+            "cautioned",
+            "cautions",
+            "cautioning"
+          ],
+          "phoneticUK": "/ˈkɔː.ʃən/",
+          "phoneticUS": "/ˈkɑː.ʃən/",
+          "pos": "v. / n.",
+          "meaningZh": "警告，告诫，提醒注意（学者发表严谨保留意见时常用的转述动词，常接 that 从句）",
+          "mnemonic": "词根 caut-（小心、提防，同 cautious 谨慎的）→ 提醒对方小心谨慎，即“警告、告诫”。",
+          "synonyms": [
+            "warn",
+            "advise",
+            "alert",
+            "urge restraint"
+          ],
+          "collocations": [
+            "caution that",
+            "caution against",
+            "exercise caution"
+          ]
+        },
+        "reliance": {
+          "word": "reliance",
+          "lemma": "reliance",
+          "forms": [
+            "reliance",
+            "rely"
+          ],
+          "phoneticUK": "/rɪˈlaɪ.əns/",
+          "phoneticUS": "/rɪˈlaɪ.əns/",
+          "pos": "n.",
+          "meaningZh": "依赖，依靠，信赖（搭配介词 on/upon，雅思大作文探讨“过度依赖科技/化石燃料”的必备名词）",
+          "mnemonic": "rely（依靠，y 变 i）+ -ance（名词后缀）→ 对某物产生的依附状态，即“依赖”。",
+          "synonyms": [
+            "dependence",
+            "heavy use",
+            "trust",
+            "backing"
+          ],
+          "collocations": [
+            "widespread reliance on",
+            "over-reliance on technology",
+            "reduce reliance on"
+          ]
+        },
+        "undermining": {
+          "word": "undermine",
+          "lemma": "undermine",
+          "forms": [
+            "undermine",
+            "undermined",
+            "undermines",
+            "undermining"
+          ],
+          "phoneticUK": "/ˌʌn.dəˈmaɪn/",
+          "phoneticUS": "/ˌʌn.dɚˈmaɪn/",
+          "pos": "v.",
+          "meaningZh": "逐渐削弱，破坏，动摇（雅思写作与阅读 Band 7.5+ 核心动词，精准表达“暗中侵蚀根基”）",
+          "mnemonic": "under-（在下面）+ mine（挖矿、挖地道）→ 在城墙底下挖地道掏空根基，即“暗中削弱、破坏”。",
+          "synonyms": [
+            "erode",
+            "weaken",
+            "compromise",
+            "subvert"
+          ],
+          "collocations": [
+            "undermine diversity and innovation",
+            "undermine public trust",
+            "severely undermine"
+          ]
+        },
+        "recruited": {
+          "word": "recruit",
+          "lemma": "recruit",
+          "forms": [
+            "recruit",
+            "recruited",
+            "recruits",
+            "recruiting"
+          ],
+          "phoneticUK": "/rɪˈkruːt/",
+          "phoneticUS": "/rɪˈkruːt/",
+          "pos": "v.",
+          "meaningZh": "招募，征召（社会学、心理学与医学临床实验最标准的动词：招募受试者/参与者）",
+          "mnemonic": "re-（再次）+ cruit（生长、增加，同 increase）→ 不断补充新成员进来，即“招募”。",
+          "synonyms": [
+            "enlist",
+            "enrol",
+            "gather",
+            "engage"
+          ],
+          "collocations": [
+            "recruit participants",
+            "recruit volunteers",
+            "recruit talent"
+          ]
+        },
+        "resemble": {
+          "word": "resemble",
+          "lemma": "resemble",
+          "forms": [
+            "resemble",
+            "resembled",
+            "resembles",
+            "resembling"
+          ],
+          "phoneticUK": "/rɪˈzem.bəl/",
+          "phoneticUS": "/rɪˈzem.bəl/",
+          "pos": "v.",
+          "meaningZh": "类似，像，与……相似（注意它是及物动词，后面直接加宾语，切勿误加介词 to 或 with）",
+          "mnemonic": "re-（一再）+ semble（相同，同 similar / assemble）→ 看起来具有相同特征，即“相似”。",
+          "synonyms": [
+            "mirror",
+            "parallel",
+            "echo",
+            "be akin to"
+          ],
+          "collocations": [
+            "resemble modern social networks",
+            "closely resemble",
+            "bear little resemblance to"
+          ]
+        },
+        "circulate": {
+          "word": "circulate",
+          "lemma": "circulate",
+          "forms": [
+            "circulate",
+            "circulated",
+            "circulates",
+            "circulating"
+          ],
+          "phoneticUK": "/ˈsɜː.kjə.leɪt/",
+          "phoneticUS": "/ˈsɝː.kjə.leɪt/",
+          "pos": "v.",
+          "meaningZh": "流通，传播，循环（本文指信息在社交网络小组内部多向流转传播）",
+          "mnemonic": "circul（圆环，同 circle）+ -ate（动词后缀）→ 绕着圈不断流动，即“循环、传播”。",
+          "synonyms": [
+            "spread",
+            "disseminate",
+            "propagate",
+            "flow"
+          ],
+          "collocations": [
+            "circulate among small groups",
+            "circulate widely",
+            "circulate information"
+          ]
+        },
+        "supplementary": {
+          "word": "supplementary",
+          "lemma": "supplementary",
+          "forms": [
+            "supplementary",
+            "supplement"
+          ],
+          "phoneticUK": "/ˌsʌp.lɪˈmen.tər.i/",
+          "phoneticUS": "/ˌsʌp.ləˈmen.t̬ɚ.i/",
+          "pos": "adj.",
+          "meaningZh": "补充的，追加的，辅助性的（学术论文中常指正实验之外的验证性补充测试）",
+          "mnemonic": "sup-（在下、向上）+ ple（填满）+ -ment + -ary → 用来把空缺填满的，即“补充的”。",
+          "synonyms": [
+            "additional",
+            "auxiliary",
+            "supporting",
+            "extra"
+          ],
+          "collocations": [
+            "supplementary tests",
+            "supplementary evidence",
+            "supplementary material"
+          ]
+        },
+        "elaborate": {
+          "word": "elaborate",
+          "lemma": "elaborate",
+          "forms": [
+            "elaborate",
+            "elaborated",
+            "elaborates",
+            "elaborating"
+          ],
+          "phoneticUK": "/ɪˈlæb.ə.reɪt/",
+          "phoneticUS": "/ɪˈlæb.ə.reɪt/",
+          "pos": "v.",
+          "meaningZh": "详尽阐述，展开细化（本文用作不及物动词 elaborate on，意为在原故事基础上扩充细节）",
+          "mnemonic": "e-（向外）+ labor（劳动、用力）+ -ate → 下功夫往外精细打磨延伸，即“详尽阐述”。",
+          "synonyms": [
+            "expand on",
+            "flesh out",
+            "develop",
+            "embellish"
+          ],
+          "collocations": [
+            "elaborate on a story",
+            "creatively elaborate",
+            "elaborate further on"
+          ]
+        },
+        "evaluated": {
+          "word": "evaluate",
+          "lemma": "evaluate",
+          "forms": [
+            "evaluate",
+            "evaluated",
+            "evaluates",
+            "evaluating"
+          ],
+          "phoneticUK": "/ɪˈvæl.ju.eɪt/",
+          "phoneticUS": "/ɪˈvæl.ju.eɪt/",
+          "pos": "v.",
+          "meaningZh": "评估，评价，测定（学术与实验类文章核心动词，指依据标准客观评判质量）",
+          "mnemonic": "e-（向外）+ valu（价值，同 value）+ -ate → 把事物的价值提炼评判出来，即“评估”。",
+          "synonyms": [
+            "assess",
+            "appraise",
+            "judge",
+            "gauge"
+          ],
+          "collocations": [
+            "evaluate the revised stories",
+            "evaluate performance",
+            "systematically evaluate"
+          ]
+        },
+        "retained": {
+          "word": "retain",
+          "lemma": "retain",
+          "forms": [
+            "retain",
+            "retained",
+            "retains",
+            "retaining"
+          ],
+          "phoneticUK": "/rɪˈteɪn/",
+          "phoneticUS": "/rɪˈteɪn/",
+          "pos": "v.",
+          "meaningZh": "保留，保持，留住（对应文中 AI 喜欢大幅改写，而人类倾向于“保留”原故事的核心元素）",
+          "mnemonic": "re-（往回）+ tain（握住，同 contain / maintain）→ 牢牢握住不放手，即“保留”。",
+          "synonyms": [
+            "keep",
+            "preserve",
+            "hold on to",
+            "maintain"
+          ],
+          "collocations": [
+            "retain central elements",
+            "retain diversity",
+            "retain control"
+          ]
+        },
+        "modest": {
+          "word": "modest",
+          "lemma": "modest",
+          "forms": [
+            "modest",
+            "modestly"
+          ],
+          "phoneticUK": "/ˈmɒd.ɪst/",
+          "phoneticUS": "/ˈmɑː.dɪst/",
+          "pos": "adj.",
+          "meaningZh": "适度的，小幅度的，不大的（雅思外刊高频熟词僻义：并非“谦虚的”，而是形容改动/增长幅度有限）",
+          "mnemonic": "词根 mod-（尺度、适度，同 moderate）+ -est → 保持在适中尺度之内的，即“微小的、适度的”。",
+          "synonyms": [
+            "moderate",
+            "minor",
+            "slight",
+            "incremental"
+          ],
+          "collocations": [
+            "modest adjustments",
+            "modest growth",
+            "relatively modest"
+          ]
+        },
+        "imitate": {
+          "word": "imitate",
+          "lemma": "imitate",
+          "forms": [
+            "imitate",
+            "imitated",
+            "imitates",
+            "imitating"
+          ],
+          "phoneticUK": "/ˈɪm.ɪ.teɪt/",
+          "phoneticUS": "/ˈɪm.ə.teɪt/",
+          "pos": "v.",
+          "meaningZh": "模仿，仿效，模拟（本文作者反思“让 AI 尽可能模仿人类”并非最优策略）",
+          "mnemonic": "词根 im-（图像、相似，同 image）+ -itate → 照着样子画葫芦，即“模仿”。",
+          "synonyms": [
+            "mimic",
+            "emulate",
+            "replicate",
+            "copy"
+          ],
+          "collocations": [
+            "imitate human behavior",
+            "closely imitate",
+            "imitate natural processes"
+          ]
+        },
+        "foster": {
+          "word": "foster",
+          "lemma": "foster",
+          "forms": [
+            "foster",
+            "fostered",
+            "fosters",
+            "fostering"
+          ],
+          "phoneticUK": "/ˈfɒs.tər/",
+          "phoneticUS": "/ˈfɑː.stɚ/",
+          "pos": "v.",
+          "meaningZh": "促进，培育，助长（雅思写作 Task 2 替代 promote/encourage 的核心高级动词）",
+          "mnemonic": "源自古英语 fostrian（喂养、养育）→ 悉心滋养使之成长壮大，引申为“促进、培育”。",
+          "synonyms": [
+            "cultivate",
+            "nurture",
+            "promote",
+            "encourage"
+          ],
+          "collocations": [
+            "foster creativity",
+            "foster innovation",
+            "foster collaboration"
+          ]
+        },
+        "integrated": {
+          "word": "integrate",
+          "lemma": "integrate",
+          "forms": [
+            "integrate",
+            "integrated",
+            "integrates",
+            "integrating"
+          ],
+          "phoneticUK": "/ˈɪn.tɪ.ɡreɪt/",
+          "phoneticUS": "/ˈɪn.t̬ə.ɡreɪt/",
+          "pos": "v.",
+          "meaningZh": "融合，整合，融入（常与 into 搭配，描述新技术深度嵌入日常工作生活）",
+          "mnemonic": "词根 integr-（完整，同 integrity 完整/正直）+ -ate → 合并为一个完整整体，即“整合、融入”。",
+          "synonyms": [
+            "incorporate",
+            "embed",
+            "merge",
+            "assimilate"
+          ],
+          "collocations": [
+            "integrated into everyday life",
+            "deeply integrated",
+            "seamlessly integrate"
+          ]
+        },
+        "frontiers": {
+          "word": "frontier",
+          "lemma": "frontier",
+          "forms": [
+            "frontier",
+            "frontiers"
+          ],
+          "phoneticUK": "/frʌnˈtɪər/",
+          "phoneticUS": "/frʌnˈtɪr/",
+          "pos": "n.",
+          "meaningZh": "前沿，极限，未知领域（科研语境常用复数 frontiers 指知识或能力所能企及的最远边界）",
+          "mnemonic": "front（前面、前线）+ -ier → 推进到最前方的边界线，即“前沿、边疆”。",
+          "synonyms": [
+            "boundaries",
+            "horizons",
+            "limits",
+            "cutting edge"
+          ],
+          "collocations": [
+            "frontiers of what is possible",
+            "push back the frontiers",
+            "new scientific frontiers"
+          ]
+        }
+      },
+      "quizzes": [
+        {
+          "id": 1,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "The researchers found that networks consisting solely of AI agents produced a wider variety of stories than human-only groups.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 14 段（¶14）明确指出，虽然单篇 AI 生成的故事极具创意，但完全由 AI 智能体组成的网络所产出的故事会朝着相似方向发展（tended to develop in similar directions），因此其故事合集的多样性低于纯人类网络（less diverse than those generated by human-only networks）。题干中的“wider variety”（更丰富多样）与原文直接相反。"
+        },
+        {
+          "id": 2,
+          "type": "MULTIPLE CHOICE",
+          "question": "According to the study, why were AI-generated revisions consistently rated as more creative than human ones?",
+          "options": [
+            "A. AI agents revised their stories across more rounds than human participants were permitted.",
+            "B. AI agents were far more willing to alter the story's setting and introduce entirely new scenarios.",
+            "C. Human participants refused to introduce details involving missing keys or pets.",
+            "D. External evaluators favoured AI drafts because they were longer and more complex."
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 B。原文第 13 段（¶13）解释了 AI 的创意优势来源：人类参与者通常会保留原叙事的核心要素并只做温和微调（retained the central elements... making relatively modest adjustments），而 AI 智能体更愿意彻底改变故事背景与语境（transform the setting and context），并频繁引入外太空等全新场景。A 项与 ¶2“all groups across 25 rounds”不符；C 项将初始故事设定误当作人类拒绝的内容；D 项在文中并无依据。"
+        },
+        {
+          "id": 3,
+          "type": "MULTIPLE CHOICE",
+          "question": "What main implication does Nori Jacoby draw from the experiment regarding future AI development?",
+          "options": [
+            "A. Engineers should focus primarily on making AI systems imitate human behaviour as closely as possible.",
+            "B. Widespread reliance on identical AI assistants poses little threat to collective innovation.",
+            "C. Designing effective human-AI collaboration that leverages their distinct strengths unlocks greater possibilities than either alone.",
+            "D. Human participation in creative writing should be phased out in open-ended tasks."
+          ],
+          "answer": 2,
+          "explanationZh": "答案为 C。原文第 4、16 和 17 段（¶4, ¶16, ¶17）强调：将 AI 设计得完全模仿人类并非总是最优方案，社会更应善用人机之间的互补差异，建立良好的协作机制与界面，因为“仅靠人类或仅靠 AI 所能实现的边界，都小于两者协同工作时的前沿”（frontiers of what is possible only by humans or only by AI are smaller than those with humans and AI working together）。A 与 ¶16 观点相反，B 与 ¶7 警告相悖，D 曲解全篇主旨。"
+        }
+      ]
+    },
     {
       "id": "2026-12-10-human-skin-map-eczema-psoriasis",
       "date": "2026-12-10",
