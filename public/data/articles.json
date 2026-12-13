@@ -1,9 +1,750 @@
 {
   "meta": {
     "maxArticles": 60,
-    "updatedAt": "2026-12-12"
+    "updatedAt": "2026-12-13"
   },
   "articles": [
+    {
+      "id": "2026-12-13-uk-nuclear-agency-cybersecurity-breach",
+      "date": "2026-12-13",
+      "section": "Technology",
+      "source": "The Guardian",
+      "sourceUrl": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach",
+      "author": "Priya Bharadia",
+      "difficulty": "Band 7.0–7.5",
+      "title": "UK’s nuclear agency forced to suspend operations after cybersecurity breach",
+      "standfirst": "UK Atomic Energy Authority confirmed incident on Friday, but it is yet to disclose cause or potential perpetrator.",
+      "summaryZh": "英国原子能管理局（UKAEA）近日证实遭遇网络安全入侵并被迫暂停部分运营，目前正与国家网络安全中心合作推进分阶段恢复。此次事件只是近期席卷英国政府机构、政党及大型企业连串网络攻击中的最新一例，引发了各界对人工智能（AI）可能助长恶意网络攻击的深度担忧。",
+      "paragraphs": [
+        "The UK’s nuclear research agency has confirmed a cybersecurity breach, the latest in a spate of cyber-attacks on government, political and company systems.",
+        "The UK Atomic Energy Authority discovered a breach earlier this week, forcing it to suspend a range of its operations. The authority confirmed the incident on Friday through a notice on its website, adding it had closed some of its Microsoft services as a precautionary measure.",
+        "“All our operational sites and activity remain safe and secure,” the UKAEA said, adding that the incident had since been contained. “Recovery work is under way as part of a carefully managed, phased return to normal operations.”",
+        "The incident began on Wednesday, with staff still unable to access services such as Microsoft email and Teams, according to an investigation by the Sunday Times. The National Cyber Security Centre is assisting the agency, which leads Britain’s research into nuclear fusion, with its response to the breach. The UKAEA has yet to disclose the cause or potential perpetrator.",
+        "Nuclear fusion – the same process that powers the sun – is a technology that combines two light atomic nuclei to form a single heavier one, releasing huge amounts of clean energy without any waste material.",
+        "Several countries have been racing to develop the technology to make nuclear fusion a commercially viable source of energy. During Keir Starmer’s government, ministers promised “significant support” for nuclear fusion research in its first autumn budget, and pledged a record £410m investment in 2025 to help construct a fusion power project on an old coal plant site in Nottinghamshire.",
+        "The breach is the latest in a wave of cyber-attacks on government and company systems, amid growing concern AI will enable malicious actors to more easily identify flaws in systems and carry out attacks.",
+        "In late November, an AI-enabled hack of the Department for Work and Pensions forced its benefits and pensions systems offline, disrupting online access for millions of vulnerable people.",
+        "The retail investment company Hargreaves Lansdown was hit by a cyber-attack on Wednesday, in which hackers accessed some data including national insurance numbers and account balances. The company has 2.2 million customers, but it remains unclear how many of them were affected.",
+        "The Boots Online Doctor service warned patients on Friday that their health information may have been accessed, including their prescriptions and consultation history.",
+        "The budget airlines Ryanair, Wizz Air and Jet2 have also been affected by cyber incidents, after a breach to a third-party payment processor compromised the personal data of more than 575,000 passengers.",
+        "The passports of several high-profile figures were also leaked this week, including the Duke and Duchess of Sussex, Prince Edward, former prime ministers Boris Johnson and Tony Blair, and the OpenAI chief executive, Sam Altman.",
+        "The UK government is investigating claims the independent security researcher and “ethical” hacker, Eaton Zveare, was able to access the personal information after finding security flaws in the immigration systems of six nations.",
+        "In response to the alleged leak, the prime minister, Andy Burnham, said: “Things are changing now, and we have to change to be ready for it. Obviously, this happened in a different country but it still has implications for British security.”",
+        "On Wednesday, the Labour party’s internal systems confirmed a cyber incident that forced its member systems and digital campaigning tools offline.",
+        "The hotel chain Premier Inn and UK online marketplace Gumtree also reported data breaches on Friday. Premier Inn said it was investigating “unauthorised access” to customers’ booking information, but stated no payment information was accessed. Gumtree said “some data was copied” including contact details and account passwords in a protected format, but no financial or payment information.",
+        "The NCSC, which is part of the GCHQ spy agency, warned last month that it was “highly likely” that AI will be used to enable a cyber-attack on critical UK infrastructure in the next two years."
+      ],
+      "paragraphAnalyses": [
+        {
+          "index": 0,
+          "translationZh": "英国核研究机构证实发生了一起网络安全入侵事件，这也是近期针对政府、政党及企业系统的连串网络攻击中的最新一例。",
+          "grammar": {
+            "sentence": "The UK’s nuclear research agency has confirmed a cybersecurity breach, the latest in a spate of cyber-attacks on government, political and company systems.",
+            "breakdown": "主干：The UK’s nuclear research agency has confirmed a cybersecurity breach；逗号后的名词短语 the latest in a spate of... 作同位语补充说明该事件在近期连环攻击中的背景地位，a spate of 表“接连发生的一连串（通常为负面事件）”。"
+          }
+        },
+        {
+          "index": 1,
+          "translationZh": "英国原子能管理局（UKAEA）本周早些时候发现了一起系统入侵，迫使其暂停了多项运营业务。该机构于周五在官网发布公告证实了这一事件，并补充称作为预防性措施，已关闭部分微软服务。",
+          "grammar": {
+            "sentence": "The UK Atomic Energy Authority discovered a breach earlier this week, forcing it to suspend a range of its operations.",
+            "breakdown": "主干：The UK Atomic Energy Authority discovered a breach...；现在分词短语 forcing it to suspend... 作结果状语，说明入侵带来的直接后果；a range of 意为“一系列、多种”。"
+          }
+        },
+        {
+          "index": 2,
+          "translationZh": "UKAEA 表示：“我们所有的运营场所和活动依然安全稳妥”，并补充说该事件现已得到控制。“作为审慎管理、分阶段恢复正常运营的一部分，恢复工作正在进行中。”",
+          "grammar": null
+        },
+        {
+          "index": 3,
+          "translationZh": "据《星期日泰晤士报》调查，该事件始于周三，员工至今仍无法使用微软电子邮件和 Teams 等服务。英国国家网络安全中心（NCSC）正协助这家主导英国核聚变研究的机构应对此次入侵。UKAEA 尚未披露事件原因或潜在肇事者。",
+          "grammar": {
+            "sentence": "The National Cyber Security Centre is assisting the agency, which leads Britain’s research into nuclear fusion, with its response to the breach.",
+            "breakdown": "主干：The National Cyber Security Centre is assisting the agency with its response...；两个逗号之间由 which 引导的非限制性定语从句插入修饰 the agency，补充介绍其核心职能；assist sb with sth 为标准搭配。"
+          }
+        },
+        {
+          "index": 4,
+          "translationZh": "核聚变——与太阳发光发热相同的过程——是一种将两个轻原子核结合成一个较重原子核的技术，能够在不产生任何废料的情况下释放出巨量清洁能源。",
+          "grammar": null
+        },
+        {
+          "index": 5,
+          "translationZh": "多个国家一直在竞相研发这项技术，以期使核聚变成为具备商业可行性的能源来源。在基尔·斯塔默执政期间，大臣们在其首份秋季预算案中承诺为核聚变研究提供“重大支持”，并在 2025 年承诺投入创纪录的 4.1 亿英镑，用于在诺丁汉郡一座旧燃煤电厂旧址上建设聚变发电项目。",
+          "grammar": {
+            "sentence": "Several countries have been racing to develop the technology to make nuclear fusion a commercially viable source of energy.",
+            "breakdown": "主干：Several countries have been racing to develop the technology；不定式 to make... 作目的状语；make + 宾语 + 宾补（a commercially viable source of energy）清晰表达“使……成为具备商业可行性的能源”。"
+          }
+        },
+        {
+          "index": 6,
+          "translationZh": "此次入侵是针对政府和企业系统的一波网络攻击中的最新事件；与此同时，人们越来越担心人工智能会让恶意行为者更容易发现系统漏洞并发起攻击。",
+          "grammar": {
+            "sentence": "The breach is the latest in a wave of cyber-attacks on government and company systems, amid growing concern AI will enable malicious actors to more easily identify flaws in systems and carry out attacks.",
+            "breakdown": "主干：The breach is the latest...；amid 引导背景伴随状语，后接抽象名词 concern；concern 后省略了同位语从句引导词 that，从句具体阐述人们担忧的内容（AI 将使恶意行为者更易发现漏洞）。"
+          }
+        },
+        {
+          "index": 7,
+          "translationZh": "11 月下旬，一次由 AI 赋能的黑客攻击迫使英国就业与养老金部的福利和养老金系统离线，中断了数百万弱势群体的在线访问服务。",
+          "grammar": null
+        },
+        {
+          "index": 8,
+          "translationZh": "零售投资公司 Hargreaves Lansdown 周三也遭到网络攻击，黑客获取了包括国民保险号码和账户余额在内的部分数据。该公司拥有 220 万名客户，但目前尚不清楚其中有多少人受到影响。",
+          "grammar": {
+            "sentence": "The retail investment company Hargreaves Lansdown was hit by a cyber-attack on Wednesday, in which hackers accessed some data including national insurance numbers and account balances.",
+            "breakdown": "主干：The retail investment company... was hit by a cyber-attack...；in which 引导非限制性定语从句修饰先行词 a cyber-attack（相当于 wherein），介词 in 对应“在这次攻击中”。"
+          }
+        },
+        {
+          "index": 9,
+          "translationZh": "博姿在线医生（Boots Online Doctor）服务于周五警告患者，其健康信息可能已被窃取访问，包括处方和问诊记录。",
+          "grammar": null
+        },
+        {
+          "index": 10,
+          "translationZh": "廉价航空公司瑞安航空、威兹航空和捷途航空也受到了网络事件的影响，此前一家第三方支付处理商遭遇入侵，导致超过 57.5 万名乘客的个人数据泄露。",
+          "grammar": {
+            "sentence": "The budget airlines Ryanair, Wizz Air and Jet2 have also been affected by cyber incidents, after a breach to a third-party payment processor compromised the personal data of more than 575,000 passengers.",
+            "breakdown": "主干：The budget airlines... have also been affected...；after 引导时间/原因状语从句追溯事件源头；compromised 在信息安全语境中意为“使（数据）处于危险/泄露状态”。"
+          }
+        },
+        {
+          "index": 11,
+          "translationZh": "本周多位知名人士的护照信息也被泄露，其中包括苏塞克斯公爵和公爵夫人、爱德华王子、前首相鲍里斯·约翰逊和托尼·布莱尔，以及 OpenAI 首席执行官山姆·奥尔特曼。",
+          "grammar": null
+        },
+        {
+          "index": 12,
+          "translationZh": "英国政府正在调查有关独立安全研究员兼“白帽”黑客伊顿·兹维尔在发现六国移民系统的安全漏洞后得以访问这些个人信息的说法。",
+          "grammar": {
+            "sentence": "The UK government is investigating claims the independent security researcher and “ethical” hacker, Eaton Zveare, was able to access the personal information after finding security flaws in the immigration systems of six nations.",
+            "breakdown": "主干：The UK government is investigating claims...；claims 后省略了同位语从句引导词 that，具体说明所调查的传闻内容；after finding... 为“介词 + 动名词”作时间状语。"
+          }
+        },
+        {
+          "index": 13,
+          "translationZh": "针对这起据称的泄露事件，首相安迪·伯纳姆表示：“形势正在发生变化，我们必须做出改变以做好准备。显然，这发生在另一个国家，但它仍然对英国的安全产生影响。”",
+          "grammar": null
+        },
+        {
+          "index": 14,
+          "translationZh": "周三，工党内部系统证实发生了一起网络事件，迫使其会员系统和数字竞选工具离线。",
+          "grammar": null
+        },
+        {
+          "index": 15,
+          "translationZh": "连锁酒店 Premier Inn 和英国在线交易平台 Gumtree 周五也报告了数据泄露事件。Premier Inn 表示正在调查针对客户预订信息的“未经授权访问”，但称没有支付信息被访问。Gumtree 则表示，“部分数据被复制”，包括受保护格式的联系方式和账户密码，但未涉及财务或支付信息。",
+          "grammar": null
+        },
+        {
+          "index": 16,
+          "translationZh": "隶属于英国政府通信总部（GCHQ）情报机构的国家网络安全中心上月警告称，未来两年内人工智能“极有可能”被用于对英国关键基础设施发动网络攻击。",
+          "grammar": {
+            "sentence": "The NCSC, which is part of the GCHQ spy agency, warned last month that it was “highly likely” that AI will be used to enable a cyber-attack on critical UK infrastructure in the next two years.",
+            "breakdown": "主干：The NCSC... warned last month that...；which 引导非限制性定语从句介绍机构隶属关系；that 引导的宾语从句中嵌套了形式主语结构 it was “highly likely” that...。"
+          }
+        }
+      ],
+      "vocabulary": {
+        "breach": {
+          "word": "breach",
+          "lemma": "breach",
+          "forms": [
+            "breach",
+            "breaches"
+          ],
+          "phoneticUK": "/briːtʃ/",
+          "phoneticUS": "/briːtʃ/",
+          "pos": "n.",
+          "meaningZh": "（安全或协议的）漏洞、入侵、违反（cybersecurity breach / data breach 为外刊高频搭配）",
+          "mnemonic": "与 break（打破）同源 → 防线被打破缺口，即“入侵、违背”。",
+          "synonyms": [
+            "intrusion",
+            "violation",
+            "infringement",
+            "incursion"
+          ],
+          "collocations": [
+            "cybersecurity breach",
+            "data breach",
+            "security breach"
+          ]
+        },
+        "spate": {
+          "word": "spate",
+          "lemma": "spate",
+          "forms": [
+            "spate"
+          ],
+          "phoneticUK": "/speɪt/",
+          "phoneticUS": "/speɪt/",
+          "pos": "n.",
+          "meaningZh": "一连串，接踵而至的事（尤指突发或负面的事件，常用 a spate of）",
+          "mnemonic": "原指河水突然暴涨泛滥 → 像洪水一样接二连三涌来，即“一连串”。",
+          "synonyms": [
+            "wave",
+            "series",
+            "flurry",
+            "outbreak"
+          ],
+          "collocations": [
+            "a spate of cyber-attacks",
+            "a recent spate of",
+            "a spate of incidents"
+          ]
+        },
+        "suspend": {
+          "word": "suspend",
+          "lemma": "suspend",
+          "forms": [
+            "suspend",
+            "suspended",
+            "suspending",
+            "suspends"
+          ],
+          "phoneticUK": "/səˈspend/",
+          "phoneticUS": "/səˈspend/",
+          "pos": "v.",
+          "meaningZh": "暂停，中止，暂缓（迫于安全隐患或调查暂时叫停运营）",
+          "mnemonic": "sus-（在下面）+ pend（悬挂，同 depend）→ 悬在半空先停下来，即“暂停”。",
+          "synonyms": [
+            "halt",
+            "pause",
+            "freeze",
+            "interrupt"
+          ],
+          "collocations": [
+            "suspend operations",
+            "temporarily suspend",
+            "suspend services"
+          ]
+        },
+        "precautionary": {
+          "word": "precautionary",
+          "lemma": "precautionary",
+          "forms": [
+            "precautionary"
+          ],
+          "phoneticUK": "/prɪˈkɔː.ʃən.ər.i/",
+          "phoneticUS": "/prɪˈkɔː.ʃən.er.i/",
+          "pos": "adj.",
+          "meaningZh": "预防性的，防范性的（precautionary measure 是官方声明与雅思阅读高频固定搭配）",
+          "mnemonic": "pre-（提前）+ caution（小心、谨慎）+ -ary → 提前小心的，即“预防性的”。",
+          "synonyms": [
+            "preventive",
+            "protective",
+            "defensive",
+            "proactive"
+          ],
+          "collocations": [
+            "precautionary measure",
+            "take precautionary steps",
+            "purely precautionary"
+          ]
+        },
+        "contained": {
+          "word": "contain",
+          "lemma": "contain",
+          "forms": [
+            "contain",
+            "contained",
+            "contains",
+            "containing"
+          ],
+          "phoneticUK": "/kənˈteɪn/",
+          "phoneticUS": "/kənˈteɪn/",
+          "pos": "v.",
+          "meaningZh": "控制，遏制，防止蔓延（雅思高频熟词僻义：并非“包含”，而是指把危机/疫情/泄露控制住）",
+          "mnemonic": "con-（共同）+ tain（握住，同 retain）→ 牢牢兜住不让扩散，即“遏制、控制”。",
+          "synonyms": [
+            "curb",
+            "control",
+            "restrain",
+            "check"
+          ],
+          "collocations": [
+            "incident was contained",
+            "contain the spread",
+            "contain the damage"
+          ]
+        },
+        "phased": {
+          "word": "phased",
+          "lemma": "phased",
+          "forms": [
+            "phased"
+          ],
+          "phoneticUK": "/feɪzd/",
+          "phoneticUS": "/feɪzd/",
+          "pos": "adj.",
+          "meaningZh": "分阶段的，逐步推进的（常用于描述复工、系统恢复或政策退出的节奏）",
+          "mnemonic": "phase（阶段）+ -d → 分阶段安排的。",
+          "synonyms": [
+            "gradual",
+            "staged",
+            "step-by-step",
+            "incremental"
+          ],
+          "collocations": [
+            "phased return",
+            "phased approach",
+            "phased rollout"
+          ]
+        },
+        "disclose": {
+          "word": "disclose",
+          "lemma": "disclose",
+          "forms": [
+            "disclose",
+            "disclosed",
+            "discloses",
+            "disclosing"
+          ],
+          "phoneticUK": "/dɪsˈkləʊz/",
+          "phoneticUS": "/dɪsˈkloʊz/",
+          "pos": "v.",
+          "meaningZh": "披露，公开，揭露（正式用语，指机构公布原本保密或未知的细节）",
+          "mnemonic": "dis-（否定、打开）+ close（关闭）→ 打开关着的东西，即“披露、公开”。",
+          "synonyms": [
+            "reveal",
+            "divulge",
+            "release",
+            "make public"
+          ],
+          "collocations": [
+            "disclose the cause",
+            "refuse to disclose",
+            "publicly disclose"
+          ]
+        },
+        "perpetrator": {
+          "word": "perpetrator",
+          "lemma": "perpetrator",
+          "forms": [
+            "perpetrator",
+            "perpetrators"
+          ],
+          "phoneticUK": "/ˈpɜː.pə.treɪ.tər/",
+          "phoneticUS": "/ˈpɝː.pə.treɪ.t̬ɚ/",
+          "pos": "n.",
+          "meaningZh": "肇事者，行凶者，作案者（犯罪、网络攻击与社会新闻核心词汇）",
+          "mnemonic": "per-（彻底）+ petr（做、犯）+ -ator（人）→ 彻头彻尾做出恶行的人，即“肇事者”。",
+          "synonyms": [
+            "culprit",
+            "offender",
+            "attacker",
+            "wrongdoer"
+          ],
+          "collocations": [
+            "potential perpetrator",
+            "identify the perpetrator",
+            "bring perpetrators to justice"
+          ]
+        },
+        "viable": {
+          "word": "viable",
+          "lemma": "viable",
+          "forms": [
+            "viable"
+          ],
+          "phoneticUK": "/ˈvaɪ.ə.bəl/",
+          "phoneticUS": "/ˈvaɪ.ə.bəl/",
+          "pos": "adj.",
+          "meaningZh": "可行的，切实可行的，能存活发展的（commercially viable 为能源/科技报道核心搭配）",
+          "mnemonic": "词根 vi-（生命、生活，同 vital / survive）+ -able → 有生命力能活下去的，即“可行的”。",
+          "synonyms": [
+            "feasible",
+            "workable",
+            "practical",
+            "sustainable"
+          ],
+          "collocations": [
+            "commercially viable",
+            "viable alternative",
+            "economically viable"
+          ]
+        },
+        "pledged": {
+          "word": "pledge",
+          "lemma": "pledge",
+          "forms": [
+            "pledge",
+            "pledged",
+            "pledges",
+            "pledging"
+          ],
+          "phoneticUK": "/pledʒ/",
+          "phoneticUS": "/pledʒ/",
+          "pos": "v.",
+          "meaningZh": "承诺，保证给予（尤指政府、企业正式承诺资金或政策支持）",
+          "mnemonic": "与“发誓、抵押”相关 → 郑重押上信誉去担保，即“承诺”。",
+          "synonyms": [
+            "commit",
+            "promise",
+            "vow",
+            "undertake"
+          ],
+          "collocations": [
+            "pledged investment",
+            "pledge support",
+            "pledge to reduce"
+          ]
+        },
+        "malicious": {
+          "word": "malicious",
+          "lemma": "malicious",
+          "forms": [
+            "malicious"
+          ],
+          "phoneticUK": "/məˈlɪʃ.əs/",
+          "phoneticUS": "/məˈlɪʃ.əs/",
+          "pos": "adj.",
+          "meaningZh": "恶意的，怀有敌意的（malicious actors 为网络安全语境标准术语，指黑客或攻击者）",
+          "mnemonic": "词根 mal-（坏、恶，同 malice / malfunction）+ -icious → 怀着坏心思的，即“恶意的”。",
+          "synonyms": [
+            "malevolent",
+            "hostile",
+            "harmful",
+            "wicked"
+          ],
+          "collocations": [
+            "malicious actors",
+            "malicious software",
+            "malicious intent"
+          ]
+        },
+        "flaws": {
+          "word": "flaw",
+          "lemma": "flaw",
+          "forms": [
+            "flaw",
+            "flaws"
+          ],
+          "phoneticUK": "/flɔː/",
+          "phoneticUS": "/flɔː/",
+          "pos": "n.",
+          "meaningZh": "缺陷，漏洞，瑕疵（既可指论证逻辑漏洞，也可指软件系统的安全漏洞）",
+          "mnemonic": "谐音“福落”→ 福气漏掉的缺口，即“漏洞、缺陷”。",
+          "synonyms": [
+            "defect",
+            "vulnerability",
+            "weakness",
+            "bug"
+          ],
+          "collocations": [
+            "security flaws",
+            "identify flaws",
+            "fundamental flaw"
+          ]
+        },
+        "disrupting": {
+          "word": "disrupt",
+          "lemma": "disrupt",
+          "forms": [
+            "disrupt",
+            "disrupted",
+            "disrupting",
+            "disrupts"
+          ],
+          "phoneticUK": "/dɪsˈrʌpt/",
+          "phoneticUS": "/dɪsˈrʌpt/",
+          "pos": "v.",
+          "meaningZh": "扰乱，中断，使陷入混乱（雅思阅读与写作高频动词）",
+          "mnemonic": "dis-（分开）+ rupt（断裂，同 erupt / interrupt）→ 从中打断撕裂，即“扰乱、中断”。",
+          "synonyms": [
+            "interrupt",
+            "disturb",
+            "upset",
+            "hamper"
+          ],
+          "collocations": [
+            "disrupt online access",
+            "disrupt supply chains",
+            "severely disrupt"
+          ]
+        },
+        "vulnerable": {
+          "word": "vulnerable",
+          "lemma": "vulnerable",
+          "forms": [
+            "vulnerable"
+          ],
+          "phoneticUK": "/ˈvʌl.nər.ə.bəl/",
+          "phoneticUS": "/ˈvʌl.nɚ.ə.bəl/",
+          "pos": "adj.",
+          "meaningZh": "脆弱的，易受伤害的，弱势的（既可指弱势群体，也可指系统易受攻击）",
+          "mnemonic": "词根 vulner-（伤，同 wound）+ -able → 容易受伤的，即“脆弱的”。",
+          "synonyms": [
+            "susceptible",
+            "exposed",
+            "defenseless",
+            "at risk"
+          ],
+          "collocations": [
+            "vulnerable people",
+            "vulnerable to attack",
+            "most vulnerable"
+          ]
+        },
+        "prescriptions": {
+          "word": "prescription",
+          "lemma": "prescription",
+          "forms": [
+            "prescription",
+            "prescriptions"
+          ],
+          "phoneticUK": "/prɪˈskrɪp.ʃən/",
+          "phoneticUS": "/prɪˈskrɪp.ʃən/",
+          "pos": "n.",
+          "meaningZh": "处方，药方，处方药（医疗健康类雅思阅读与听力高频词）",
+          "mnemonic": "pre-（提前）+ script（写）+ -ion → 医生提前写好拿药的条子，即“处方”。",
+          "synonyms": [
+            "medication order",
+            "remedy",
+            "formula"
+          ],
+          "collocations": [
+            "medical prescription",
+            "prescription drugs",
+            "write a prescription"
+          ]
+        },
+        "consultation": {
+          "word": "consultation",
+          "lemma": "consultation",
+          "forms": [
+            "consultation",
+            "consultations"
+          ],
+          "phoneticUK": "/ˌkɒn.sʌlˈteɪ.ʃən/",
+          "phoneticUS": "/ˌkɑːn.səlˈteɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "就诊，问诊，咨询磋商",
+          "mnemonic": "consult（咨询、请教）+ -ation → 咨询看病的过程，即“问诊、磋商”。",
+          "synonyms": [
+            "appointment",
+            "discussion",
+            "conference",
+            "deliberation"
+          ],
+          "collocations": [
+            "consultation history",
+            "public consultation",
+            "in consultation with"
+          ]
+        },
+        "compromised": {
+          "word": "compromise",
+          "lemma": "compromise",
+          "forms": [
+            "compromise",
+            "compromised",
+            "compromises",
+            "compromising"
+          ],
+          "phoneticUK": "/ˈkɒm.prə.maɪz/",
+          "phoneticUS": "/ˈkɑːm.prə.maɪz/",
+          "pos": "v.",
+          "meaningZh": "使受损害，使陷入危险，泄密（外刊核心熟词僻义：信息安全中指数据被攻破或泄露）",
+          "mnemonic": "com-（共同）+ promise（承诺）→ 互相让步“妥协”，若防线让步则意味着“安全受损/泄密”。",
+          "synonyms": [
+            "jeopardize",
+            "endanger",
+            "expose",
+            "undermine"
+          ],
+          "collocations": [
+            "compromised personal data",
+            "compromise security",
+            "severely compromised"
+          ]
+        },
+        "high-profile": {
+          "word": "high-profile",
+          "lemma": "high-profile",
+          "forms": [
+            "high-profile"
+          ],
+          "phoneticUK": "/ˌhaɪˈprəʊ.faɪl/",
+          "phoneticUS": "/ˌhaɪˈproʊ.faɪl/",
+          "pos": "adj.",
+          "meaningZh": "备受瞩目的，知名度高的，高调的（新闻报道常用以形容名人或重大案件）",
+          "mnemonic": "high（高的）+ profile（轮廓、关注度）→ 曝光度很高的，即“知名、备受瞩目的”。",
+          "synonyms": [
+            "prominent",
+            "well-known",
+            "celebrated",
+            "notable"
+          ],
+          "collocations": [
+            "high-profile figures",
+            "high-profile case",
+            "high-profile breach"
+          ]
+        },
+        "leaked": {
+          "word": "leak",
+          "lemma": "leak",
+          "forms": [
+            "leak",
+            "leaked",
+            "leaks",
+            "leaking"
+          ],
+          "phoneticUK": "/liːk/",
+          "phoneticUS": "/liːk/",
+          "pos": "v.",
+          "meaningZh": "泄露，走漏（原指液体漏出，引申为机密信息或隐私数据外泄）",
+          "mnemonic": "源自水从裂缝滴漏 → 机密数据像水一样悄悄漏出去。",
+          "synonyms": [
+            "divulge",
+            "spill",
+            "expose",
+            "release"
+          ],
+          "collocations": [
+            "leaked online",
+            "data leak",
+            "leak sensitive information"
+          ]
+        },
+        "alleged": {
+          "word": "alleged",
+          "lemma": "alleged",
+          "forms": [
+            "alleged"
+          ],
+          "phoneticUK": "/əˈledʒd/",
+          "phoneticUS": "/əˈledʒd/",
+          "pos": "adj.",
+          "meaningZh": "据称的，涉嫌的，尚未经证实的（新闻客观报道原则的核心限定词）",
+          "mnemonic": "allege（声称、断言）+ -d → 仅被人声称但尚未定论的。",
+          "synonyms": [
+            "reported",
+            "purported",
+            "supposed",
+            "claimed"
+          ],
+          "collocations": [
+            "alleged leak",
+            "alleged perpetrator",
+            "alleged incident"
+          ]
+        },
+        "implications": {
+          "word": "implication",
+          "lemma": "implication",
+          "forms": [
+            "implication",
+            "implications"
+          ],
+          "phoneticUK": "/ˌɪm.plɪˈkeɪ.ʃən/",
+          "phoneticUS": "/ˌɪm.plɪˈkeɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "可能的影响，后果，牵连（雅思 Task 2 论证事件深远影响的必用名词）",
+          "mnemonic": "im-（向内）+ plic（折叠，同 complicate）+ -ation → 折在里面潜在带出的东西，即“影响、含意”。",
+          "synonyms": [
+            "consequence",
+            "ramification",
+            "repercussion",
+            "impact"
+          ],
+          "collocations": [
+            "implications for security",
+            "far-reaching implications",
+            "serious implications"
+          ]
+        },
+        "unauthorised": {
+          "word": "unauthorised",
+          "lemma": "unauthorised",
+          "forms": [
+            "unauthorised"
+          ],
+          "phoneticUK": "/ʌnˈɔː.θər.aɪzd/",
+          "phoneticUS": "/ʌnˈɔː.θɚ.aɪzd/",
+          "pos": "adj.",
+          "meaningZh": "未经授权的，擅自的（英式拼写常用 -ised，美式为 unauthorized）",
+          "mnemonic": "un-（否定）+ authorise（授权）+ -d → 没有得到官方或本人许可的。",
+          "synonyms": [
+            "unpermitted",
+            "illicit",
+            "unsanctioned",
+            "illegal"
+          ],
+          "collocations": [
+            "unauthorised access",
+            "unauthorised disclosure",
+            "unauthorised use"
+          ]
+        },
+        "infrastructure": {
+          "word": "infrastructure",
+          "lemma": "infrastructure",
+          "forms": [
+            "infrastructure"
+          ],
+          "phoneticUK": "/ˈɪn.frə.strʌk.tʃər/",
+          "phoneticUS": "/ˈɪn.frə.strʌk.tʃɚ/",
+          "pos": "n.",
+          "meaningZh": "基础设施（包括能源、交通、通信等国家底层支撑系统）",
+          "mnemonic": "infra-（在下面、底层）+ structure（结构）→ 支撑整个社会运转的底层结构，即“基础设施”。",
+          "synonyms": [
+            "framework",
+            "foundation",
+            "utilities",
+            "facilities"
+          ],
+          "collocations": [
+            "critical infrastructure",
+            "digital infrastructure",
+            "invest in infrastructure"
+          ]
+        }
+      },
+      "quizzes": [
+        {
+          "id": 1,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "The UK Atomic Energy Authority has already identified the group responsible for the cybersecurity breach.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 4 段（¶4）明确指出：“The UKAEA has yet to disclose the cause or potential perpetrator.”（UKAEA 尚未披露事件原因或潜在肇事者），且副标题也重申“yet to disclose cause or potential perpetrator”，与题干中“already identified”相悖。"
+        },
+        {
+          "id": 2,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "According to Gumtree, hackers stole customers' credit card and payment details during Friday's data breach.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 16 段（¶16）明确说明：Gumtree 表示虽然部分联系方式和受保护格式的账户密码被复制，但“no financial or payment information”（不涉及财务或支付信息），因此题干与原文直接冲突。"
+        },
+        {
+          "id": 3,
+          "type": "MULTIPLE CHOICE",
+          "question": "What warning did the National Cyber Security Centre (NCSC) issue regarding artificial intelligence?",
+          "options": [
+            "A. AI has already caused the shutdown of nuclear fusion reactors across Europe.",
+            "B. AI is very likely to be used in cyber-attacks against vital UK infrastructure within two years.",
+            "C. Ethical hackers should be banned from investigating government immigration systems.",
+            "D. AI-enabled hacks can only target retail investment firms and budget airlines."
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 B。原文最后一段（¶17）指出：“The NCSC... warned last month that it was ‘highly likely’ that AI will be used to enable a cyber-attack on critical UK infrastructure in the next two years.” 选项 B 中的 vital UK infrastructure 对应原文 critical UK infrastructure，within two years 对应 in the next two years。"
+        }
+      ]
+    },
     {
       "id": "2017-06-12-attention-is-all-you-need",
       "date": "2026-12-12",
