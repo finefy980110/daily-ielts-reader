@@ -1,9 +1,743 @@
 {
   "meta": {
     "maxArticles": 60,
-    "updatedAt": "2026-12-13"
+    "updatedAt": "2026-12-14"
   },
   "articles": [
+    {
+      "id": "2026-12-14-time-tiny-flaw-quantum-gravity",
+      "date": "2026-12-14",
+      "section": "Science",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261212222916.htm",
+      "author": "Foundational Questions Institute (FQXi)",
+      "difficulty": "Band 7.5–8.0",
+      "title": "Time itself may have a tiny flaw that no clock can escape",
+      "standfirst": "Two unconventional quantum theories suggest that tiny fluctuations in spacetime could impose a fundamental limit on the precision of even the most perfect clock imaginable.",
+      "summaryZh": "一项由基础问题研究所（FQXi）支持的新研究表明，若某些非传统的“量子坍缩模型”成立，时空本身的微小涨落将使时间具有内在不确定性，从而为任何时钟的测量精度设定根本上限。尽管这种不确定性微乎其微、完全不会影响现实中的原子钟计时，但它有望在量子力学与广义相对论之间架起一座可检验的理论桥梁。",
+      "paragraphs": [
+        "Time itself may contain a tiny but fundamental uncertainty, according to an international team of physicists investigating one of the deepest mysteries of quantum mechanics. Their findings suggest that if certain unconventional quantum theories are correct, even a theoretically perfect clock would face an unavoidable limit on how precisely it could measure time.",
+        "The research tackles a longstanding puzzle in physics. At the microscopic level, particles behave in ways that seem to defy common sense. They can exist in multiple possible states at once, a phenomenon known as quantum superposition. A particle, for example, can occupy a superposition of different locations rather than having a single, definite position.",
+        "Physicists describe these possible states mathematically using a wavefunction, which contains information about a quantum system and the probabilities of different measurement outcomes. Yet in the everyday world, objects appear to occupy definite positions. A baseball cannot seemingly be in two places at once.",
+        "In standard quantum mechanics, this apparent contradiction is addressed through a process known as wavefunction collapse. When a quantum system is measured, its multiple possible states give way to a single observed outcome. Exactly how and why this transition occurs remains one of the most enduring questions in physics, known as the quantum measurement problem.",
+        "With support from the Foundational Questions Institute, FQxI, researchers have explored an alternative explanation involving theories known as quantum collapse models. Their findings, published in Physical Review Research, reveal unexpected implications for the nature of time and suggest a possible way to distinguish these models from conventional quantum mechanics.",
+        "“What we did was to take seriously the idea that collapse models may be linked to gravity,” says Nicola Bortolotti, a PhD student at the Enrico Fermi Museum and Research Centre (CREF) in Rome, Italy, who led the study. “And then we asked a very concrete question: What does this imply for time itself?”",
+        "Since the 1980s, some physicists have investigated the possibility that quantum systems do not need to interact with a measuring device or an observer to undergo wavefunction collapse. Instead, the process could occur spontaneously as a natural feature of the universe.",
+        "These spontaneous collapse models differ from conventional interpretations of quantum mechanics in an important way. While many interpretations offer different explanations for quantum behavior without changing the theory’s experimental predictions, collapse models modify the underlying physics. As a result, they produce distinct predictions that scientists could, at least in principle, test through experiments.",
+        "The first theory, known as the Diósi-Penrose model, proposes that gravity may play a role in preventing objects from remaining in quantum superpositions indefinitely. Under this model, differences in the gravitational fields associated with possible quantum states could drive their collapse into a single outcome.",
+        "The second theory, called Continuous Spontaneous Localization, proposes that random processes continually act on quantum systems, gradually suppressing superpositions. These effects are designed to be extremely weak for individual particles but become more significant for larger systems, potentially explaining why everyday objects behave so differently from particles in the quantum world.",
+        "For the first time, the researchers established a quantitative connection between this second model and gravitational fluctuations in spacetime, the interconnected fabric of space and time that forms the foundation of Einstein’s theory of relativity.",
+        "The calculations pointed to a remarkable possibility. If these quantum collapse models accurately describe nature, time itself must possess an intrinsic uncertainty. In other words, there could be a fundamental limit to how precisely time can be measured, regardless of how sophisticated clocks eventually become.",
+        "Such a limitation would arise not from imperfect engineering or environmental interference, but from the underlying laws of physics.",
+        "The predicted uncertainty is so extraordinarily small that it would have no noticeable effect on an ordinary wristwatch or even the world’s most advanced atomic clocks, including those likely to be developed in the foreseeable future.",
+        "Although the predicted fluctuations have little practical significance for timekeeping, their theoretical implications could be profound. They touch on one of the biggest unresolved challenges in modern physics: reconciling quantum mechanics with gravity.",
+        "“In standard quantum mechanics, time is treated as an external, classical parameter that is not affected by the quantum system being studied,” explains Catalina Curceanu, a research director involved in the study. General relativity, by contrast, treats time as a dynamic part of the universe. Space and time can stretch, curve, and distort in response to matter and energy.",
+        "Finding a consistent framework that incorporates both quantum mechanics and general relativity is a central goal of quantum gravity research. By mathematically connecting spontaneous quantum collapse with gravitational fluctuations and uncertainty in time, the researchers have identified a potential link between three of the most fundamental concepts in physics: quantum mechanics, gravity, and time itself."
+      ],
+      "paragraphAnalyses": [
+        {
+          "index": 0,
+          "translationZh": "一个研究量子力学最深奥谜题之一的国际物理学家团队指出，时间本身可能包含着一种微小但根本性的不确定性。他们的研究结果表明，如果某些非传统的量子理论是正确的，那么即使是理论上完美的时钟，在测量时间的精确度上也将面临无法回避的极限。",
+          "grammar": {
+            "sentence": "Their findings suggest that if certain unconventional quantum theories are correct, even a theoretically perfect clock would face an unavoidable limit on how precisely it could measure time.",
+            "breakdown": "主干：Their findings suggest that...；that 引导宾语从句，内部嵌套 if 引导的条件状语从句；主句谓语使用虚拟语气 would face，说明这是一种基于理论前提的推演；介词 on 后接 how 引导的宾语从句，作 limit 的后置定语。"
+          }
+        },
+        {
+          "index": 1,
+          "translationZh": "这项研究旨在解决物理学中一个长期存在的谜团。在微观层面上，粒子的行为方式似乎违背常识：它们可以同时处于多种可能的状态中，这种现象被称为“量子叠加”。例如，一个粒子可以占据不同位置的叠加态，而非拥有单一、确定的位置。",
+          "grammar": {
+            "sentence": "They can exist in multiple possible states at once, a phenomenon known as quantum superposition.",
+            "breakdown": "主干：They can exist in multiple possible states at once；逗号后的名词短语 a phenomenon known as... 作同位语解释前面整句描述的物理现象，其中过去分词短语 known as... 作后置定语修饰 phenomenon。"
+          }
+        },
+        {
+          "index": 2,
+          "translationZh": "物理学家用数学上的“波函数”来描述这些可能的状态，其中包含了量子系统的信息以及不同测量结果的概率。然而在日常世界中，物体似乎占据着确定的位置——一颗棒球显然不可能同时出现在两个地方。",
+          "grammar": null
+        },
+        {
+          "index": 3,
+          "translationZh": "在标准量子力学中，这种表面上的矛盾通过“波函数坍缩”过程来解释。当一个量子系统被测量时，其多种可能的状态会转化为单一的观测结果。这种转变究竟如何发生以及为何发生，至今仍是物理学中最持久的难题之一，被称为“量子测量问题”。",
+          "grammar": {
+            "sentence": "Exactly how and why this transition occurs remains one of the most enduring questions in physics, known as the quantum measurement problem.",
+            "breakdown": "主干：Exactly how and why this transition occurs（主语从句）+ remains + one of the most enduring questions...；主语从句作主语时，谓语动词用单数 remains；句末 known as... 为过去分词短语作后置定语。"
+          }
+        },
+        {
+          "index": 4,
+          "translationZh": "在基础问题研究所（FQXi）的支持下，研究人员探索了一种涉及“量子坍缩模型”的替代性解释。他们发表在《物理评论研究》上的成果揭示了这对时间本质产生的意想不到的影响，并提出了将这些模型与传统量子力学区分开来的可能途径。",
+          "grammar": null
+        },
+        {
+          "index": 5,
+          "translationZh": "“我们所做的，是认真对待坍缩模型可能与引力有关的想法，”领导这项研究的意大利罗马恩里科·费米博物馆与研究中心（CREF）博士生尼古拉·博尔托洛蒂说道，“然后我们提出了一个非常具体的问题：这对时间本身意味着什么？”",
+          "grammar": {
+            "sentence": "What we did was to take seriously the idea that collapse models may be linked to gravity.",
+            "breakdown": "主干：What we did（what 引导的主语从句）+ was + to take seriously the idea...（不定式作表语）；动词短语 take... seriously 因宾语 the idea 及其后的同位语从句过长而将副词 seriously 提前；that 引导同位语从句解释 the idea 的具体内容。"
+          }
+        },
+        {
+          "index": 6,
+          "translationZh": "自 20 世纪 80 年代以来，一些物理学家一直在研究一种可能性：量子系统或许并不需要与测量设备或观察者发生相互作用才能经历波函数坍缩。相反，这一过程可能是作为宇宙的自然属性而自发发生的。",
+          "grammar": null
+        },
+        {
+          "index": 7,
+          "translationZh": "这些自发坍缩模型与传统量子力学诠释在重要方面有所不同。许多诠释在不改变理论实验预测的前提下，为量子行为提供了不同的解释；而坍缩模型则修改了底层的物理学规则。因此，它们会产生截然不同的预测，科学家至少在原则上可以通过实验对其加以检验。",
+          "grammar": {
+            "sentence": "While many interpretations offer different explanations for quantum behavior without changing the theory’s experimental predictions, collapse models modify the underlying physics.",
+            "breakdown": "While 引导让步/对比状语从句（意为“虽然/而”），将 conventional interpretations 与 collapse models 进行鲜明对比；without changing... 作方式状语，点明两者核心分歧所在。"
+          }
+        },
+        {
+          "index": 8,
+          "translationZh": "第一种理论被称为“迪奥西-彭罗斯模型”，该模型提出引力可能在阻止物体无限期处于量子叠加态方面发挥作用。在这一模型下，与不同可能量子态相关的引力场差异，可能会驱动它们坍缩为单一结果。",
+          "grammar": null
+        },
+        {
+          "index": 9,
+          "translationZh": "第二种理论被称为“连续自发定域”，认为随机过程会持续作用于量子系统，逐步抑制叠加态。这些效应被设定为对单个粒子极其微弱，但对更大尺度的系统则会变得更为显著，这或许能解释为何日常物体的行为与量子世界中的粒子如此不同。",
+          "grammar": {
+            "sentence": "These effects are designed to be extremely weak for individual particles but become more significant for larger systems, potentially explaining why everyday objects behave so differently from particles in the quantum world.",
+            "breakdown": "主干：These effects are designed to be... but become...；转折连词 but 连接并列谓语；逗号后现在分词短语 potentially explaining... 作结果/伴随状语，后接 why 引导的宾语从句。"
+          }
+        },
+        {
+          "index": 10,
+          "translationZh": "研究人员首次在第二种模型与“时空”中的引力涨落之间建立了定量联系——时空是爱因斯坦相对论基石中空间与时间相互交织的整体结构。",
+          "grammar": null
+        },
+        {
+          "index": 11,
+          "translationZh": "计算结果指向了一种惊人的可能性。如果这些量子坍缩模型准确描述了自然界，那么时间本身就必然具有内在的不确定性。换句话说，无论未来的时钟变得多么精密，时间测量的精确度都可能存在一个根本上限。",
+          "grammar": {
+            "sentence": "In other words, there could be a fundamental limit to how precisely time can be measured, regardless of how sophisticated clocks eventually become.",
+            "breakdown": "主干：there could be a fundamental limit to...（there be 句型）；介词 to 后接 how 引导的宾语从句；regardless of 后接 how 引导的让步含义从句，表示“无论时钟最终变得多么精密”。"
+          }
+        },
+        {
+          "index": 12,
+          "translationZh": "这种限制并非源于不完善的工程技术或环境干扰，而是源自物理学的基本规律。",
+          "grammar": null
+        },
+        {
+          "index": 13,
+          "translationZh": "然而，模型预测的不确定性极其微小，对普通手表乃至世界上最先进的原子钟——包括在可预见的未来可能研制出的原子钟——都不会产生任何可察觉的影响。",
+          "grammar": {
+            "sentence": "The predicted uncertainty is so extraordinarily small that it would have no noticeable effect on an ordinary wristwatch or even the world’s most advanced atomic clocks, including those likely to be developed in the foreseeable future.",
+            "breakdown": "主干：The predicted uncertainty is so... small that...（so... that... 结果状语从句）；句末 including those likely to be developed... 为介词短语补充说明范围，those 指代 atomic clocks，likely to be developed 为形容词短语作后置定语。"
+          }
+        },
+        {
+          "index": 14,
+          "translationZh": "尽管预测的涨落对日常计时几乎没有实际影响，但其理论意义却可能十分深远。它们触及了现代物理学中最大的未解难题之一：如何调和量子力学与引力。",
+          "grammar": null
+        },
+        {
+          "index": 15,
+          "translationZh": "“在标准量子力学中，时间被视为一个外部的经典参数，不受所研究量子系统的影响，”参与该研究的研究主任卡塔琳娜·库尔恰努解释道。相比之下，广义相对论将时间视为宇宙中动态的一部分：空间和时间会因物质和能量的存在而拉伸、弯曲和扭曲。",
+          "grammar": null
+        },
+        {
+          "index": 16,
+          "translationZh": "寻找一个能同时融合量子力学与广义相对论的一致框架，是量子引力研究的核心目标。通过将自发量子坍缩与引力涨落及时间不确定性在数学上联系起来，研究人员在物理学三个最基本概念——量子力学、引力与时间本身——之间找到了潜在纽带。",
+          "grammar": {
+            "sentence": "By mathematically connecting spontaneous quantum collapse with gravitational fluctuations and uncertainty in time, the researchers have identified a potential link between three of the most fundamental concepts in physics: quantum mechanics, gravity, and time itself.",
+            "breakdown": "主干：the researchers have identified a potential link between...；句首 By + 动名词短语作方式状语，说明研究方法；冒号后列举三个核心概念具体呼应前面的 three of the most fundamental concepts。"
+          }
+        }
+      ],
+      "vocabulary": {
+        "fundamental": {
+          "word": "fundamental",
+          "lemma": "fundamental",
+          "forms": [
+            "fundamental"
+          ],
+          "phoneticUK": "/ˌfʌn.dəˈmen.təl/",
+          "phoneticUS": "/ˌfʌn.dəˈmen.t̬əl/",
+          "pos": "adj.",
+          "meaningZh": "根本的，基础的，核心的（雅思高频词，常修饰原则、限制、差异等抽象概念）",
+          "mnemonic": "词根 fund-（底部、基础，同 foundation）+ -amental → 在最底部支撑的，即“根本的”。",
+          "synonyms": [
+            "basic",
+            "essential",
+            "underlying",
+            "foundational"
+          ],
+          "collocations": [
+            "fundamental limit",
+            "fundamental concepts",
+            "fundamental difference"
+          ]
+        },
+        "unconventional": {
+          "word": "unconventional",
+          "lemma": "unconventional",
+          "forms": [
+            "unconventional"
+          ],
+          "phoneticUK": "/ˌʌn.kənˈven.ʃən.əl/",
+          "phoneticUS": "/ˌʌn.kənˈven.ʃən.əl/",
+          "pos": "adj.",
+          "meaningZh": "非传统的，标新立异的，非常规的",
+          "mnemonic": "un-（否定）+ convention（常规、惯例）+ -al → 不按常规出牌的，即“非传统的”。",
+          "synonyms": [
+            "unorthodox",
+            "alternative",
+            "novel",
+            "non-traditional"
+          ],
+          "collocations": [
+            "unconventional theories",
+            "unconventional approach",
+            "unconventional ideas"
+          ]
+        },
+        "defy": {
+          "word": "defy",
+          "lemma": "defy",
+          "forms": [
+            "defy",
+            "defied",
+            "defies",
+            "defying"
+          ],
+          "phoneticUK": "/dɪˈfaɪ/",
+          "phoneticUS": "/dɪˈfaɪ/",
+          "pos": "v.",
+          "meaningZh": "违背，挑战，使……无法理解（defy common sense 为极地道的“违背常识”）",
+          "mnemonic": "de-（否定）+ fy（相信、忠于）→ 不再服从信任，即“违抗、违背”。",
+          "synonyms": [
+            "contradict",
+            "challenge",
+            "flout",
+            "resist"
+          ],
+          "collocations": [
+            "defy common sense",
+            "defy explanation",
+            "defy expectations"
+          ]
+        },
+        "apparent": {
+          "word": "apparent",
+          "lemma": "apparent",
+          "forms": [
+            "apparent"
+          ],
+          "phoneticUK": "/əˈpær.ənt/",
+          "phoneticUS": "/əˈper.ənt/",
+          "pos": "adj.",
+          "meaningZh": "表面上的，看似的；显而易见的（文中 apparent contradiction 指“表面上的矛盾”）",
+          "mnemonic": "ap-（去）+ par（显现，同 appear）+ -ent → 显露在表面上的，即“表面上的 / 明显的”。",
+          "synonyms": [
+            "ostensible",
+            "seeming",
+            "surface",
+            "evident"
+          ],
+          "collocations": [
+            "apparent contradiction",
+            "become apparent",
+            "for no apparent reason"
+          ]
+        },
+        "contradiction": {
+          "word": "contradiction",
+          "lemma": "contradiction",
+          "forms": [
+            "contradiction",
+            "contradictions"
+          ],
+          "phoneticUK": "/ˌkɒn.trəˈdɪk.ʃən/",
+          "phoneticUS": "/ˌkɑːn.trəˈdɪk.ʃən/",
+          "pos": "n.",
+          "meaningZh": "矛盾，抵触，反驳（学术论证常见核心词）",
+          "mnemonic": "contra-（相反）+ dict（说，同 dictate）+ -ion → 说的正相反，即“矛盾”。",
+          "synonyms": [
+            "paradox",
+            "inconsistency",
+            "conflict",
+            "discrepancy"
+          ],
+          "collocations": [
+            "apparent contradiction",
+            "direct contradiction",
+            "in contradiction to"
+          ]
+        },
+        "enduring": {
+          "word": "enduring",
+          "lemma": "enduring",
+          "forms": [
+            "enduring"
+          ],
+          "phoneticUK": "/ɪnˈdʒʊə.rɪŋ/",
+          "phoneticUS": "/ɪnˈdʊr.ɪŋ/",
+          "pos": "adj.",
+          "meaningZh": "持久的，长久的，经久不衰的",
+          "mnemonic": "en-（使）+ dur（持续，同 duration）+ -ing → 持续很久的，即“持久的”。",
+          "synonyms": [
+            "longstanding",
+            "persistent",
+            "lasting",
+            "perennial"
+          ],
+          "collocations": [
+            "enduring questions",
+            "enduring appeal",
+            "enduring legacy"
+          ]
+        },
+        "concrete": {
+          "word": "concrete",
+          "lemma": "concrete",
+          "forms": [
+            "concrete"
+          ],
+          "phoneticUK": "/ˈkɒŋ.kriːt/",
+          "phoneticUS": "/ˈkɑːn.kriːt/",
+          "pos": "adj.",
+          "meaningZh": "具体的，实在的，明确的（与 abstract“抽象的”相对；作名词时指“混凝土”）",
+          "mnemonic": "con-（共同）+ cret（生长，同 create）+ -e → 凝结长成实体的，即“具体的”。",
+          "synonyms": [
+            "specific",
+            "tangible",
+            "definite",
+            "explicit"
+          ],
+          "collocations": [
+            "concrete question",
+            "concrete evidence",
+            "concrete steps"
+          ]
+        },
+        "spontaneously": {
+          "word": "spontaneously",
+          "lemma": "spontaneously",
+          "forms": [
+            "spontaneously"
+          ],
+          "phoneticUK": "/spɒnˈteɪ.ni.əs.li/",
+          "phoneticUS": "/spɑːnˈteɪ.ni.əs.li/",
+          "pos": "adv.",
+          "meaningZh": "自发地，自然而然地，未经外力触发地",
+          "mnemonic": "词根 spont-（自愿、自然）+ -aneous + -ly → 自己主动发生的。",
+          "synonyms": [
+            "naturally",
+            "automatically",
+            "voluntarily",
+            "unprompted"
+          ],
+          "collocations": [
+            "occur spontaneously",
+            "spontaneously combust",
+            "react spontaneously"
+          ]
+        },
+        "interpretations": {
+          "word": "interpretation",
+          "lemma": "interpretation",
+          "forms": [
+            "interpretation",
+            "interpretations"
+          ],
+          "phoneticUK": "/ɪnˌtɜː.prɪˈteɪ.ʃən/",
+          "phoneticUS": "/ɪnˌtɝː.prəˈteɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "解释，诠释，理解方式（在科学语境中常指对同一公式或现象的不同理论诠释）",
+          "mnemonic": "interpret（解释、口译）+ -ation → 解释出来的观点，即“诠释”。",
+          "synonyms": [
+            "explanation",
+            "reading",
+            "account",
+            "construal"
+          ],
+          "collocations": [
+            "conventional interpretations",
+            "open to interpretation",
+            "strict interpretation"
+          ]
+        },
+        "underlying": {
+          "word": "underlying",
+          "lemma": "underlying",
+          "forms": [
+            "underlying"
+          ],
+          "phoneticUK": "/ˌʌn.dəˈlaɪ.ɪŋ/",
+          "phoneticUS": "/ˌʌn.dɚˈlaɪ.ɪŋ/",
+          "pos": "adj.",
+          "meaningZh": "潜在的，底层的，根本的（雅思阅读与写作高频核心词）",
+          "mnemonic": "under-（在下面）+ lying（躺、存在）→ 藏在表面现象下面的，即“根本的、底层的”。",
+          "synonyms": [
+            "fundamental",
+            "basic",
+            "root",
+            "intrinsic"
+          ],
+          "collocations": [
+            "underlying physics",
+            "underlying cause",
+            "underlying laws"
+          ]
+        },
+        "indefinitely": {
+          "word": "indefinitely",
+          "lemma": "indefinitely",
+          "forms": [
+            "indefinitely"
+          ],
+          "phoneticUK": "/ɪnˈdef.ɪ.nət.li/",
+          "phoneticUS": "/ɪnˈdef.ə.nət.li/",
+          "pos": "adv.",
+          "meaningZh": "无限期地，不确定地，没完没了地",
+          "mnemonic": "in-（不）+ definite（确定的、有限的）+ -ly → 没有确定期限地。",
+          "synonyms": [
+            "perpetually",
+            "endlessly",
+            "interminably",
+            "forever"
+          ],
+          "collocations": [
+            "remain indefinitely",
+            "postpone indefinitely",
+            "continue indefinitely"
+          ]
+        },
+        "suppressing": {
+          "word": "suppress",
+          "lemma": "suppress",
+          "forms": [
+            "suppress",
+            "suppressed",
+            "suppresses",
+            "suppressing"
+          ],
+          "phoneticUK": "/səˈpres/",
+          "phoneticUS": "/səˈpres/",
+          "pos": "v.",
+          "meaningZh": "抑制，压制，遏制（既可指压制情绪/新闻，也可指物理过程中“抑制”某种效应）",
+          "mnemonic": "sup-（向下）+ press（压）→ 向下用力压住，即“抑制、压制”。",
+          "synonyms": [
+            "curb",
+            "restrain",
+            "inhibit",
+            "stifle"
+          ],
+          "collocations": [
+            "suppress superpositions",
+            "suppress symptoms",
+            "suppress dissent"
+          ]
+        },
+        "quantitative": {
+          "word": "quantitative",
+          "lemma": "quantitative",
+          "forms": [
+            "quantitative"
+          ],
+          "phoneticUK": "/ˈkwɒn.tɪ.tə.tɪv/",
+          "phoneticUS": "/ˈkwɑːn.t̬ə.teɪ.t̬ɪv/",
+          "pos": "adj.",
+          "meaningZh": "定量的，数量的（与 qualitative“定性的”相对，科研类文章核心词）",
+          "mnemonic": "quant（数量，同 quantity）+ -itative → 可以用数字量化的，即“定量的”。",
+          "synonyms": [
+            "numerical",
+            "measurable",
+            "statistical",
+            "empirical"
+          ],
+          "collocations": [
+            "quantitative connection",
+            "quantitative analysis",
+            "quantitative data"
+          ]
+        },
+        "fluctuations": {
+          "word": "fluctuation",
+          "lemma": "fluctuation",
+          "forms": [
+            "fluctuation",
+            "fluctuations"
+          ],
+          "phoneticUK": "/ˌflʌk.tʃuˈeɪ.ʃən/",
+          "phoneticUS": "/ˌflʌk.tʃuˈeɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "波动，涨落，起伏（小作文图表描述与大作文科学话题高频词）",
+          "mnemonic": "词根 fluct-（流动、波浪）+ -uation → 像波浪一样上下起伏，即“波动、涨落”。",
+          "synonyms": [
+            "variation",
+            "oscillation",
+            "instability",
+            "shift"
+          ],
+          "collocations": [
+            "gravitational fluctuations",
+            "temperature fluctuations",
+            "seasonal fluctuation"
+          ]
+        },
+        "intrinsic": {
+          "word": "intrinsic",
+          "lemma": "intrinsic",
+          "forms": [
+            "intrinsic"
+          ],
+          "phoneticUK": "/ɪnˈtrɪn.zɪk/",
+          "phoneticUS": "/ɪnˈtrɪn.zɪk/",
+          "pos": "adj.",
+          "meaningZh": "固有的，内在的，本质的（与 extrinsic“外在的”相对）",
+          "mnemonic": "in-（向内）+ trins（内部）+ -ic → 事物内部自带的，即“固有的、内在的”。",
+          "synonyms": [
+            "inherent",
+            "innate",
+            "built-in",
+            "essential"
+          ],
+          "collocations": [
+            "intrinsic uncertainty",
+            "intrinsic value",
+            "intrinsic property"
+          ]
+        },
+        "interference": {
+          "word": "interference",
+          "lemma": "interference",
+          "forms": [
+            "interference"
+          ],
+          "phoneticUK": "/ˌɪn.təˈfɪə.rəns/",
+          "phoneticUS": "/ˌɪn.t̬ɚˈfɪr.əns/",
+          "pos": "n.",
+          "meaningZh": "干扰，干涉，干预（物理中指信号/环境干扰，社会中指政府干预）",
+          "mnemonic": "inter-（在中间）+ fer（带来、撞击）+ -ence → 插到中间打扰，即“干扰”。",
+          "synonyms": [
+            "disruption",
+            "intrusion",
+            "meddling",
+            "intervention"
+          ],
+          "collocations": [
+            "environmental interference",
+            "outside interference",
+            "free from interference"
+          ]
+        },
+        "foreseeable": {
+          "word": "foreseeable",
+          "lemma": "foreseeable",
+          "forms": [
+            "foreseeable"
+          ],
+          "phoneticUK": "/fɔːˈsiː.ə.bəl/",
+          "phoneticUS": "/fɔːrˈsiː.ə.bəl/",
+          "pos": "adj.",
+          "meaningZh": "可预见的，能预知的（in the foreseeable future 为雅思写作地道时间状语）",
+          "mnemonic": "fore-（提前）+ see（看）+ -able → 能够提前看到的，即“可预见的”。",
+          "synonyms": [
+            "predictable",
+            "anticipatable",
+            "expected",
+            "envisaged"
+          ],
+          "collocations": [
+            "in the foreseeable future",
+            "foreseeable consequences",
+            "beyond the foreseeable"
+          ]
+        },
+        "profound": {
+          "word": "profound",
+          "lemma": "profound",
+          "forms": [
+            "profound"
+          ],
+          "phoneticUK": "/prəˈfaʊnd/",
+          "phoneticUS": "/prəˈfaʊnd/",
+          "pos": "adj.",
+          "meaningZh": "深远的，深刻的，渊博的（常搭配 impact / implications / effect）",
+          "mnemonic": "pro-（向前、深入）+ found（底部，同 foundation）→ 深入到底部的，即“深远的、深刻的”。",
+          "synonyms": [
+            "far-reaching",
+            "deep-seated",
+            "significant",
+            "momentous"
+          ],
+          "collocations": [
+            "profound implications",
+            "profound impact",
+            "profound shift"
+          ]
+        },
+        "reconciling": {
+          "word": "reconcile",
+          "lemma": "reconcile",
+          "forms": [
+            "reconcile",
+            "reconciled",
+            "reconciles",
+            "reconciling"
+          ],
+          "phoneticUK": "/ˈrek.ən.saɪl/",
+          "phoneticUS": "/ˈrek.ən.saɪl/",
+          "pos": "v.",
+          "meaningZh": "调和，使一致，使和解（科学中常指把两个看似矛盾的理论统一起来）",
+          "mnemonic": "re-（再次）+ con-（共同）+ cil（召唤）+ -e → 把双方再次叫到一起握手言和，即“调和”。",
+          "synonyms": [
+            "harmonize",
+            "unite",
+            "integrate",
+            "resolve"
+          ],
+          "collocations": [
+            "reconcile theory with practice",
+            "reconcile differences",
+            "hard to reconcile"
+          ]
+        },
+        "parameter": {
+          "word": "parameter",
+          "lemma": "parameter",
+          "forms": [
+            "parameter",
+            "parameters"
+          ],
+          "phoneticUK": "/pəˈræm.ɪ.tər/",
+          "phoneticUS": "/pəˈræm.ə.t̬ɚ/",
+          "pos": "n.",
+          "meaningZh": "参数，参量，界限范围",
+          "mnemonic": "para-（在旁边辅助）+ meter（测量）→ 用来辅助衡量系统的数值，即“参数”。",
+          "synonyms": [
+            "variable",
+            "criterion",
+            "factor",
+            "benchmark"
+          ],
+          "collocations": [
+            "classical parameter",
+            "key parameters",
+            "within certain parameters"
+          ]
+        },
+        "dynamic": {
+          "word": "dynamic",
+          "lemma": "dynamic",
+          "forms": [
+            "dynamic"
+          ],
+          "phoneticUK": "/daɪˈnæm.ɪk/",
+          "phoneticUS": "/daɪˈnæm.ɪk/",
+          "pos": "adj.",
+          "meaningZh": "动态的，不断变化的，充满活力的（与 static“静态的”相对）",
+          "mnemonic": "词根 dynam-（力量、动力）+ -ic → 充满动力不断变化的，即“动态的”。",
+          "synonyms": [
+            "changing",
+            "evolving",
+            "active",
+            "fluid"
+          ],
+          "collocations": [
+            "dynamic part",
+            "dynamic environment",
+            "dynamic process"
+          ]
+        },
+        "distort": {
+          "word": "distort",
+          "lemma": "distort",
+          "forms": [
+            "distort",
+            "distorted",
+            "distorts",
+            "distorting"
+          ],
+          "phoneticUK": "/dɪˈstɔːt/",
+          "phoneticUS": "/dɪˈstɔːrt/",
+          "pos": "v.",
+          "meaningZh": "扭曲，歪曲，使变形（既可指物理空间的扭曲，也可指事实/数据的歪曲）",
+          "mnemonic": "dis-（分开、偏离）+ tort（扭曲，同 torture）→ 往偏里拧，即“扭曲、歪曲”。",
+          "synonyms": [
+            "warp",
+            "twist",
+            "deform",
+            "misrepresent"
+          ],
+          "collocations": [
+            "distort spacetime",
+            "distort the truth",
+            "distort results"
+          ]
+        },
+        "incorporates": {
+          "word": "incorporate",
+          "lemma": "incorporate",
+          "forms": [
+            "incorporate",
+            "incorporated",
+            "incorporates",
+            "incorporating"
+          ],
+          "phoneticUK": "/ɪnˈkɔː.pər.eɪt/",
+          "phoneticUS": "/ɪnˈkɔːr.pə.reɪt/",
+          "pos": "v.",
+          "meaningZh": "包含，吸收，将……整合进（比 include 更强调融入形成统一整体）",
+          "mnemonic": "in-（进入）+ corpor（身体、团体，同 corporate）+ -ate → 纳入同一个身体里，即“整合、包含”。",
+          "synonyms": [
+            "integrate",
+            "include",
+            "embody",
+            "assimilate"
+          ],
+          "collocations": [
+            "incorporate both theories",
+            "incorporate into",
+            "incorporate feedback"
+          ]
+        }
+      },
+      "quizzes": [
+        {
+          "id": 1,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "According to the researchers, the predicted uncertainty in time would soon require major adjustments to the world's most advanced atomic clocks.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 14 段（¶14）明确指出：“The predicted uncertainty is so extraordinarily small that it would have no noticeable effect on an ordinary wristwatch or even the world’s most advanced atomic clocks, including those likely to be developed in the foreseeable future.”（这种不确定性极其微小，对普通手表乃至最先进的原子钟都不会有任何可察觉的影响），因此不需要调整。"
+        },
+        {
+          "id": 2,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "Unlike many other interpretations of quantum mechanics, spontaneous collapse models alter the underlying physics and lead to testable predictions.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 0,
+          "explanationZh": "答案为 TRUE。原文第 8 段（¶8）明确说明：“While many interpretations offer different explanations for quantum behavior without changing the theory’s experimental predictions, collapse models modify the underlying physics. As a result, they produce distinct predictions that scientists could, at least in principle, test through experiments.” 与题干表述完全一致。"
+        },
+        {
+          "id": 3,
+          "type": "MULTIPLE CHOICE",
+          "question": "How do standard quantum mechanics and Einstein's general relativity differ in their treatment of time?",
+          "options": [
+            "A. Quantum mechanics treats time as dynamic, whereas general relativity treats it as fixed.",
+            "B. General relativity treats time as an external parameter unaffected by matter or energy.",
+            "C. Standard quantum mechanics treats time as an external reference, while general relativity views it as a dynamic part of the universe.",
+            "D. Neither theory acknowledges that time can be used as a reference for measuring change."
+          ],
+          "answer": 2,
+          "explanationZh": "答案为 C。原文第 16 段（¶16）指出：“In standard quantum mechanics, time is treated as an external, classical parameter that is not affected by the quantum system being studied... General relativity, by contrast, treats time as a dynamic part of the universe.” A、B 项将两种理论颠倒，D 项与原文不符。"
+        }
+      ]
+    },
     {
       "id": "2026-12-13-uk-nuclear-agency-cybersecurity-breach",
       "date": "2026-12-13",
