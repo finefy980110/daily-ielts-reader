@@ -1,9 +1,703 @@
 {
   "meta": {
     "maxArticles": 60,
-    "updatedAt": "2026-12-14"
+    "updatedAt": "2026-12-15"
   },
   "articles": [
+    {
+      "id": "2026-12-15-daytime-light-exposure-restorative-sleep",
+      "date": "2026-12-15",
+      "section": "Science",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261211205623.htm",
+      "author": "University of Manchester",
+      "difficulty": "Band 6.5–7.0",
+      "title": "The secret to deeper, more restorative sleep may begin long before bedtime",
+      "standfirst": "Getting more bright light during the day could be a surprisingly simple way to improve sleep at night, according to real-world wearable research.",
+      "summaryZh": "曼彻斯特大学领衔发表于《npj 生物节律与睡眠》的一项现实环境研究发现，白天接触更充足且规律的自然强光与更早入睡、更高质量的深度恢复性睡眠密切相关。研究指出，现代室内“白天昏暗、夜晚明亮”的照明习惯会扰乱人体生物钟，而保持稳定的日间光照节律则是改善睡眠的简单有效途径。",
+      "paragraphs": [
+        "Getting more exposure to bright light during the day may be a surprisingly simple way to improve sleep at night. A study led by researchers at the University of Manchester suggests that brighter days and more consistent daily light exposure are associated with earlier bedtimes, better sleep quality, and deeper rest.",
+        "Sleep is essential to human health, and disruptions can have far-reaching consequences for mood, memory, metabolism, and overall health.",
+        "Previous laboratory experiments have provided strong evidence that light exposure can influence when people sleep and how much time they spend in different sleep stages. Light also helps synchronize the body’s internal clock each morning, regulating when we feel alert, when we become tired, and how deeply we sleep.",
+        "Researchers have long suspected that the relationship between light and sleep extends beyond controlled laboratory settings. To investigate how it plays out in everyday life, the team used relatively simple wearable technology to monitor people’s daily routines.",
+        "The study involved 89 adults who wore light sensors designed to measure melanopic light, the type of light that has the greatest influence on the body’s internal clock. Participants also wore commercially available sleep trackers and kept daily diaries documenting their sleep.",
+        "Together, the devices collected more than 500 days of data, revealing several important patterns: participants who spent more time exposed to bright daytime light generally fell asleep and woke up earlier, and people whose light exposure remained more consistent throughout the week tended to have healthier sleep timing.",
+        "Individuals who experienced fewer abrupt changes between bright and dim environments showed stronger deep sleep during the early hours of the night. This stage of sleep is particularly important for memory, physical recovery, and overall health.",
+        "The results reinforce growing concerns about how modern indoor environments may interfere with the body’s natural biological rhythms. Many people spend much of their day under artificial lighting that is considerably dimmer than natural daylight, only to encounter unusually bright light during the evening.",
+        "Previous research has linked this imbalance to chronic health problems and an increased risk of premature death.",
+        "The latest findings demonstrate that these potentially harmful light exposure patterns can be identified in people’s everyday environments. They also provide evidence that the relationship between brighter days and healthier sleep can be observed outside the laboratory.",
+        "The researchers also compared participants’ perceptions of their sleep with measurements collected by their wearable devices. In general, people’s personal assessments closely matched the recorded data. However, when participants experienced more disturbed sleep, including reduced amounts of deep sleep or REM sleep, the differences between their perceived sleep and the device measurements became more pronounced.",
+        "Another notable finding was that people with the most consistent patterns of light exposure tended to experience stronger deep sleep concentrated in the first part of the night.",
+        "Lead author Altug Didikoglu from the University of Manchester and the Izmir Institute of Technology in Turkey said: “Our findings show that brighter days and steadier light routines aren’t just nice to have — they may be fundamental for healthier sleep. By simply getting more consistent daylight exposure, people could meaningfully improve how they sleep at night.”",
+        "Beyond highlighting the potential importance of everyday light habits, the research demonstrates how affordable wearable technology could help scientists better understand the relationship between our surroundings, biological rhythms, and sleep.",
+        "“This study highlights the power of naturalistic research, showing that everyday environments can be measured using affordable consumer devices,” Didikoglu added. “It also points to a simple public health message: brighter days may lead to better nights. And keeping light exposure stable — avoiding chaotic patterns of dim and bright light — could help strengthen the body’s internal rhythms.”"
+      ],
+      "paragraphAnalyses": [
+        {
+          "index": 0,
+          "translationZh": "白天多接触明亮的光线，或许是改善夜间睡眠的一种出乎意料却简单有效的方法。由曼彻斯特大学研究人员领衔的一项研究表明，白天光线更充足且每日光照更规律，与更早的入睡时间、更高的睡眠质量以及更深度的休息密切相关。",
+          "grammar": {
+            "sentence": "A study led by researchers at the University of Manchester suggests that brighter days and more consistent daily light exposure are associated with earlier bedtimes, better sleep quality, and deeper rest.",
+            "breakdown": "主干：A study suggests that...；过去分词短语 led by researchers... 作后置定语修饰 A study；that 引导宾语从句，其中主语由 brighter days 和 more consistent daily light exposure 并列构成，be associated with...（与……相关）是雅思研究类文章的黄金表达。"
+          }
+        },
+        {
+          "index": 1,
+          "translationZh": "睡眠对人类健康至关重要，睡眠中断会对情绪、记忆力、新陈代谢以及整体健康产生深远的影响。",
+          "grammar": null
+        },
+        {
+          "index": 2,
+          "translationZh": "此前的实验室研究已经提供了强有力的证据，证明光照可以影响人们的入睡时间以及在各个睡眠阶段所花费的时长。每天早晨，光线还有助于同步人体的生物钟，调节我们何时感到清醒、何时感到疲倦，以及睡眠的深度。",
+          "grammar": {
+            "sentence": "Light also helps synchronize the body’s internal clock each morning, regulating when we feel alert, when we become tired, and how deeply we sleep.",
+            "breakdown": "主干：Light helps synchronize the body’s internal clock...；现在分词短语 regulating... 作伴随/结果状语，其后并列三个由 when 和 how 引导的宾语从句，节奏工整，适合在雅思写作中用来展开因果链条。"
+          }
+        },
+        {
+          "index": 3,
+          "translationZh": "长期以来，研究人员一直怀疑光线与睡眠之间的关系并不仅限于受控的实验室环境。为了探究这种关系在日常生活中如何发挥作用，研究团队使用了相对简单的可穿戴技术来监测人们的日常作息。",
+          "grammar": null
+        },
+        {
+          "index": 4,
+          "translationZh": "该研究共有 89 名成年人参与，他们佩戴了专门用于测量“黑视素光”（即对人体生物钟影响最大的一类光线）的光传感器。此外，参与者还佩戴了市售的睡眠追踪器，并每日记录睡眠日记。",
+          "grammar": {
+            "sentence": "The study involved 89 adults who wore light sensors designed to measure melanopic light, the type of light that has the greatest influence on the body’s internal clock.",
+            "breakdown": "主干：The study involved 89 adults；who 引导定语从句修饰 adults；过去分词短语 designed to measure... 作后置定语修饰 light sensors；逗号后的 the type of light... 为 melanopic light 的同位语，其内部又嵌套 that 引导的定语从句。"
+          }
+        },
+        {
+          "index": 5,
+          "translationZh": "这些设备共收集了超过 500 天的数据，揭示出几项重要规律：白天暴露在明亮光线下时间更长的参与者，通常入睡和醒来的时间都更早；一周内光照规律更稳定的人，往往拥有更健康的睡眠节律。",
+          "grammar": {
+            "sentence": "Participants who spent more time exposed to bright daytime light generally fell asleep and woke up earlier, and people whose light exposure remained more consistent throughout the week tended to have healthier sleep timing.",
+            "breakdown": "并列复合句，由 and 连接两个分句。前一分句中 who 引导定语从句（exposed to... 作状语）；后一分句中 whose 引导所属关系定语从句修饰 people，remain consistent 表“保持一致/稳定”。"
+          }
+        },
+        {
+          "index": 6,
+          "translationZh": "在明暗环境之间经历较少剧烈切换的个体，在夜间前半段表现出更强的深度睡眠。这一睡眠阶段对记忆巩固、身体恢复以及整体健康尤为关键。",
+          "grammar": null
+        },
+        {
+          "index": 7,
+          "translationZh": "这些结果进一步印证了人们对现代室内环境可能干扰人体自然生物节律的担忧。许多人在白天大部分时间都处于比自然日光昏暗得多的人造光下，却在夜晚接触到异常明亮的光线。",
+          "grammar": {
+            "sentence": "Many people spend much of their day under artificial lighting that is considerably dimmer than natural daylight, only to encounter unusually bright light during the evening.",
+            "breakdown": "主干：Many people spend much of their day under artificial lighting...；that 引导定语从句修饰 lighting；句末 only to encounter... 为不定式作结果状语，表达“结果却遭遇……”的意外或反讽转折，是雅思阅读常见高分结构。"
+          }
+        },
+        {
+          "index": 8,
+          "translationZh": "此前的研究已经将这种光照失衡与慢性健康问题以及过早死亡风险的上升联系起来。",
+          "grammar": null
+        },
+        {
+          "index": 9,
+          "translationZh": "最新发现表明，这些潜在有害的光照模式在人们的日常环境中就可以被识别出来。同时，研究也提供了证据，证明“白天更亮、睡眠更健康”之间的关联在实验室之外同样成立。",
+          "grammar": null
+        },
+        {
+          "index": 10,
+          "translationZh": "研究人员还将参与者对自己睡眠的主观感受与可穿戴设备采集的数据进行了对比。总体而言，人们的自我评估与记录数据高度吻合。然而，当参与者经历更多睡眠干扰（包括深度睡眠或快速眼动睡眠减少）时，他们主观感知的睡眠与设备测量结果之间的差异会变得更加明显。",
+          "grammar": {
+            "sentence": "However, when participants experienced more disturbed sleep, including reduced amounts of deep sleep or REM sleep, the differences between their perceived sleep and the device measurements became more pronounced.",
+            "breakdown": "主干：the differences... became more pronounced；when 引导时间状语从句，其中 including... 为介词短语插入举例说明 disturbed sleep；主句主语为 the differences between A and B，pronounced 在此作形容词，意为“明显的、显著的”。"
+          }
+        },
+        {
+          "index": 11,
+          "translationZh": "另一项值得注意的发现是，光照模式最稳定的人，往往会在夜间前半段体验到更集中、更强的深度睡眠。",
+          "grammar": null
+        },
+        {
+          "index": 12,
+          "translationZh": "来自曼彻斯特大学及土耳其伊兹密尔理工学院的第一作者阿尔图格·迪迪科格鲁表示：“我们的研究显示，更明亮的白天和更稳定的光照习惯并非‘锦上添花’，而是实现更健康睡眠的基础条件。只要在白天获得更持续的自然光照，人们就能显著改善夜间的睡眠质量。”",
+          "grammar": {
+            "sentence": "By simply getting more consistent daylight exposure, people could meaningfully improve how they sleep at night.",
+            "breakdown": "主干：people could meaningfully improve how they sleep at night；句首 By + 动名词短语作方式状语；how they sleep at night 为宾语从句作 improve 的宾语。"
+          }
+        },
+        {
+          "index": 13,
+          "translationZh": "除了强调日常光照习惯的潜在重要性外，这项研究还展示了价格亲民的可穿戴技术如何帮助科学家更好地理解周围环境、生物节律与睡眠之间的关系。",
+          "grammar": {
+            "sentence": "Beyond highlighting the potential importance of everyday light habits, the research demonstrates how affordable wearable technology could help scientists better understand the relationship between our surroundings, biological rhythms, and sleep.",
+            "breakdown": "主干：the research demonstrates how...；句首 Beyond + 动名词短语作让步/递进状语（意为“除了……之外，还……”）；how 引导宾语从句，help sb (to) do sth 后接抽象名词短语 the relationship between A, B, and C。"
+          }
+        },
+        {
+          "index": 14,
+          "translationZh": "迪迪科格鲁补充道：“这项研究凸显了自然主义研究的强大之处，表明日常环境完全可以用负担得起的消费级设备加以测量。它也传递了一个简单的公共卫生信息：白天更明亮，夜晚睡得更香。保持光照稳定——避免昏暗与强光交替的混乱模式——有助于强化人体的内在节律。”",
+          "grammar": null
+        }
+      ],
+      "vocabulary": {
+        "associated": {
+          "word": "associated",
+          "lemma": "associate",
+          "forms": [
+            "associate",
+            "associated",
+            "associates",
+            "associating"
+          ],
+          "phoneticUK": "/əˈsəʊ.si.eɪt/",
+          "phoneticUS": "/əˈsoʊ.si.eɪt/",
+          "pos": "v.",
+          "meaningZh": "将……联系起来，与……相关（be associated with 是学术英语表达“相关性”的最高频搭配）",
+          "mnemonic": "as-（去）+ soci（同伴、社会，同 social）+ -ate → 结成同伴产生关联，即“相关”。",
+          "synonyms": [
+            "linked",
+            "connected",
+            "correlated",
+            "related"
+          ],
+          "collocations": [
+            "associated with earlier bedtimes",
+            "closely associated with",
+            "risks associated with"
+          ]
+        },
+        "exposure": {
+          "word": "exposure",
+          "lemma": "exposure",
+          "forms": [
+            "exposure"
+          ],
+          "phoneticUK": "/ɪkˈspəʊ.ʒər/",
+          "phoneticUS": "/ɪkˈspoʊ.ʒɚ/",
+          "pos": "n.",
+          "meaningZh": "暴露，接触，曝光（常与介词 to 连用，如 light exposure“光照接触”）",
+          "mnemonic": "ex-（向外）+ pos（放置）+ -ure → 放到外面去经受，即“暴露、接触”。",
+          "synonyms": [
+            "contact",
+            "subjection",
+            "vulnerability",
+            "experience"
+          ],
+          "collocations": [
+            "light exposure",
+            "daylight exposure",
+            "prolonged exposure to"
+          ]
+        },
+        "consistent": {
+          "word": "consistent",
+          "lemma": "consistent",
+          "forms": [
+            "consistent"
+          ],
+          "phoneticUK": "/kənˈsɪs.tənt/",
+          "phoneticUS": "/kənˈsɪs.tənt/",
+          "pos": "adj.",
+          "meaningZh": "一贯的，稳定的，始终如一的（在本文中指每天光照规律保持稳定，不忽亮忽暗）",
+          "mnemonic": "con-（共同）+ sist（站立）+ -ent → 始终站在同一个位置不动摇，即“一贯的、稳定的”。",
+          "synonyms": [
+            "steady",
+            "regular",
+            "uniform",
+            "constant"
+          ],
+          "collocations": [
+            "consistent patterns",
+            "consistent exposure",
+            "remain consistent"
+          ]
+        },
+        "disruptions": {
+          "word": "disruption",
+          "lemma": "disruption",
+          "forms": [
+            "disruption",
+            "disruptions"
+          ],
+          "phoneticUK": "/dɪsˈrʌp.ʃən/",
+          "phoneticUS": "/dɪsˈrʌp.ʃən/",
+          "pos": "n.",
+          "meaningZh": "中断，扰乱，紊乱（本文指睡眠被干扰或打断）",
+          "mnemonic": "dis-（分开）+ rupt（断裂，同 interrupt）+ -ion → 从中打断，即“中断、紊乱”。",
+          "synonyms": [
+            "disturbance",
+            "interruption",
+            "interference",
+            "upset"
+          ],
+          "collocations": [
+            "sleep disruptions",
+            "cause disruption",
+            "major disruption"
+          ]
+        },
+        "far-reaching": {
+          "word": "far-reaching",
+          "lemma": "far-reaching",
+          "forms": [
+            "far-reaching"
+          ],
+          "phoneticUK": "/ˌfɑːˈriː.tʃɪŋ/",
+          "phoneticUS": "/ˌfɑːrˈriː.tʃɪŋ/",
+          "pos": "adj.",
+          "meaningZh": "影响深远的，波及广泛的（雅思 Task 2 论证后果时替代 important 的高级形容词）",
+          "mnemonic": "far（遥远）+ reaching（延伸触及）→ 影响延伸到很远的地方。",
+          "synonyms": [
+            "profound",
+            "extensive",
+            "widespread",
+            "sweeping"
+          ],
+          "collocations": [
+            "far-reaching consequences",
+            "far-reaching implications",
+            "far-reaching impact"
+          ]
+        },
+        "metabolism": {
+          "word": "metabolism",
+          "lemma": "metabolism",
+          "forms": [
+            "metabolism"
+          ],
+          "phoneticUK": "/məˈtæb.əl.ɪ.zəm/",
+          "phoneticUS": "/məˈtæb.ə.lɪ.zəm/",
+          "pos": "n.",
+          "meaningZh": "新陈代谢（生物与健康类雅思阅读核心词汇）",
+          "mnemonic": "meta-（变化）+ bol（投掷、转化）+ -ism → 体内物质不断转换的过程，即“新陈代谢”。",
+          "synonyms": [
+            "metabolic rate",
+            "energy conversion",
+            "physiological process"
+          ],
+          "collocations": [
+            "boost metabolism",
+            "affect metabolism",
+            "slow metabolism"
+          ]
+        },
+        "synchronize": {
+          "word": "synchronize",
+          "lemma": "synchronize",
+          "forms": [
+            "synchronize",
+            "synchronized",
+            "synchronizes",
+            "synchronizing"
+          ],
+          "phoneticUK": "/ˈsɪŋ.krə.naɪz/",
+          "phoneticUS": "/ˈsɪŋ.krə.naɪz/",
+          "pos": "v.",
+          "meaningZh": "使同步，协调一致（本文指晨光帮人体生物钟与外界昼夜节律“同步”）",
+          "mnemonic": "syn-（共同、相同）+ chron（时间，同 chronic）+ -ize → 调到相同的时间，即“使同步”。",
+          "synonyms": [
+            "align",
+            "coordinate",
+            "harmonize",
+            "match"
+          ],
+          "collocations": [
+            "synchronize the internal clock",
+            "synchronize with",
+            "perfectly synchronized"
+          ]
+        },
+        "regulating": {
+          "word": "regulate",
+          "lemma": "regulate",
+          "forms": [
+            "regulate",
+            "regulated",
+            "regulates",
+            "regulating"
+          ],
+          "phoneticUK": "/ˈreɡ.jə.leɪt/",
+          "phoneticUS": "/ˈreɡ.jə.leɪt/",
+          "pos": "v.",
+          "meaningZh": "调节，控制，管理（既可指生理机能“调节”，也可指政府法规“监管”）",
+          "mnemonic": "词根 reg-（规则、统治，同 regular）+ -ulate → 按规则去调整控制，即“调节”。",
+          "synonyms": [
+            "control",
+            "adjust",
+            "govern",
+            "modulate"
+          ],
+          "collocations": [
+            "regulate sleep",
+            "regulate body temperature",
+            "strictly regulate"
+          ]
+        },
+        "abrupt": {
+          "word": "abrupt",
+          "lemma": "abrupt",
+          "forms": [
+            "abrupt"
+          ],
+          "phoneticUK": "/əˈbrʌpt/",
+          "phoneticUS": "/əˈbrʌpt/",
+          "pos": "adj.",
+          "meaningZh": "突然的，急剧的，唐突的（文中指明亮与昏暗环境之间的“剧烈/突然”切换）",
+          "mnemonic": "ab-（离开）+ rupt（断裂）→ 突然断开，即“突然的、急剧的”。",
+          "synonyms": [
+            "sudden",
+            "sharp",
+            "unexpected",
+            "steep"
+          ],
+          "collocations": [
+            "abrupt changes",
+            "abrupt end",
+            "abrupt shift"
+          ]
+        },
+        "interfere": {
+          "word": "interfere",
+          "lemma": "interfere",
+          "forms": [
+            "interfere",
+            "interfered",
+            "interferes",
+            "interfering"
+          ],
+          "phoneticUK": "/ˌɪn.təˈfɪər/",
+          "phoneticUS": "/ˌɪn.t̬ɚˈfɪr/",
+          "pos": "v.",
+          "meaningZh": "干扰，妨碍，干涉（常与 with 搭配：interfere with biological rhythms）",
+          "mnemonic": "inter-（在中间）+ fere（撞击）→ 插到中间来冲撞，即“干扰、妨碍”。",
+          "synonyms": [
+            "disrupt",
+            "hinder",
+            "impede",
+            "meddle"
+          ],
+          "collocations": [
+            "interfere with rhythms",
+            "interfere with sleep",
+            "actively interfere"
+          ]
+        },
+        "artificial": {
+          "word": "artificial",
+          "lemma": "artificial",
+          "forms": [
+            "artificial"
+          ],
+          "phoneticUK": "/ˌɑː.tɪˈfɪʃ.əl/",
+          "phoneticUS": "/ˌɑːr.t̬əˈfɪʃ.əl/",
+          "pos": "adj.",
+          "meaningZh": "人造的，人工的，非自然的（与 natural 相对）",
+          "mnemonic": "art（技艺、人工）+ -ificial（制造的）→ 用人工技艺制造出来的。",
+          "synonyms": [
+            "synthetic",
+            "man-made",
+            "simulated",
+            "unnatural"
+          ],
+          "collocations": [
+            "artificial lighting",
+            "artificial intelligence",
+            "artificial environment"
+          ]
+        },
+        "imbalance": {
+          "word": "imbalance",
+          "lemma": "imbalance",
+          "forms": [
+            "imbalance",
+            "imbalances"
+          ],
+          "phoneticUK": "/ɪmˈbæl.əns/",
+          "phoneticUS": "/ɪmˈbæl.əns/",
+          "pos": "n.",
+          "meaningZh": "失衡，不平衡，不均衡",
+          "mnemonic": "im-（否定）+ balance（平衡）→ 失去平衡，即“失衡”。",
+          "synonyms": [
+            "disparity",
+            "inequality",
+            "instability",
+            "asymmetry"
+          ],
+          "collocations": [
+            "light imbalance",
+            "hormonal imbalance",
+            "correct an imbalance"
+          ]
+        },
+        "chronic": {
+          "word": "chronic",
+          "lemma": "chronic",
+          "forms": [
+            "chronic"
+          ],
+          "phoneticUK": "/ˈkrɒn.ɪk/",
+          "phoneticUS": "/ˈkrɑː.nɪk/",
+          "pos": "adj.",
+          "meaningZh": "慢性的，长期的，积重难返的（医疗健康与社会问题高频词，与 acute“急性的”相对）",
+          "mnemonic": "词根 chron-（时间）+ -ic → 拖了很长时间的，即“慢性的、长期的”。",
+          "synonyms": [
+            "long-term",
+            "persistent",
+            "ongoing",
+            "lingering"
+          ],
+          "collocations": [
+            "chronic health problems",
+            "chronic illness",
+            "chronic shortage"
+          ]
+        },
+        "premature": {
+          "word": "premature",
+          "lemma": "premature",
+          "forms": [
+            "premature"
+          ],
+          "phoneticUK": "/ˌprem.əˈtʃʊər/",
+          "phoneticUS": "/ˌpriː.məˈtʊr/",
+          "pos": "adj.",
+          "meaningZh": "过早的，提前的，不成熟的（premature death 为公共卫生领域固定搭配，指“早逝”）",
+          "mnemonic": "pre-（提前）+ mature（成熟）→ 还没到成熟的时候就发生，即“过早的”。",
+          "synonyms": [
+            "early",
+            "untimely",
+            "hasty",
+            "precocious"
+          ],
+          "collocations": [
+            "premature death",
+            "premature aging",
+            "premature conclusion"
+          ]
+        },
+        "potentially": {
+          "word": "potentially",
+          "lemma": "potentially",
+          "forms": [
+            "potentially"
+          ],
+          "phoneticUK": "/pəˈten.ʃəl.i/",
+          "phoneticUS": "/pəˈten.ʃəl.i/",
+          "pos": "adv.",
+          "meaningZh": "潜在地，可能地（科研写作常用以保持客观谨慎的语气）",
+          "mnemonic": "potential（潜在的、潜力）+ -ly → 有可能地、潜在地。",
+          "synonyms": [
+            "possibly",
+            "conceivably",
+            "latently",
+            "presumably"
+          ],
+          "collocations": [
+            "potentially harmful",
+            "potentially fatal",
+            "potentially transformative"
+          ]
+        },
+        "perceptions": {
+          "word": "perception",
+          "lemma": "perception",
+          "forms": [
+            "perception",
+            "perceptions"
+          ],
+          "phoneticUK": "/pəˈsep.ʃən/",
+          "phoneticUS": "/pɚˈsep.ʃən/",
+          "pos": "n.",
+          "meaningZh": "感知，看法，主观认知（本文指受试者对自身睡眠质量的“主观感受”）",
+          "mnemonic": "per-（彻底）+ cept（拿取、领会）+ -ion → 大脑接收并领会到的印象，即“感知、认知”。",
+          "synonyms": [
+            "impression",
+            "awareness",
+            "assessment",
+            "view"
+          ],
+          "collocations": [
+            "perceptions of sleep",
+            "public perception",
+            "alter perception"
+          ]
+        },
+        "pronounced": {
+          "word": "pronounced",
+          "lemma": "pronounced",
+          "forms": [
+            "pronounced"
+          ],
+          "phoneticUK": "/prəˈnaʊnst/",
+          "phoneticUS": "/prəˈnaʊnst/",
+          "pos": "adj.",
+          "meaningZh": "显著的，明显的，突出的（雅思高频熟词僻义：并非“发音的”，而是指差异十分明显）",
+          "mnemonic": "pro-（向前）+ nounce（宣告）+ -d → 公开大声宣告出来的，引申为“非常显眼的”。",
+          "synonyms": [
+            "noticeable",
+            "marked",
+            "distinct",
+            "striking"
+          ],
+          "collocations": [
+            "more pronounced",
+            "pronounced difference",
+            "pronounced effect"
+          ]
+        },
+        "concentrated": {
+          "word": "concentrate",
+          "lemma": "concentrate",
+          "forms": [
+            "concentrate",
+            "concentrated",
+            "concentrates",
+            "concentrating"
+          ],
+          "phoneticUK": "/ˈkɒn.sən.treɪt/",
+          "phoneticUS": "/ˈkɑːn.sən.treɪt/",
+          "pos": "v.",
+          "meaningZh": "集中，聚集（本文中指深度睡眠主要“集中”在前半夜）",
+          "mnemonic": "con-（共同）+ centr（中心）+ -ate → 全部聚拢到中心，即“集中”。",
+          "synonyms": [
+            "cluster",
+            "focus",
+            "gather",
+            "centralize"
+          ],
+          "collocations": [
+            "concentrated in",
+            "heavily concentrated",
+            "concentrate on"
+          ]
+        },
+        "fundamental": {
+          "word": "fundamental",
+          "lemma": "fundamental",
+          "forms": [
+            "fundamental"
+          ],
+          "phoneticUK": "/ˌfʌn.dəˈmen.təl/",
+          "phoneticUS": "/ˌfʌn.dəˈmen.t̬əl/",
+          "pos": "adj.",
+          "meaningZh": "基础的，根本的，必不可少的",
+          "mnemonic": "词根 fund-（底部、基础）+ -amental → 位于最底层的根本要素。",
+          "synonyms": [
+            "essential",
+            "basic",
+            "vital",
+            "foundational"
+          ],
+          "collocations": [
+            "fundamental for sleep",
+            "fundamental role",
+            "fundamental shift"
+          ]
+        },
+        "meaningfully": {
+          "word": "meaningfully",
+          "lemma": "meaningfully",
+          "forms": [
+            "meaningfully"
+          ],
+          "phoneticUK": "/ˈmiː.nɪŋ.fəl.i/",
+          "phoneticUS": "/ˈmiː.nɪŋ.fəl.i/",
+          "pos": "adv.",
+          "meaningZh": "显著地，有意义地，切实地（用来修饰动词 improve，表示改善幅度具有实际意义）",
+          "mnemonic": "meaning（意义）+ -ful + -ly → 带来实质性意义地。",
+          "synonyms": [
+            "significantly",
+            "substantially",
+            "notably",
+            "tangibly"
+          ],
+          "collocations": [
+            "meaningfully improve",
+            "engage meaningfully",
+            "contribute meaningfully"
+          ]
+        },
+        "naturalistic": {
+          "word": "naturalistic",
+          "lemma": "naturalistic",
+          "forms": [
+            "naturalistic"
+          ],
+          "phoneticUK": "/ˌnætʃ.ər.əlˈɪs.tɪk/",
+          "phoneticUS": "/ˌnætʃ.ɚ.əlˈɪs.tɪk/",
+          "pos": "adj.",
+          "meaningZh": "自然状态下的，贴近现实生活环境的（naturalistic research 指在真实日常而非实验室中开展的研究）",
+          "mnemonic": "natural（自然的）+ -istic → 保持真实自然状态的。",
+          "synonyms": [
+            "real-world",
+            "observational",
+            "uncontrolled",
+            "authentic"
+          ],
+          "collocations": [
+            "naturalistic research",
+            "naturalistic setting",
+            "naturalistic observation"
+          ]
+        },
+        "chaotic": {
+          "word": "chaotic",
+          "lemma": "chaotic",
+          "forms": [
+            "chaotic"
+          ],
+          "phoneticUK": "/keɪˈɒt.ɪk/",
+          "phoneticUS": "/keɪˈɑː.t̬ɪk/",
+          "pos": "adj.",
+          "meaningZh": "混乱的，无序的，杂乱无章的（文中指明暗交替没有规律的光照模式）",
+          "mnemonic": "chaos（混乱）+ -tic → 处于混沌混乱状态的。",
+          "synonyms": [
+            "disorderly",
+            "erratic",
+            "irregular",
+            "unpredictable"
+          ],
+          "collocations": [
+            "chaotic patterns",
+            "chaotic environment",
+            "chaotic schedule"
+          ]
+        }
+      },
+      "quizzes": [
+        {
+          "id": 1,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "Participants who experienced frequent sharp shifts between bright and dim environments enjoyed stronger deep sleep early in the night.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 7 段（¶7）明确指出：“Individuals who experienced fewer abrupt changes between bright and dim environments showed stronger deep sleep during the early hours of the night.”（经历较少明暗剧烈变化的人，夜间前半段的深度睡眠更强），题干中的 frequent sharp shifts 与原文 fewer abrupt changes 完全相反。"
+        },
+        {
+          "id": 2,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "When participants suffered from disrupted sleep, their own impressions of how well they slept diverged more noticeably from the wearable device readings.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 0,
+          "explanationZh": "答案为 TRUE。原文第 11 段（¶11）明确说明：“However, when participants experienced more disturbed sleep, including reduced amounts of deep sleep or REM sleep, the differences between their perceived sleep and the device measurements became more pronounced.”（当睡眠受干扰更多时，主观感知与设备测量之间的差异变得更显著），与题干完全一致。"
+        },
+        {
+          "id": 3,
+          "type": "MULTIPLE CHOICE",
+          "question": "What does the study suggest is a key advantage of using affordable wearable devices in this field of research?",
+          "options": [
+            "A. They can replace natural daylight by emitting melanopic light during winter.",
+            "B. They allow researchers to study everyday light and sleep patterns outside controlled laboratories.",
+            "C. They guarantee that participants will fall asleep earlier regardless of evening light exposure.",
+            "D. They eliminate the need for participants to keep any sleep diaries or personal records."
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 B。原文第 14–15 段（¶14–15）指出，价格亲民的可穿戴技术能帮助科学家在现实生活中研究环境、生物节律与睡眠的关系（“the power of naturalistic research, showing that everyday environments can be measured using affordable consumer devices”）。A、C、D 均与原文不符或无依据（本研究中参与者仍需记录睡眠日记）。"
+        }
+      ]
+    },
     {
       "id": "2026-12-14-time-tiny-flaw-quantum-gravity",
       "date": "2026-12-14",
