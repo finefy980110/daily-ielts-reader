@@ -1,9 +1,743 @@
 {
   "meta": {
     "maxArticles": 60,
-    "updatedAt": "2026-12-15"
+    "updatedAt": "2026-12-16"
   },
   "articles": [
+    {
+      "id": "2026-12-16-ai-prevent-rheumatoid-arthritis-before-pain",
+      "date": "2026-12-16",
+      "section": "Science",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
+      "author": "University of Colorado Anschutz",
+      "difficulty": "Band 7.0–7.5",
+      "title": "AI could help prevent rheumatoid arthritis before the pain begins",
+      "standfirst": "Rheumatoid arthritis begins developing years before painful joint symptoms emerge, and researchers hope AI can connect hidden biological signals to intervene early.",
+      "summaryZh": "科罗拉多大学安舒茨医学校区的研究团队在《自然综述：风湿病学》发表综述指出，类风湿性关节炎（RA）的免疫系统病变早在关节疼痛出现前数年便已悄然启动，并涉及基因、蛋白、微生物组及黏膜表面等多重生物信号。研究人员希望借助人工智能与机器学习整合海量生物数据、识别高风险人群，从而在不可逆关节损伤发生前实现早期干预乃至预防。",
+      "paragraphs": [
+        "The biological changes that lead to rheumatoid arthritis (RA) can begin years before the first signs of joint pain, swelling, and stiffness. Researchers at the University of Colorado Anschutz are now investigating whether artificial intelligence and advances in biological research could help reveal these hidden changes in the immune system and ultimately make it possible to prevent the disease.",
+        "In a recent review published in Nature Reviews Rheumatology, CU Anschutz scientists and their collaborators examine how rheumatoid arthritis develops and where its earliest biological changes may occur. They explore how information about genetics, immune cells, proteins, environmental exposures, and the communities of microorganisms living along the body’s mucosal surfaces could help identify people most likely to develop the condition.",
+        "Mucosal surfaces, which include the linings of the digestive and respiratory tracts, are important points of contact between the immune system and the outside world. Understanding what happens at these sites could provide valuable clues about how autoimmune diseases originate.",
+        "By bringing together findings from across the field, the researchers outline a potential future in which doctors could identify individuals at risk and intervene before rheumatoid arthritis causes permanent joint damage.",
+        "“What we’re learning is that RA is not simply a disease that begins in the joints. There are a number of biological processes that are occurring years before someone develops symptoms,” said Michael Holers, professor of medicine and rheumatology at the CU Anschutz School of Medicine and first author of the publication. “If we can better understand those processes and identify the individuals who are at risk, we have an opportunity to change the way we approach the disease. The long-term goal is to move toward prevention, not just treatment after the joints are involved and damaged.”",
+        "Scientists at CU Anschutz have spent more than two decades investigating the largely invisible stages of rheumatoid arthritis. Much of this work dates back to 2001, when the Studies of the Etiologies of Rheumatoid Arthritis (SERA) was established.",
+        "In 2025, a study published in Science Translational Medicine tracked individuals who had anti-CCP antibodies, a biological indicator of elevated rheumatoid arthritis risk. These antibodies mistakenly recognize certain proteins in the body and can be detected in some people before they develop the disease.",
+        "The researchers discovered widespread inflammation and alterations in immune cell populations before participants developed the swollen joints characteristic of clinical rheumatoid arthritis.",
+        "These findings provide insight into how the immune system can undergo significant changes long before recognizable symptoms emerge. However, they also underscore a major obstacle to prevention: having biological markers associated with rheumatoid arthritis does not necessarily mean a person will develop the disease.",
+        "“By the time someone’s joints become inflamed, the immune system may have been changing for years. Understanding those earlier changes gives us an opportunity to investigate RA before it reaches that point, and ultimately prevent disease,” said Kevin D. Deane, director of the CU Anschutz Autoimmune Disease Prevention Center (ADPC).",
+        "Accurately identifying who will develop rheumatoid arthritis remains a significant scientific challenge. Rather than relying on a single biological warning sign, researchers may need to examine a combination of subtle changes occurring throughout the body.",
+        "Potential clues include genetic information, circulating blood proteins, shifts in immune cell populations, inflammation in different tissues, and exposure to environmental factors. Changes in the microbiome, the collection of microorganisms that inhabit the human body, may also play an important role.",
+        "Artificial intelligence could help scientists make sense of this enormous volume of information. The review describes how AI and sophisticated analytical methods could bring together different types of biological data, revealing patterns that might otherwise go unnoticed. These patterns could help researchers predict disease risk, clarify the underlying causes of rheumatoid arthritis, and identify potential opportunities for prevention.",
+        "One promising approach is machine learning, a branch of artificial intelligence that uses computational models to recognize patterns and relationships within large datasets.",
+        "There is currently no reliable way to prevent rheumatoid arthritis. However, scientists are investigating whether recognizing the disease during its earliest biological stages could allow doctors to intervene and potentially delay or prevent its onset.",
+        "Rather than concentrating exclusively on treatment after symptoms emerge, the CU Anschutz ADPC seeks to understand what initiates these diseases and whether their progression can be interrupted. Although rheumatoid arthritis is a current focus, the center’s broader ambition is to transform how medicine approaches autoimmune diseases as a whole."
+      ],
+      "paragraphAnalyses": [
+        {
+          "index": 0,
+          "translationZh": "导致类风湿性关节炎（RA）的生物学变化，可能在关节疼痛、肿胀和僵硬等最初症状出现前数年便已开始。科罗拉多大学安舒茨医学校区的研究人员正在探索，人工智能与生物学研究的进步是否有助于揭示免疫系统中的这些隐匿变化，并最终使预防该疾病成为可能。",
+          "grammar": {
+            "sentence": "Researchers at the University of Colorado Anschutz are now investigating whether artificial intelligence and advances in biological research could help reveal these hidden changes in the immune system and ultimately make it possible to prevent the disease.",
+            "breakdown": "主干：Researchers... are now investigating whether...；whether 引导宾语从句，内部由 and 连接并列谓语动词短语 could help reveal... 和 make it possible to prevent...；其中 it 为形式宾语，真正的宾语是不定式 to prevent the disease。"
+          }
+        },
+        {
+          "index": 1,
+          "translationZh": "在近期发表于《自然综述：风湿病学》的一篇综述中，CU Anschutz 的科学家及其合作者探讨了类风湿性关节炎的发展过程以及最早的生物学变化可能发生在何处。他们研究了遗传学、免疫细胞、蛋白质、环境暴露以及栖息在人体黏膜表面的微生物群落等信息如何帮助识别最有可能患病的人群。",
+          "grammar": {
+            "sentence": "They explore how information about genetics, immune cells, proteins, environmental exposures, and the communities of microorganisms living along the body’s mucosal surfaces could help identify people most likely to develop the condition.",
+            "breakdown": "主干：They explore how...；how 引导宾语从句；主语 information 后接 of/about 并列修饰成分，其中 living along... 为现在分词短语作后置定语修饰 microorganisms；句末 most likely to develop... 为形容词短语作后置定语修饰 people。"
+          }
+        },
+        {
+          "index": 2,
+          "translationZh": "黏膜表面——包括消化道和呼吸道的衬里——是免疫系统与外界接触的重要门户。了解这些部位发生的变化，或许能为自身免疫性疾病的起源提供宝贵线索。",
+          "grammar": null
+        },
+        {
+          "index": 3,
+          "translationZh": "通过整合该领域的各项研究成果，研究人员勾勒出一种潜在的未来图景：医生能够识别高风险个体，并在类风湿性关节炎造成永久性关节损伤之前及时介入干预。",
+          "grammar": {
+            "sentence": "By bringing together findings from across the field, the researchers outline a potential future in which doctors could identify individuals at risk and intervene before rheumatoid arthritis causes permanent joint damage.",
+            "breakdown": "主干：the researchers outline a potential future；句首 By + 动名词短语作方式状语；in which 引导定语从句修饰 a potential future；before 引导时间状语从句，说明干预的窗口期。"
+          }
+        },
+        {
+          "index": 4,
+          "translationZh": "“我们逐渐认识到，类风湿性关节炎并不仅仅是一种从关节开始的疾病。在患者出现症状前数年，体内就已经发生了一系列生物学过程，”CU Anschutz 医学院医学与风湿病学教授、该论文第一作者迈克尔·霍勒斯表示，“如果我们能更好地理解这些过程并识别出高风险个体，就有机会彻底改变我们应对该疾病的方式。我们的长期目标是迈向预防，而不仅仅是等到关节受累受损后才进行治疗。”",
+          "grammar": null
+        },
+        {
+          "index": 5,
+          "translationZh": "CU Anschutz 的科学家们二十多年来一直在研究类风湿性关节炎在很大程度上肉眼不可见的早期阶段。其中许多工作可以追溯到 2001 年成立的“类风湿性关节炎病因学研究（SERA）”项目。",
+          "grammar": null
+        },
+        {
+          "index": 6,
+          "translationZh": "2025 年发表在《科学转化医学》上的一项研究追踪了体内存在抗环瓜氨酸肽（anti-CCP）抗体的个体——这是患类风湿性关节炎风险升高的生物学指标。这些抗体会错误地识别体内的某些蛋白质，并在部分人发病前就能被检测到。",
+          "grammar": null
+        },
+        {
+          "index": 7,
+          "translationZh": "研究人员发现，早在受试者出现临床类风湿性关节炎典型的关节肿胀之前，其体内就已经出现了广泛的炎症和免疫细胞群落变化。",
+          "grammar": {
+            "sentence": "The researchers discovered widespread inflammation and alterations in immune cell populations before participants developed the swollen joints characteristic of clinical rheumatoid arthritis.",
+            "breakdown": "主干：The researchers discovered widespread inflammation and alterations...；before 引导时间状语从句；句末形容词短语 characteristic of clinical rheumatoid arthritis 作后置定语修饰 the swollen joints，意为“具有临床类风湿性关节炎特征的”。"
+          }
+        },
+        {
+          "index": 8,
+          "translationZh": "这些发现揭示了免疫系统如何在可识别症状出现前很久就发生重大变化。然而，它们也凸显了预防工作面临的一大障碍：拥有与类风湿性关节炎相关的生物标志物，并不一定意味着一个人最终会患上该疾病。",
+          "grammar": {
+            "sentence": "However, they also underscore a major obstacle to prevention: having biological markers associated with rheumatoid arthritis does not necessarily mean a person will develop the disease.",
+            "breakdown": "主干：they also underscore a major obstacle to prevention；冒号后具体解释 obstacle 的内容，其中动名词短语 having biological markers... 作主语，associated with... 为过去分词短语作后置定语；not necessarily 表部分否定（“并不一定”）。"
+          }
+        },
+        {
+          "index": 9,
+          "translationZh": "“等到某人的关节发炎时，免疫系统可能已经悄然改变了数年。理解这些更早期的变化，让我们有机会在疾病发展到那一步之前就展开研究，并最终实现预防，”CU Anschutz 自身免疫疾病预防中心（ADPC）主任凯文·D·迪恩说道。",
+          "grammar": null
+        },
+        {
+          "index": 10,
+          "translationZh": "准确识别谁会患上类风湿性关节炎仍然是一项重大的科学挑战。研究人员可能不能仅仅依赖单一的生物学警示信号，而需要综合审视全身各处发生的细微变化。",
+          "grammar": {
+            "sentence": "Rather than relying on a single biological warning sign, researchers may need to examine a combination of subtle changes occurring throughout the body.",
+            "breakdown": "主干：researchers may need to examine a combination of subtle changes；句首 Rather than + 动名词短语作对比状语（“与其依赖……，不如……”）；occurring throughout the body 为现在分词短语作后置定语修饰 changes。"
+          }
+        },
+        {
+          "index": 11,
+          "translationZh": "潜在的线索包括遗传信息、血液中循环的蛋白质、免疫细胞群落的变动、不同组织中的炎症以及环境因素暴露。此外，栖息在人体内的微生物群落（即微生物组）的变化也可能发挥重要作用。",
+          "grammar": null
+        },
+        {
+          "index": 12,
+          "translationZh": "人工智能可以帮助科学家理清这一庞大信息库。该综述阐述了 AI 和精密分析方法如何整合不同类型的生物数据，从而揭示出原本可能被忽视的模式。这些模式有望帮助研究人员预测患病风险、阐明类风湿性关节炎的潜在病因，并寻找潜在的预防契机。",
+          "grammar": {
+            "sentence": "The review describes how AI and sophisticated analytical methods could bring together different types of biological data, revealing patterns that might otherwise go unnoticed.",
+            "breakdown": "主干：The review describes how...；how 引导宾语从句；现在分词短语 revealing patterns... 作结果状语，其内部嵌套 that 引导的定语从句；otherwise 在此含蓄表达虚拟条件（“如果没有 AI 整合，就可能被忽视”）。"
+          }
+        },
+        {
+          "index": 13,
+          "translationZh": "一种颇具前景的方法是机器学习——人工智能的一个分支，利用计算模型来识别大型数据集中的规律与关联。",
+          "grammar": null
+        },
+        {
+          "index": 14,
+          "translationZh": "目前尚无可靠的方法可以预防类风湿性关节炎。不过，科学家正在研究在疾病最早期的生物学阶段识别它，是否能让医生及时介入，并有可能延缓或阻止其发病。",
+          "grammar": {
+            "sentence": "However, scientists are investigating whether recognizing the disease during its earliest biological stages could allow doctors to intervene and potentially delay or prevent its onset.",
+            "breakdown": "主干：scientists are investigating whether...；whether 引导宾语从句，内部由动名词短语 recognizing the disease... 作主语；allow sb to do sth 结构中，to intervene 和 (to) delay or prevent 并列。"
+          }
+        },
+        {
+          "index": 15,
+          "translationZh": "CU Anschutz ADPC 并非仅仅专注于症状出现后的治疗，而是致力于理解是什么触发了这些疾病，以及它们的进展是否可以被阻断。尽管类风湿性关节炎是目前的重点，但该中心更宏大的愿景是彻底改变医学界应对整个自身免疫疾病领域的方式。",
+          "grammar": {
+            "sentence": "Rather than concentrating exclusively on treatment after symptoms emerge, the CU Anschutz ADPC seeks to understand what initiates these diseases and whether their progression can be interrupted.",
+            "breakdown": "主干：the CU Anschutz ADPC seeks to understand...；句首 Rather than + 动名词短语作对比状语；understand 后接两个由 what 和 whether 引导的并列宾语从句。"
+          }
+        }
+      ],
+      "vocabulary": {
+        "stiffness": {
+          "word": "stiffness",
+          "lemma": "stiffness",
+          "forms": [
+            "stiffness"
+          ],
+          "phoneticUK": "/ˈstɪf.nəs/",
+          "phoneticUS": "/ˈstɪf.nəs/",
+          "pos": "n.",
+          "meaningZh": "僵硬，酸痛僵直（医学描述关节症状常见名词）",
+          "mnemonic": "stiff（僵硬的、硬邦邦的）+ -ness（名词后缀）→ 僵硬状态。",
+          "synonyms": [
+            "rigidity",
+            "inflexibility",
+            "tightness",
+            "soreness"
+          ],
+          "collocations": [
+            "joint stiffness",
+            "muscle stiffness",
+            "morning stiffness"
+          ]
+        },
+        "ultimately": {
+          "word": "ultimately",
+          "lemma": "ultimately",
+          "forms": [
+            "ultimately"
+          ],
+          "phoneticUK": "/ˈʌl.tɪ.mət.li/",
+          "phoneticUS": "/ˈʌl.tə.mət.li/",
+          "pos": "adv.",
+          "meaningZh": "最终，归根结底，从根本上讲（雅思写作 Task 2 高频衔接副词）",
+          "mnemonic": "ultimate（最终的、极限的）+ -ly → 走到终点地，即“最终”。",
+          "synonyms": [
+            "eventually",
+            "finally",
+            "in the end",
+            "fundamentally"
+          ],
+          "collocations": [
+            "ultimately prevent",
+            "ultimately lead to",
+            "ultimately depend on"
+          ]
+        },
+        "intervene": {
+          "word": "intervene",
+          "lemma": "intervene",
+          "forms": [
+            "intervene",
+            "intervened",
+            "intervenes",
+            "intervening"
+          ],
+          "phoneticUK": "/ˌɪn.təˈviːn/",
+          "phoneticUS": "/ˌɪn.t̬ɚˈviːn/",
+          "pos": "v.",
+          "meaningZh": "介入，干预，调停（医学中指在病情恶化前采取干预措施）",
+          "mnemonic": "inter-（在中间）+ ven（来，同 avenue）+ -e → 走到中间来插手，即“介入、干预”。",
+          "synonyms": [
+            "step in",
+            "interfere",
+            "mediate",
+            "intercede"
+          ],
+          "collocations": [
+            "intervene early",
+            "intervene before damage occurs",
+            "government intervene"
+          ]
+        },
+        "permanent": {
+          "word": "permanent",
+          "lemma": "permanent",
+          "forms": [
+            "permanent"
+          ],
+          "phoneticUK": "/ˈpɜː.mə.nənt/",
+          "phoneticUS": "/ˈpɝː.mə.nənt/",
+          "pos": "adj.",
+          "meaningZh": "永久的，不可逆的，长期的（与 temporary“暂时的”相对）",
+          "mnemonic": "per-（自始至终）+ man（停留，同 remain）+ -ent → 一直留存下来的，即“永久的”。",
+          "synonyms": [
+            "irreversible",
+            "lasting",
+            "enduring",
+            "perpetual"
+          ],
+          "collocations": [
+            "permanent damage",
+            "permanent solution",
+            "permanent change"
+          ]
+        },
+        "invisible": {
+          "word": "invisible",
+          "lemma": "invisible",
+          "forms": [
+            "invisible"
+          ],
+          "phoneticUK": "/ɪnˈvɪz.ə.bəl/",
+          "phoneticUS": "/ɪnˈvɪz.ə.bəl/",
+          "pos": "adj.",
+          "meaningZh": "看不见的，隐匿的，无形的（文中指疾病早期的“隐匿阶段”）",
+          "mnemonic": "in-（否定）+ vis（看，同 visible）+ -ible → 无法被看见的。",
+          "synonyms": [
+            "unseen",
+            "hidden",
+            "undetectable",
+            "imperceptible"
+          ],
+          "collocations": [
+            "invisible stages",
+            "virtually invisible",
+            "invisible barrier"
+          ]
+        },
+        "elevated": {
+          "word": "elevated",
+          "lemma": "elevated",
+          "forms": [
+            "elevated"
+          ],
+          "phoneticUK": "/ˈel.ɪ.veɪ.tɪd/",
+          "phoneticUS": "/ˈel.ə.veɪ.t̬ɪd/",
+          "pos": "adj.",
+          "meaningZh": "升高的，偏高的，提高的（医学科研中常用以替代 high，修饰风险、血压、指标等）",
+          "mnemonic": "e-（向外、向上）+ lev（举起、轻，同 elevator 电梯）+ -ated → 被抬高了的，即“升高的”。",
+          "synonyms": [
+            "heightened",
+            "increased",
+            "raised",
+            "high"
+          ],
+          "collocations": [
+            "elevated risk",
+            "elevated levels",
+            "elevated blood pressure"
+          ]
+        },
+        "widespread": {
+          "word": "widespread",
+          "lemma": "widespread",
+          "forms": [
+            "widespread"
+          ],
+          "phoneticUK": "/ˌwaɪdˈspred/",
+          "phoneticUS": "/ˌwaɪdˈspred/",
+          "pos": "adj.",
+          "meaningZh": "广泛的，普遍的，蔓延开来的",
+          "mnemonic": "wide（广泛）+ spread（传播、蔓延）→ 广泛蔓延的。",
+          "synonyms": [
+            "extensive",
+            "prevalent",
+            "pervasive",
+            "ubiquitous"
+          ],
+          "collocations": [
+            "widespread inflammation",
+            "widespread adoption",
+            "widespread concern"
+          ]
+        },
+        "alterations": {
+          "word": "alteration",
+          "lemma": "alteration",
+          "forms": [
+            "alteration",
+            "alterations"
+          ],
+          "phoneticUK": "/ˌɔːl.təˈreɪ.ʃən/",
+          "phoneticUS": "/ˌɑːl.təˈreɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "改变，变动，改造（比 change 更正式的书面替换词）",
+          "mnemonic": "alter（改变、另一个）+ -ation → 变得不一样，即“改变”。",
+          "synonyms": [
+            "modification",
+            "change",
+            "adjustment",
+            "shift"
+          ],
+          "collocations": [
+            "alterations in immune cells",
+            "genetic alteration",
+            "minor alteration"
+          ]
+        },
+        "characteristic": {
+          "word": "characteristic",
+          "lemma": "characteristic",
+          "forms": [
+            "characteristic",
+            "characteristics"
+          ],
+          "phoneticUK": "/ˌkær.ək.təˈrɪs.tɪk/",
+          "phoneticUS": "/ˌker.ək.təˈrɪs.tɪk/",
+          "pos": "adj.",
+          "meaningZh": "特有的，典型的，具有……特征的（后接 of，表“是……的典型症状/特征”）",
+          "mnemonic": "character（特征、性格）+ -istic → 带有典型特征的。",
+          "synonyms": [
+            "typical",
+            "distinctive",
+            "representative",
+            "indicative"
+          ],
+          "collocations": [
+            "characteristic of",
+            "characteristic symptoms",
+            "defining characteristic"
+          ]
+        },
+        "emerge": {
+          "word": "emerge",
+          "lemma": "emerge",
+          "forms": [
+            "emerge",
+            "emerged",
+            "emerges",
+            "emerging"
+          ],
+          "phoneticUK": "/ɪˈmɜːdʒ/",
+          "phoneticUS": "/ɪˈmɝːdʒ/",
+          "pos": "v.",
+          "meaningZh": "出现，浮现，显现（医学常指症状“显现”，社会类文章指新趋势“涌现”）",
+          "mnemonic": "e-（向外）+ merge（沉没、浸入）→ 从水下冒出来，即“浮现、出现”。",
+          "synonyms": [
+            "appear",
+            "surface",
+            "arise",
+            "manifest"
+          ],
+          "collocations": [
+            "symptoms emerge",
+            "emerge as a leader",
+            "new evidence emerges"
+          ]
+        },
+        "underscore": {
+          "word": "underscore",
+          "lemma": "underscore",
+          "forms": [
+            "underscore",
+            "underscored",
+            "underscores",
+            "underscoring"
+          ],
+          "phoneticUK": "/ˌʌn.dəˈskɔːr/",
+          "phoneticUS": "/ˌʌn.dɚˈskɔːr/",
+          "pos": "v.",
+          "meaningZh": "强调，凸显，在……下方划线（雅思阅读与写作替代 emphasize 的高分动词）",
+          "mnemonic": "under（在下方）+ score（刻痕、划线）→ 在重点文字下面画线，即“强调、凸显”。",
+          "synonyms": [
+            "highlight",
+            "emphasize",
+            "accentuate",
+            "underline"
+          ],
+          "collocations": [
+            "underscore an obstacle",
+            "underscore the importance",
+            "underscore the need"
+          ]
+        },
+        "obstacle": {
+          "word": "obstacle",
+          "lemma": "obstacle",
+          "forms": [
+            "obstacle",
+            "obstacles"
+          ],
+          "phoneticUK": "/ˈɒb.stə.kəl/",
+          "phoneticUS": "/ˈɑːb.stə.kəl/",
+          "pos": "n.",
+          "meaningZh": "障碍，阻碍，绊脚石（常搭配介词 to，如 obstacle to prevention）",
+          "mnemonic": "ob-（迎面、挡住）+ st（站立）+ -acle → 站在面前挡路的东西，即“障碍”。",
+          "synonyms": [
+            "barrier",
+            "hurdle",
+            "impediment",
+            "hindrance"
+          ],
+          "collocations": [
+            "major obstacle to",
+            "overcome an obstacle",
+            "pose an obstacle"
+          ]
+        },
+        "subtle": {
+          "word": "subtle",
+          "lemma": "subtle",
+          "forms": [
+            "subtle"
+          ],
+          "phoneticUK": "/ˈsʌt.əl/",
+          "phoneticUS": "/ˈsʌt̬.əl/",
+          "pos": "adj.",
+          "meaningZh": "微妙的，细微的，不易察觉的（注意字母 b 不发音）",
+          "mnemonic": "sub-（在下面）+ tle（编织）→ 织得很细密藏在下面，即“细微的、微妙的”。",
+          "synonyms": [
+            "delicate",
+            "slight",
+            "nuanced",
+            "imperceptible"
+          ],
+          "collocations": [
+            "subtle changes",
+            "subtle difference",
+            "subtle clues"
+          ]
+        },
+        "circulating": {
+          "word": "circulate",
+          "lemma": "circulate",
+          "forms": [
+            "circulate",
+            "circulated",
+            "circulates",
+            "circulating"
+          ],
+          "phoneticUK": "/ˈsɜː.kjə.leɪt/",
+          "phoneticUS": "/ˈsɝː.kjə.leɪt/",
+          "pos": "v.",
+          "meaningZh": "循环，流通，传播（circulating blood proteins 指“在血液中循环的蛋白质”）",
+          "mnemonic": "circul（圆圈，同 circle）+ -ate → 绕着圆圈流动，即“循环、流通”。",
+          "synonyms": [
+            "flow",
+            "travel",
+            "spread",
+            "move around"
+          ],
+          "collocations": [
+            "circulating proteins",
+            "circulate in the blood",
+            "circulate widely"
+          ]
+        },
+        "sophisticated": {
+          "word": "sophisticated",
+          "lemma": "sophisticated",
+          "forms": [
+            "sophisticated"
+          ],
+          "phoneticUK": "/səˈfɪs.tɪ.keɪ.tɪd/",
+          "phoneticUS": "/səˈfɪs.tə.keɪ.t̬ɪd/",
+          "pos": "adj.",
+          "meaningZh": "精密的，复杂的，先进的（常修饰算法、仪器或分析方法）",
+          "mnemonic": "词根 soph-（智慧，同 philosophy）+ -isticated → 凝聚高度智慧打造出来的，即“精密先进的”。",
+          "synonyms": [
+            "advanced",
+            "complex",
+            "refined",
+            "intricate"
+          ],
+          "collocations": [
+            "sophisticated analytical methods",
+            "highly sophisticated",
+            "sophisticated technology"
+          ]
+        },
+        "clarify": {
+          "word": "clarify",
+          "lemma": "clarify",
+          "forms": [
+            "clarify",
+            "clarified",
+            "clarifies",
+            "clarifying"
+          ],
+          "phoneticUK": "/ˈklær.ɪ.faɪ/",
+          "phoneticUS": "/ˈkler.ə.faɪ/",
+          "pos": "v.",
+          "meaningZh": "阐明，澄清，使更清晰易懂",
+          "mnemonic": "clar（清楚、明亮，同 clear）+ -ify（使……）→ 使变得清楚，即“阐明”。",
+          "synonyms": [
+            "elucidate",
+            "explain",
+            "illuminate",
+            "clear up"
+          ],
+          "collocations": [
+            "clarify the causes",
+            "clarify a point",
+            "seek to clarify"
+          ]
+        },
+        "reliable": {
+          "word": "reliable",
+          "lemma": "reliable",
+          "forms": [
+            "reliable"
+          ],
+          "phoneticUK": "/rɪˈlaɪ.ə.bəl/",
+          "phoneticUS": "/rɪˈlaɪ.ə.bəl/",
+          "pos": "adj.",
+          "meaningZh": "可靠的，可信赖的，稳定有效的",
+          "mnemonic": "rely（依赖）+ -able（能够……的）→ 值得依赖的，即“可靠的”。",
+          "synonyms": [
+            "dependable",
+            "trustworthy",
+            "consistent",
+            "proven"
+          ],
+          "collocations": [
+            "reliable way",
+            "reliable data",
+            "highly reliable"
+          ]
+        },
+        "onset": {
+          "word": "onset",
+          "lemma": "onset",
+          "forms": [
+            "onset"
+          ],
+          "phoneticUK": "/ˈɒn.set/",
+          "phoneticUS": "/ˈɑːn.set/",
+          "pos": "n.",
+          "meaningZh": "开始，发作，开端（多用于负面事物如疾病、寒冬或危机的“起始/发作”）",
+          "mnemonic": "on（开始）+ set（放置、启动）→ 坏事情启动发作的起点，即“发作、开端”。",
+          "synonyms": [
+            "start",
+            "beginning",
+            "outbreak",
+            "emergence"
+          ],
+          "collocations": [
+            "prevent its onset",
+            "early onset",
+            "onset of symptoms"
+          ]
+        },
+        "exclusively": {
+          "word": "exclusively",
+          "lemma": "exclusively",
+          "forms": [
+            "exclusively"
+          ],
+          "phoneticUK": "/ɪkˈskluː.sɪv.li/",
+          "phoneticUS": "/ɪkˈskluː.sɪv.li/",
+          "pos": "adv.",
+          "meaningZh": "专门地，排他地，仅仅（文中指“并非只专注于症状出现后的治疗”）",
+          "mnemonic": "ex-（向外）+ clus（关闭）+ -ive + -ly → 把其他都关在门外，只做这一件事，即“专门地、仅仅”。",
+          "synonyms": [
+            "solely",
+            "only",
+            "entirely",
+            "strictly"
+          ],
+          "collocations": [
+            "concentrate exclusively on",
+            "exclusively available",
+            "rely exclusively on"
+          ]
+        },
+        "initiates": {
+          "word": "initiate",
+          "lemma": "initiate",
+          "forms": [
+            "initiate",
+            "initiated",
+            "initiates",
+            "initiating"
+          ],
+          "phoneticUK": "/ɪˈnɪʃ.i.eɪt/",
+          "phoneticUS": "/ɪˈnɪʃ.i.eɪt/",
+          "pos": "v.",
+          "meaningZh": "引发，启动，发起（文中指“是什么触发了这些疾病”）",
+          "mnemonic": "init（开始，同 initial）+ -iate → 使之开始，即“启动、引发”。",
+          "synonyms": [
+            "trigger",
+            "launch",
+            "spark",
+            "commence"
+          ],
+          "collocations": [
+            "initiate diseases",
+            "initiate a process",
+            "initiate research"
+          ]
+        },
+        "progression": {
+          "word": "progression",
+          "lemma": "progression",
+          "forms": [
+            "progression"
+          ],
+          "phoneticUK": "/prəˈɡreʃ.ən/",
+          "phoneticUS": "/prəˈɡreʃ.ən/",
+          "pos": "n.",
+          "meaningZh": "发展，进程，恶化进程（医学语境常指疾病的“病程进展”）",
+          "mnemonic": "pro-（向前）+ gress（走，同 progress）+ -ion → 一步步向前推进，即“进程、发展”。",
+          "synonyms": [
+            "advancement",
+            "development",
+            "course",
+            "escalation"
+          ],
+          "collocations": [
+            "disease progression",
+            "interrupt progression",
+            "slow the progression"
+          ]
+        },
+        "interrupted": {
+          "word": "interrupt",
+          "lemma": "interrupt",
+          "forms": [
+            "interrupt",
+            "interrupted",
+            "interrupts",
+            "interrupting"
+          ],
+          "phoneticUK": "/ˌɪn.təˈrʌpt/",
+          "phoneticUS": "/ˌɪn.t̬əˈrʌpt/",
+          "pos": "v.",
+          "meaningZh": "阻断，打断，使中止（文中指在早期阶段“阻断”疾病进展）",
+          "mnemonic": "inter-（在中间）+ rupt（断裂）→ 从中间打断，即“阻断、打断”。",
+          "synonyms": [
+            "halt",
+            "disrupt",
+            "block",
+            "arrest"
+          ],
+          "collocations": [
+            "progression can be interrupted",
+            "interrupt the cycle",
+            "temporarily interrupted"
+          ]
+        },
+        "ambition": {
+          "word": "ambition",
+          "lemma": "ambition",
+          "forms": [
+            "ambition",
+            "ambitions"
+          ],
+          "phoneticUK": "/æmˈbɪʃ.ən/",
+          "phoneticUS": "/æmˈbɪʃ.ən/",
+          "pos": "n.",
+          "meaningZh": "抱负，宏大目标，雄心",
+          "mnemonic": "ambi-（四周）+ it（走）+ -ion → 古罗马竞选者四处奔走拉票的野心，即“抱负、目标”。",
+          "synonyms": [
+            "aspiration",
+            "goal",
+            "aim",
+            "vision"
+          ],
+          "collocations": [
+            "broader ambition",
+            "fulfill an ambition",
+            "long-term ambition"
+          ]
+        }
+      },
+      "quizzes": [
+        {
+          "id": 1,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "Everyone who tests positive for biological markers linked to rheumatoid arthritis will eventually develop the condition.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 9 段（¶9）明确指出：“having biological markers associated with rheumatoid arthritis does not necessarily mean a person will develop the disease.”（拥有与类风湿性关节炎相关的生物标志物，并不一定意味着一个人最终会患病），与题干中的“Everyone... will eventually develop”直接矛盾。"
+        },
+        {
+          "id": 2,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "The CU Anschutz Autoimmune Disease Prevention Center intends to apply its research insights beyond rheumatoid arthritis to autoimmune diseases more broadly.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 0,
+          "explanationZh": "答案为 TRUE。原文最后一段（¶16）明确说明：“Although rheumatoid arthritis is a current focus, the center’s broader ambition is to transform how medicine approaches autoimmune diseases as a whole.”（尽管类风湿性关节炎是当前重点，但该中心更宏大的目标是改变医学界应对整个自身免疫疾病的方式），与题干表述一致。"
+        },
+        {
+          "id": 3,
+          "type": "MULTIPLE CHOICE",
+          "question": "Why do the researchers believe artificial intelligence is particularly valuable for predicting rheumatoid arthritis?",
+          "options": [
+            "A. It can replace anti-CCP antibody tests as the sole diagnostic marker needed.",
+            "B. It can integrate diverse biological datasets to uncover subtle patterns that might otherwise be missed.",
+            "C. It has already proven capable of curing permanent joint damage in clinical practice.",
+            "D. It eliminates the influence of environmental exposures and the microbiome on the immune system."
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 B。原文第 13 段（¶13）指出：“The review describes how AI and sophisticated analytical methods could bring together different types of biological data, revealing patterns that might otherwise go unnoticed.” A 项与 ¶11“Rather than relying on a single biological warning sign”相悖；C、D 项均无依据且与原文不符。"
+        }
+      ]
+    },
     {
       "id": "2026-12-15-daytime-light-exposure-restorative-sleep",
       "date": "2026-12-15",
