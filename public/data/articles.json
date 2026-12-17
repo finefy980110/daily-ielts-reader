@@ -1,9 +1,751 @@
 {
   "meta": {
     "maxArticles": 60,
-    "updatedAt": "2026-12-16"
+    "updatedAt": "2026-12-17"
   },
   "articles": [
+    {
+      "id": "2026-12-17-lingjing-stone-tools-ice-age-innovation",
+      "date": "2026-12-17",
+      "section": "Science",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261216061748.htm",
+      "author": "Field Museum",
+      "difficulty": "Band 7.0–7.5",
+      "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+      "standfirst": "Scientists have discovered that sophisticated stone tools in central China date back 146,000 years, revealing unexpectedly advanced technological abilities during a brutal ice age.",
+      "summaryZh": "菲尔德自然历史博物馆与山东大学等机构学者在《人类进化杂志》发表研究，利用动物骨骼内部的方解石晶体铀-钍测年技术，将中国河南灵井遗址出土的精密石器年代向前推进至距今约 14.6 万年前的寒冷冰期。该发现不仅证明已灭绝的“巨颅人”具备高度认知与规划能力，也颠覆了“东亚古人类技术发展滞后”及“技术创新仅在温暖富足时期涌现”的传统认知。",
+      "paragraphs": [
+        "For more than a decade, archaeologists working at a site in central China have been uncovering evidence of a surprisingly sophisticated ancient human population. Scattered among the remains of butchered animals are carefully crafted stone tools that reveal remarkable levels of intelligence, planning, and creativity. Now, tiny crystals discovered inside an ancient animal bone have helped researchers establish that some of these tools were made 146,000 years ago, during a particularly harsh ice age. The discovery challenges the long-held assumption that technological innovation among these early humans emerged during warmer, more favorable periods.",
+        "“People often imagine creativity as something that flourishes in good times,” says Yuchao Zhao, the assistant curator of East Asian archaeology at the Field Museum in Chicago and the lead author of a paper describing the findings in the Journal of Human Evolution. “Finding out that these stone tools were made during a harsh ice age tells a different story. Hard times can force us to adapt.”",
+        "The site was once occupied by an extinct group of ancient humans known as Homo juluensis. These distant relatives of modern humans may have encountered our own ancestors. They possessed an unusual combination of physical characteristics, including exceptionally large brains and features shared with both ancient East Asian human populations and European Neanderthals.",
+        "For years, archaeologists generally believed that ancient humans living in East Asia during the late Middle Pleistocene (300,000 to 120,000 years ago) experienced relatively limited technological development compared with their contemporaries in Europe and Africa. The discoveries at Lingjing, however, paint a very different picture.",
+        "Although the roughly disc-shaped stones recovered at Lingjing may appear unremarkable, a detailed examination revealed evidence of a highly organized and sophisticated manufacturing technique.",
+        "The ancient humans used smaller stones as hammers to strike larger pieces of rock known as cores. Each carefully directed blow could detach a thin, sharp fragment called a flake, which could then be used as a cutting or scraping tool. Producing these flakes consistently required an understanding of how different types of stone respond to force.",
+        "Some of the cores were shaped relatively evenly on both sides. Others displayed a much more deliberate design, with one surface primarily used as a striking platform and the other carefully shaped to generate sharp flakes.",
+        "These asymmetrical designs are particularly revealing. Rather than simply breaking rocks apart in the hope of obtaining useful fragments, the toolmakers appear to have understood the geometry of the entire stone. They assigned distinct functions to different surfaces and carefully controlled the angles of their strikes, allowing them to repeatedly produce useful cutting edges.",
+        "“This was not casual flake production, but a technology that required planning, precision, and a deep understanding of stone properties and fracture mechanics,” says Zhao. “The underlying logic of this system — and the cognitive abilities it reflects — shows important similarities to Middle Paleolithic technologies often associated with Neanderthals in Europe and with human ancestors in Africa, suggesting that advanced technological thinking was not limited to western Eurasia.”",
+        "Ancient humans used the Lingjing site to butcher animals, including deer, leaving behind numerous bones alongside their stone tools. Inside one of these bones, a rib belonging to a deer-like animal, researchers discovered sparkling crystals of a mineral called calcite.",
+        "Calcite is a naturally occurring form of calcium carbonate, the same compound commonly found in limestone, marble, and seashells. Under certain conditions, it can accumulate inside cavities in buried bones, forming crystals that preserve valuable information about the past.",
+        "When calcite forms, it can incorporate tiny quantities of uranium, a naturally occurring radioactive element. Over time, uranium undergoes radioactive decay, eventually producing thorium isotopes. Because this transformation occurs at predictable rates, scientists can measure the relative amounts of uranium and thorium in the crystals to estimate when they formed. This technique, known as uranium-thorium dating, is particularly valuable when studying materials that are far too old to be reliably dated using conventional radiocarbon methods.",
+        "“The calcite crystals inside the bone acted like a natural clock, allowing us to refine the age of the site,” says Zhao.",
+        "Earlier estimates suggested that the Lingjing stone tools were no more than approximately 126,000 years old. The crystal analysis indicates that some of the artifacts were actually produced around 20,000 years earlier. Although that difference may seem relatively modest in the context of human evolution, it places the ancient toolmakers in a dramatically different world.",
+        "Throughout the Pleistocene, Earth’s climate repeatedly alternated between extended periods of intense cold, known as glacial periods, and warmer intervals called interglacials. These climatic shifts transformed landscapes, altered ecosystems, and changed the availability of resources that ancient humans depended on for survival.",
+        "The revised age of the Lingjing artifacts suggests that their creators developed sophisticated stoneworking techniques during a period of environmental hardship rather than one of relative abundance.",
+        "The findings raise an intriguing possibility about the origins of human creativity. Rather than being a luxury that emerged when life became easier, technological ingenuity may have helped ancient humans overcome some of their most difficult challenges. Although the discovery does not establish that colder conditions directly caused these technological advances, it demonstrates that sophisticated innovation could occur even during periods of severe environmental stress. It also challenges the traditional perception that ancient East Asian humans lagged technologically behind populations elsewhere in the world."
+      ],
+      "paragraphAnalyses": [
+        {
+          "index": 0,
+          "translationZh": "十多年来，在中国中部一处遗址开展工作的考古学家一直在发掘证据，揭示出一个出乎意料地精密的古人类群体。散落在被屠宰动物遗骸之间的，是经过精心打制的石器，展现出非凡的智力、规划能力与创造力。如今，在一块古动物骨骼内部发现的微小晶体，帮助研究人员确定其中部分工具制造于 14.6 万年前——正值一段尤为严酷的冰期。这一发现挑战了长期以来的固有假设，即早期人类的技术创新往往涌现于更温暖、更有利的时期。",
+          "grammar": {
+            "sentence": "Scattered among the remains of butchered animals are carefully crafted stone tools that reveal remarkable levels of intelligence, planning, and creativity.",
+            "breakdown": "全部倒装句型！正常语序为 Carefully crafted stone tools that reveal... are scattered among the remains...。为了保持上下文衔接与句尾平衡（end-weight），将过去分词短语 Scattered among... 提前，动词 are 置于主语 stone tools 之前，that 引导定语从句修饰 stone tools。"
+          }
+        },
+        {
+          "index": 1,
+          "translationZh": "“人们常把创造力想象成在顺境中才会蓬勃发展的事物，”芝加哥菲尔德博物馆东亚考古助理馆长、发表于《人类进化杂志》论文的第一作者赵宇超表示，“而发现这些石器竟诞生于严酷的冰期，则讲述了一个截然不同的故事：艰难困苦会迫使我们去适应。”",
+          "grammar": null
+        },
+        {
+          "index": 2,
+          "translationZh": "该遗址曾被一支名为“巨颅人”（Homo juluensis）的已灭绝古人类群体占据。这些现代人类的远亲或许曾与我们自己的祖先有过交集。他们拥有不同寻常的身体特征组合，包括异常巨大的脑容量，以及同时与东亚古人类群体和欧洲尼安德特人相似的骨骼特征。",
+          "grammar": {
+            "sentence": "They possessed an unusual combination of physical characteristics, including exceptionally large brains and features shared with both ancient East Asian human populations and European Neanderthals.",
+            "breakdown": "主干：They possessed an unusual combination of physical characteristics；including... 为介词短语举例说明，其中 shared with both A and B 为过去分词短语作后置定语修饰 features。"
+          }
+        },
+        {
+          "index": 3,
+          "translationZh": "多年来，考古学家普遍认为，与欧洲和非洲的同时代人类相比，中更新世晚期（距今 30 万至 12 万年前）生活在东亚的古人类所经历的技术发展相对有限。然而，灵井遗址的发现描绘了一幅截然不同的图景。",
+          "grammar": {
+            "sentence": "For years, archaeologists generally believed that ancient humans living in East Asia during the late Middle Pleistocene experienced relatively limited technological development compared with their contemporaries in Europe and Africa.",
+            "breakdown": "主干：archaeologists generally believed that...；that 引导宾语从句，从句主语为 ancient humans，现在分词短语 living in East Asia... 作后置定语；compared with... 为过去分词短语作比较状语。"
+          }
+        },
+        {
+          "index": 4,
+          "translationZh": "尽管在灵井出土的这些大致呈圆盘状的石块外表看似平平无奇，但细致检验却揭示出高度有组织且精密的制造工艺。",
+          "grammar": null
+        },
+        {
+          "index": 5,
+          "translationZh": "古人类使用较小的石块作石锤，敲击被称为“石核”的较大石块。每一次经过精准控制的敲击，都能剥离出一块被称为“石片”的薄而锋利的碎片，随后可用作切割或刮削工具。要稳定持续地制造出这些石片，需要理解不同岩石对受力的反应。",
+          "grammar": {
+            "sentence": "Producing these flakes consistently required an understanding of how different types of stone respond to force.",
+            "breakdown": "主干：Producing these flakes consistently（动名词短语作主语）+ required + an understanding of...；介词 of 后接 how 引导的宾语从句，作 understanding 的内容限定。"
+          }
+        },
+        {
+          "index": 6,
+          "translationZh": "其中一些石核在两面加工得相对均匀；另一些则展现出更具刻意性的设计——一面主要用作敲击台面，另一面则被精心修整以产生锋利的石片。",
+          "grammar": null
+        },
+        {
+          "index": 7,
+          "translationZh": "这些非对称设计尤其具有启发性。这些工具制造者似乎并非只是漫无目的地砸碎石块以期碰巧获得有用碎片，而是理解了整块石头的几何结构。他们为不同表面分配了明确功能，并精确控制敲击角度，从而能够反复产出实用的切割刃口。",
+          "grammar": {
+            "sentence": "Rather than simply breaking rocks apart in the hope of obtaining useful fragments, the toolmakers appear to have understood the geometry of the entire stone.",
+            "breakdown": "主干：the toolmakers appear to have understood the geometry...（不定式完成式 to have understood 表示动作发生在过去）；句首 Rather than + 动名词短语作对比状语，其中 in the hope of... 表目的。"
+          }
+        },
+        {
+          "index": 8,
+          "translationZh": "“这并非随意的石片生产，而是一项需要规划、精确度以及对石材特性和断裂力学深刻理解的技术，”赵宇超说，“这一系统背后的底层逻辑——以及它所反映的认知能力——与欧洲尼安德特人及非洲人类祖先常见的旧石器时代中期技术表现出重要相似性，表明先进的技术思维并非仅限于欧亚大陆西部。”",
+          "grammar": {
+            "sentence": "The underlying logic of this system — and the cognitive abilities it reflects — shows important similarities to Middle Paleolithic technologies often associated with Neanderthals in Europe and with human ancestors in Africa, suggesting that advanced technological thinking was not limited to western Eurasia.",
+            "breakdown": "主干：The underlying logic... shows important similarities to...；破折号之间插入补充主语并列项（其中 it reflects 为定语从句）；associated with... 为过去分词短语作后置定语；句末现在分词短语 suggesting that... 作结果状语。"
+          }
+        },
+        {
+          "index": 9,
+          "translationZh": "古人类曾利用灵井遗址屠宰包括鹿在内的动物，在石器旁留下了大量骨骼。在其中一块属于类鹿动物的肋骨内部，研究人员发现了闪闪发光的方解石矿物晶体。",
+          "grammar": null
+        },
+        {
+          "index": 10,
+          "translationZh": "方解石是自然界中存在的一种碳酸钙形式，与石灰岩、大理石和贝壳中常见的化合物相同。在特定条件下，它可以在埋藏骨骼的空腔内积聚，形成保存着宝贵历史信息的晶体。",
+          "grammar": null
+        },
+        {
+          "index": 11,
+          "translationZh": "当方解石形成时，它会吸收微量的铀——一种天然放射性元素。随着时间推移，铀经历放射性衰变，最终生成钍同位素。由于这种转化以可预测的速率发生，科学家可以通过测量晶体中铀和钍的相对含量来估算它们的形成年代。这种被称为“铀-钍测年法”的技术，在研究因过于古老而无法用传统放射性碳测年法可靠定年的材料时尤为宝贵。",
+          "grammar": {
+            "sentence": "This technique, known as uranium-thorium dating, is particularly valuable when studying materials that are far too old to be reliably dated using conventional radiocarbon methods.",
+            "breakdown": "主干：This technique is particularly valuable；known as... 为过去分词短语作插入定语；when studying... 为“连词 + 现在分词”的时间状语省略结构；that 引导定语从句修饰 materials，内部包含 too... to... 结构。"
+          }
+        },
+        {
+          "index": 12,
+          "translationZh": "“骨头内部的方解石晶体就像一座天然时钟，使我们得以精确修正该遗址的年代，”赵宇超说道。",
+          "grammar": null
+        },
+        {
+          "index": 13,
+          "translationZh": "早先的估计认为灵井石器的年代不超过约 12.6 万年，而晶体分析表明，部分文物实际上制造于大约更早 2 万年之前。尽管这一时间差在人类演化的宏观尺度下看似相对有限，但它将这些古代工匠置于一个截然不同的世界背景中。",
+          "grammar": null
+        },
+        {
+          "index": 14,
+          "translationZh": "在整个更新世期间，地球气候在漫长的极寒时期（即冰期）和较温暖的间歇期（即间冰期）之间反复交替。这些气候剧变重塑了地貌，改变了生态系统，并影响了古人类赖以生存的资源供给。",
+          "grammar": {
+            "sentence": "These climatic shifts transformed landscapes, altered ecosystems, and changed the availability of resources that ancient humans depended on for survival.",
+            "breakdown": "主干由三个并列谓语动词短语构成（transformed..., altered..., and changed...），节奏紧凑；that 引导定语从句修饰 resources，depend on for survival 在此作固定搭配。"
+          }
+        },
+        {
+          "index": 15,
+          "translationZh": "修正后的灵井文物年代表明，它们的创造者是在环境艰难时期而非相对富足时期发展出了精密的石器加工技术。",
+          "grammar": null
+        },
+        {
+          "index": 16,
+          "translationZh": "这些发现提出了一个关于人类创造力起源的耐人寻味的可能：技术巧思或许并非生活变得轻松后才出现的奢侈品，而是帮助古人类克服最严峻挑战的利器。尽管这一发现尚未证明寒冷条件直接催生了这些技术进步，但它表明精密的创新即使在严重的环境压力时期也能发生，同时也挑战了“东亚古人类在技术上落后于世界其他地区人群”的传统观念。",
+          "grammar": {
+            "sentence": "Although the discovery does not establish that colder conditions directly caused these technological advances, it demonstrates that sophisticated innovation could occur even during periods of severe environmental stress.",
+            "breakdown": "主干：it demonstrates that...；句首 Although 引导让步状语从句（内部含 that 引导的宾语从句），先严谨限定科学结论的边界（不直接证明因果），再用主句点明核心意义，是雅思阅读“科研辩证句”的典范。"
+          }
+        }
+      ],
+      "vocabulary": {
+        "sophisticated": {
+          "word": "sophisticated",
+          "lemma": "sophisticated",
+          "forms": [
+            "sophisticated"
+          ],
+          "phoneticUK": "/səˈfɪs.tɪ.keɪ.tɪd/",
+          "phoneticUS": "/səˈfɪs.tə.keɪ.t̬ɪd/",
+          "pos": "adj.",
+          "meaningZh": "精密的，复杂的，高级的（雅思阅读考古与科技话题核心高频形容词）",
+          "mnemonic": "词根 soph-（智慧）+ -isticated → 凝聚高度智慧打造出来的，即“精密复杂的”。",
+          "synonyms": [
+            "advanced",
+            "complex",
+            "refined",
+            "intricate"
+          ],
+          "collocations": [
+            "sophisticated tools",
+            "sophisticated technique",
+            "sophisticated innovation"
+          ]
+        },
+        "flourishes": {
+          "word": "flourish",
+          "lemma": "flourish",
+          "forms": [
+            "flourish",
+            "flourished",
+            "flourishes",
+            "flourishing"
+          ],
+          "phoneticUK": "/ˈflʌr.ɪʃ/",
+          "phoneticUS": "/ˈflɝː.ɪʃ/",
+          "pos": "v.",
+          "meaningZh": "繁荣，兴旺，蓬勃发展（文中指创造力在顺境中蓬勃生长）",
+          "mnemonic": "词根 flour-（花，同 flower）+ -ish → 像花朵一样盛开，即“繁荣、兴旺”。",
+          "synonyms": [
+            "thrive",
+            "prosper",
+            "blossom",
+            "bloom"
+          ],
+          "collocations": [
+            "flourish in good times",
+            "creativity flourishes",
+            "flourish economically"
+          ]
+        },
+        "adapt": {
+          "word": "adapt",
+          "lemma": "adapt",
+          "forms": [
+            "adapt",
+            "adapted",
+            "adapts",
+            "adapting"
+          ],
+          "phoneticUK": "/əˈdæpt/",
+          "phoneticUS": "/əˈdæpt/",
+          "pos": "v.",
+          "meaningZh": "适应，调整以适应（注意区分 adapt“适应”与 adopt“采纳/收养”）",
+          "mnemonic": "ad-（去）+ apt（适合的，同 apt）→ 使自己去适合新环境，即“适应”。",
+          "synonyms": [
+            "adjust",
+            "acclimatize",
+            "accommodate",
+            "evolve"
+          ],
+          "collocations": [
+            "force us to adapt",
+            "adapt to harsh conditions",
+            "quickly adapt"
+          ]
+        },
+        "extinct": {
+          "word": "extinct",
+          "lemma": "extinct",
+          "forms": [
+            "extinct"
+          ],
+          "phoneticUK": "/ɪkˈstɪŋkt/",
+          "phoneticUS": "/ɪkˈstɪŋkt/",
+          "pos": "adj.",
+          "meaningZh": "已灭绝的，绝种的，消亡的",
+          "mnemonic": "ex-（向外、彻底）+ stinct（熄灭）→ 火种彻底熄灭了，即“灭绝的”。",
+          "synonyms": [
+            "vanished",
+            "died out",
+            "defunct",
+            "wiped out"
+          ],
+          "collocations": [
+            "extinct group",
+            "become extinct",
+            "extinct species"
+          ]
+        },
+        "encountered": {
+          "word": "encounter",
+          "lemma": "encounter",
+          "forms": [
+            "encounter",
+            "encountered",
+            "encounters",
+            "encountering"
+          ],
+          "phoneticUK": "/ɪnˈkaʊn.tər/",
+          "phoneticUS": "/ɪnˈkaʊn.t̬ɚ/",
+          "pos": "v.",
+          "meaningZh": "遇到，邂逅，遭遇（比 meet 更正式，常指古人类群落“相遇”或“遭遇”困难）",
+          "mnemonic": "en-（进入）+ counter（相对、迎面）→ 迎面撞上，即“遭遇、遇到”。",
+          "synonyms": [
+            "meet",
+            "come across",
+            "confront",
+            "face"
+          ],
+          "collocations": [
+            "encounter our ancestors",
+            "encounter resistance",
+            "first encounter"
+          ]
+        },
+        "contemporaries": {
+          "word": "contemporary",
+          "lemma": "contemporary",
+          "forms": [
+            "contemporary",
+            "contemporaries"
+          ],
+          "phoneticUK": "/kənˈtem.pər.ər.i/",
+          "phoneticUS": "/kənˈtem.pə.rer.i/",
+          "pos": "n.",
+          "meaningZh": "同时代的人，同辈（作形容词时表“当代的、同时代的”）",
+          "mnemonic": "con-（共同）+ tempor（时间，同 temporary）+ -ary → 处于同一时间的人，即“同时代的人”。",
+          "synonyms": [
+            "peers",
+            "coevals",
+            "counterparts",
+            "modern"
+          ],
+          "collocations": [
+            "compared with contemporaries",
+            "ancient contemporaries",
+            "contemporary society"
+          ]
+        },
+        "unremarkable": {
+          "word": "unremarkable",
+          "lemma": "unremarkable",
+          "forms": [
+            "unremarkable"
+          ],
+          "phoneticUK": "/ˌʌn.rɪˈmɑː.kə.bəl/",
+          "phoneticUS": "/ˌʌn.rɪˈmɑːr.kə.bəl/",
+          "pos": "adj.",
+          "meaningZh": "不起眼的，平平无奇的，普通的",
+          "mnemonic": "un-（否定）+ remarkable（引人注目的、非凡的）→ 没什么特别之处的。",
+          "synonyms": [
+            "ordinary",
+            "unexceptional",
+            "mundane",
+            "commonplace"
+          ],
+          "collocations": [
+            "appear unremarkable",
+            "seemingly unremarkable",
+            "unremarkable appearance"
+          ]
+        },
+        "detach": {
+          "word": "detach",
+          "lemma": "detach",
+          "forms": [
+            "detach",
+            "detached",
+            "detaches",
+            "detaching"
+          ],
+          "phoneticUK": "/dɪˈtætʃ/",
+          "phoneticUS": "/dɪˈtætʃ/",
+          "pos": "v.",
+          "meaningZh": "剥离，拆下，使分离（与 attach“附着”正好相反）",
+          "mnemonic": "de-（向下、离开）+ tach（钉住，同 attach）→ 把钉住的东西拆下来，即“分离、剥离”。",
+          "synonyms": [
+            "separate",
+            "split off",
+            "sever",
+            "disconnect"
+          ],
+          "collocations": [
+            "detach a flake",
+            "detach from",
+            "easily detached"
+          ]
+        },
+        "deliberate": {
+          "word": "deliberate",
+          "lemma": "deliberate",
+          "forms": [
+            "deliberate"
+          ],
+          "phoneticUK": "/dɪˈlɪb.ər.ət/",
+          "phoneticUS": "/dɪˈlɪb.ɚ.ət/",
+          "pos": "adj.",
+          "meaningZh": "故意的，深思熟虑的，蓄意设计的（文中指石核表面“经过刻意设计的”构造）",
+          "mnemonic": "de-（加强）+ liber（天平、权衡）+ -ate → 在天平上反复权衡过的，即“深思熟虑的、刻意的”。",
+          "synonyms": [
+            "intentional",
+            "planned",
+            "calculated",
+            "purposeful"
+          ],
+          "collocations": [
+            "deliberate design",
+            "deliberate attempt",
+            "deliberate choice"
+          ]
+        },
+        "asymmetrical": {
+          "word": "asymmetrical",
+          "lemma": "asymmetrical",
+          "forms": [
+            "asymmetrical"
+          ],
+          "phoneticUK": "/ˌeɪ.sɪˈmet.rɪ.kəl/",
+          "phoneticUS": "/ˌeɪ.sɪˈmet.rɪ.kəl/",
+          "pos": "adj.",
+          "meaningZh": "不对称的，非对称的",
+          "mnemonic": "a-（否定、无）+ symmetrical（对称的）→ 不对称的。",
+          "synonyms": [
+            "uneven",
+            "lopsided",
+            "unbalanced",
+            "irregular"
+          ],
+          "collocations": [
+            "asymmetrical designs",
+            "asymmetrical shape",
+            "asymmetrical relationship"
+          ]
+        },
+        "distinct": {
+          "word": "distinct",
+          "lemma": "distinct",
+          "forms": [
+            "distinct"
+          ],
+          "phoneticUK": "/dɪˈstɪŋkt/",
+          "phoneticUS": "/dɪˈstɪŋkt/",
+          "pos": "adj.",
+          "meaningZh": "截然不同的，清晰的，各自独立的",
+          "mnemonic": "dis-（分开）+ stinct（刺、标记）→ 各自标出界限分开的，即“截然不同的”。",
+          "synonyms": [
+            "separate",
+            "different",
+            "specific",
+            "unique"
+          ],
+          "collocations": [
+            "distinct functions",
+            "distinct from",
+            "clear and distinct"
+          ]
+        },
+        "precision": {
+          "word": "precision",
+          "lemma": "precision",
+          "forms": [
+            "precision"
+          ],
+          "phoneticUK": "/prɪˈsɪʒ.ən/",
+          "phoneticUS": "/prɪˈsɪʒ.ən/",
+          "pos": "n.",
+          "meaningZh": "精确度，精准，严密（名词；形容词为 precise）",
+          "mnemonic": "pre-（预先）+ cis（切、剪）+ -ion → 事先精准剪裁好，即“精确度”。",
+          "synonyms": [
+            "accuracy",
+            "exactness",
+            "rigor",
+            "meticulousness"
+          ],
+          "collocations": [
+            "require precision",
+            "with precision",
+            "high precision"
+          ]
+        },
+        "cognitive": {
+          "word": "cognitive",
+          "lemma": "cognitive",
+          "forms": [
+            "cognitive"
+          ],
+          "phoneticUK": "/ˈkɒɡ.nə.tɪv/",
+          "phoneticUS": "/ˈkɑːɡ.nə.t̬ɪv/",
+          "pos": "adj.",
+          "meaningZh": "认知的，认识能力的（心理、神经科学与人类演化类雅思文章高频核心词）",
+          "mnemonic": "co-（共同）+ gn（知道，同 know / recognize）+ -itive → 大脑去认识理解事物的，即“认知的”。",
+          "synonyms": [
+            "mental",
+            "intellectual",
+            "perceptual",
+            "conceptual"
+          ],
+          "collocations": [
+            "cognitive abilities",
+            "cognitive development",
+            "cognitive function"
+          ]
+        },
+        "ingenuity": {
+          "word": "ingenuity",
+          "lemma": "ingenuity",
+          "forms": [
+            "ingenuity"
+          ],
+          "phoneticUK": "/ˌɪn.dʒəˈnjuː.ə.ti/",
+          "phoneticUS": "/ˌɪn.dʒəˈnuː.ə.t̬i/",
+          "pos": "n.",
+          "meaningZh": "独创性，巧思，足智多谋（形容技术或人类创造力的极佳高分名词）",
+          "mnemonic": "in-（向内）+ gen（产生、天资）+ -uity → 天生内在的创造才智，即“巧思、独创性”。",
+          "synonyms": [
+            "inventiveness",
+            "creativity",
+            "resourcefulness",
+            "cleverness"
+          ],
+          "collocations": [
+            "technological ingenuity",
+            "human ingenuity",
+            "show ingenuity"
+          ]
+        },
+        "accumulate": {
+          "word": "accumulate",
+          "lemma": "accumulate",
+          "forms": [
+            "accumulate",
+            "accumulated",
+            "accumulates",
+            "accumulating"
+          ],
+          "phoneticUK": "/əˈkjuː.mjə.leɪt/",
+          "phoneticUS": "/əˈkjuː.mjə.leɪt/",
+          "pos": "v.",
+          "meaningZh": "积累，积聚，堆积（文中指矿物质在骨腔内慢慢沉积）",
+          "mnemonic": "ac-（去）+ cumul（堆积，同 cumulative）+ -ate → 一点点堆起来，即“积累”。",
+          "synonyms": [
+            "build up",
+            "gather",
+            "amass",
+            "collect"
+          ],
+          "collocations": [
+            "accumulate inside cavities",
+            "gradually accumulate",
+            "accumulate wealth"
+          ]
+        },
+        "incorporate": {
+          "word": "incorporate",
+          "lemma": "incorporate",
+          "forms": [
+            "incorporate",
+            "incorporated",
+            "incorporates",
+            "incorporating"
+          ],
+          "phoneticUK": "/ɪnˈkɔː.pər.eɪt/",
+          "phoneticUS": "/ɪnˈkɔːr.pə.reɪt/",
+          "pos": "v.",
+          "meaningZh": "吸收，包含，掺入（矿物形成时将微量铀“吸纳/包含”进晶体结构中）",
+          "mnemonic": "in-（进入）+ corpor（身体、实体）+ -ate → 融入进同一个实体里面。",
+          "synonyms": [
+            "absorb",
+            "include",
+            "integrate",
+            "contain"
+          ],
+          "collocations": [
+            "incorporate tiny quantities",
+            "incorporate into",
+            "incorporate elements"
+          ]
+        },
+        "predictable": {
+          "word": "predictable",
+          "lemma": "predictable",
+          "forms": [
+            "predictable"
+          ],
+          "phoneticUK": "/prɪˈdɪk.tə.bəl/",
+          "phoneticUS": "/prɪˈdɪk.tə.bəl/",
+          "pos": "adj.",
+          "meaningZh": "可预测的，有规律可循的（放射性衰变速率是“可预测的”）",
+          "mnemonic": "pre-（预先）+ dict（说）+ -able → 能提前算准说出来的。",
+          "synonyms": [
+            "foreseeable",
+            "expected",
+            "consistent",
+            "regular"
+          ],
+          "collocations": [
+            "predictable rates",
+            "highly predictable",
+            "predictable pattern"
+          ]
+        },
+        "refine": {
+          "word": "refine",
+          "lemma": "refine",
+          "forms": [
+            "refine",
+            "refined",
+            "refines",
+            "refining"
+          ],
+          "phoneticUK": "/rɪˈfaɪn/",
+          "phoneticUS": "/rɪˈfaɪn/",
+          "pos": "v.",
+          "meaningZh": "精确修正，改进，提炼（文中指利用方解石晶体“精确修正”遗址年代）",
+          "mnemonic": "re-（一再）+ fine（精细、精良）→ 一再打磨使之更精细，即“改进、精确化”。",
+          "synonyms": [
+            "improve",
+            "polish",
+            "perfect",
+            "sharpen"
+          ],
+          "collocations": [
+            "refine the age",
+            "refine a method",
+            "refine estimates"
+          ]
+        },
+        "modest": {
+          "word": "modest",
+          "lemma": "modest",
+          "forms": [
+            "modest"
+          ],
+          "phoneticUK": "/ˈmɒd.ɪst/",
+          "phoneticUS": "/ˈmɑː.dɪst/",
+          "pos": "adj.",
+          "meaningZh": "有限的，不大的，适度的（雅思高频熟词僻义：指两万年时间差在演化长河中“并不算大”）",
+          "mnemonic": "词根 mod-（尺度、适度）+ -est → 保持在较小尺度内的，即“不大的、适度的”。",
+          "synonyms": [
+            "moderate",
+            "slight",
+            "minor",
+            "small"
+          ],
+          "collocations": [
+            "relatively modest",
+            "modest difference",
+            "modest increase"
+          ]
+        },
+        "alternated": {
+          "word": "alternate",
+          "lemma": "alternate",
+          "forms": [
+            "alternate",
+            "alternated",
+            "alternates",
+            "alternating"
+          ],
+          "phoneticUK": "/ˈɔːl.tə.neɪt/",
+          "phoneticUS": "/ˈɑːl.tɚ.neɪt/",
+          "pos": "v.",
+          "meaningZh": "交替，轮流（气候在寒冷冰期与温暖间冰期之间“反复交替”）",
+          "mnemonic": "alter（另一个）+ -nate → 你一个、我另一个地换着来，即“交替”。",
+          "synonyms": [
+            "fluctuate",
+            "oscillate",
+            "rotate",
+            "shift"
+          ],
+          "collocations": [
+            "alternated between",
+            "alternate periods",
+            "alternate with"
+          ]
+        },
+        "intervals": {
+          "word": "interval",
+          "lemma": "interval",
+          "forms": [
+            "interval",
+            "intervals"
+          ],
+          "phoneticUK": "/ˈɪn.tə.vəl/",
+          "phoneticUS": "/ˈɪn.t̬ɚ.vəl/",
+          "pos": "n.",
+          "meaningZh": "间隔期，间歇，时间段（地质学中指两次冰期之间较温暖的“间歇期”）",
+          "mnemonic": "inter-（在……之间）+ val（墙、界线）→ 两堵墙之间留出的空隙，即“间隔”。",
+          "synonyms": [
+            "period",
+            "gap",
+            "span",
+            "interlude"
+          ],
+          "collocations": [
+            "warmer intervals",
+            "at regular intervals",
+            "short interval"
+          ]
+        },
+        "abundance": {
+          "word": "abundance",
+          "lemma": "abundance",
+          "forms": [
+            "abundance"
+          ],
+          "phoneticUK": "/əˈbʌn.dəns/",
+          "phoneticUS": "/əˈbʌn.dəns/",
+          "pos": "n.",
+          "meaningZh": "丰富，充裕，富足（文中与 hardship“艰难困苦”构成直接反义对比）",
+          "mnemonic": "ab-（加强）+ und（波浪、涌出）+ -ance → 如波涛般源源涌出，即“丰富、充裕”。",
+          "synonyms": [
+            "plenty",
+            "profusion",
+            "wealth",
+            "prosperity"
+          ],
+          "collocations": [
+            "relative abundance",
+            "in abundance",
+            "period of abundance"
+          ]
+        },
+        "perception": {
+          "word": "perception",
+          "lemma": "perception",
+          "forms": [
+            "perception",
+            "perceptions"
+          ],
+          "phoneticUK": "/pəˈsep.ʃən/",
+          "phoneticUS": "/pɚˈsep.ʃən/",
+          "pos": "n.",
+          "meaningZh": "看法，观念，认知（traditional perception 指学界长久以来的“传统看法”）",
+          "mnemonic": "per-（彻底）+ cept（领会）+ -ion → 头脑中形成的认识与观念。",
+          "synonyms": [
+            "view",
+            "belief",
+            "notion",
+            "impression"
+          ],
+          "collocations": [
+            "traditional perception",
+            "challenge the perception",
+            "public perception"
+          ]
+        }
+      },
+      "quizzes": [
+        {
+          "id": 1,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "Before the Lingjing discovery, archaeologists generally assumed that ancient humans in East Asia lagged behind European and African populations in stone tool technology during the late Middle Pleistocene.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 0,
+          "explanationZh": "答案为 TRUE。原文第 5 段（¶5）明确指出：“For years, archaeologists generally believed that ancient humans living in East Asia during the late Middle Pleistocene (300,000 to 120,000 years ago) experienced relatively limited technological development compared with their contemporaries in Europe and Africa.” 与题干表述完全一致。"
+        },
+        {
+          "id": 2,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "The researchers used conventional radiocarbon dating on the deer bone itself to determine that the tools were 146,000 years old.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 14 段（¶14）明确说明，研究人员使用的是针对方解石晶体的铀-钍测年法（uranium-thorium dating），并指出该方法专门用于研究“far too old to be reliably dated using conventional radiocarbon methods”（过于古老而无法用传统放射性碳测年法可靠定年）的材料，因此并非使用传统碳测年法。"
+        },
+        {
+          "id": 3,
+          "type": "MULTIPLE CHOICE",
+          "question": "What does the asymmetrical design of some stone cores at Lingjing indicate about Homo juluensis?",
+          "options": [
+            "A. They randomly smashed rocks together hoping to find sharp pieces by chance.",
+            "B. They understood stone geometry and deliberately assigned different functions to different surfaces.",
+            "C. They imported finished stone tools from Neanderthal groups in Europe.",
+            "D. They only produced stone tools during warm interglacial periods when food was abundant."
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 B。原文第 9 段（¶9）指出：“Rather than simply breaking rocks apart in the hope of obtaining useful fragments, the toolmakers appear to have understood the geometry of the entire stone. They assigned distinct functions to different surfaces and carefully controlled the angles of their strikes...” A 项与原文正好相反；C 项无中生有；D 项与全文核心结论（冰期制造）相反。"
+        }
+      ]
+    },
     {
       "id": "2026-12-16-ai-prevent-rheumatoid-arthritis-before-pain",
       "date": "2026-12-16",
