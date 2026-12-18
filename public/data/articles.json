@@ -1,9 +1,734 @@
 {
   "meta": {
     "maxArticles": 60,
-    "updatedAt": "2026-12-17"
+    "updatedAt": "2026-12-18"
   },
   "articles": [
+    {
+      "id": "2026-12-18-bacteria-supermaterial-rivals-metal-replaces-plastic",
+      "date": "2026-12-18",
+      "section": "Environment",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261216061907.htm",
+      "author": "Rice University",
+      "difficulty": "Band 7.0–7.5",
+      "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+      "standfirst": "Scientists have engineered bacteria to grow biodegradable materials that are as strong as some metals yet remain flexible, transparent, and foldable.",
+      "summaryZh": "莱斯大学与休斯敦大学研究团队在《自然·通讯》发表了一项名为“动态生物合成”的可扩展制造技术，通过旋转生物反应器引导细菌定向排列生长纤维素，培育出强度堪比部分金属却兼具柔韧、透明与可折叠特性的生物降解材料。加入氮化硼纳米片后，该复合材料的抗拉强度和散热性能进一步大幅跃升，有望在包装、电子器件和结构材料等领域成为传统石油基塑料的环保替代品。",
+      "paragraphs": [
+        "Researchers at Rice University and the University of Houston have discovered how to guide bacteria into growing exceptionally strong materials that could one day replace conventional plastics across a range of industries. The resulting material rivals some metals in strength while remaining flexible, transparent, and foldable.",
+        "Published in Nature Communications, the study introduces a scalable manufacturing technique known as dynamic biosynthesis. Rather than processing materials after they have formed, the method controls the way bacteria produce cellulose fibers as they grow, creating remarkably durable sheets with customizable properties.",
+        "Conventional plastics pose a persistent environmental problem. As many synthetic polymers break down, they fragment into tiny particles known as microplastics that can accumulate in ecosystems. Some plastics can also release potentially harmful substances, including bisphenol A (BPA), phthalates, and chemicals associated with cancer risk.",
+        "In search of a more sustainable alternative, a team led by Muhammad Maksud Rahman turned to cellulose, one of the most abundant natural polymers on Earth. Cellulose is best known as the substance that gives plant cell walls their structure and strength. However, certain bacteria can also produce exceptionally pure cellulose in the form of an intricate network of microscopic fibers. Known as bacterial cellulose, this renewable and biodegradable material offers an attractive starting point for developing alternatives to petroleum-based plastics.",
+        "Although bacterial cellulose has promising natural properties, its fibers typically grow in random directions. This disorganized arrangement limits the material’s strength and its usefulness in demanding applications.",
+        "The researchers overcame this limitation by developing a specialized rotating bioreactor, a device that provides controlled conditions for microorganisms to grow. By manipulating the movement of fluid inside the reactor, the team was able to guide the bacteria and influence the direction in which they deposited cellulose.",
+        "“Our approach involved developing a rotational bioreactor that directs the movement of cellulose-producing bacteria, aligning their motion during growth,” said M.A.S.R. Saadi, the study’s first author and a doctoral student in material science and nanoengineering at Rice. “This alignment significantly enhances the mechanical properties of microbial cellulose, creating a material as strong as some metals and glasses yet flexible, foldable, transparent and environmentally friendly.”",
+        "The concept is somewhat similar to the way a bundle of parallel fibers can withstand greater pulling forces along its length than a randomly arranged collection of fibers. By organizing the cellulose nanofibrils, which are extraordinarily thin fibers, directly during bacterial growth, the researchers produced sheets with a tensile strength of up to 436 megapascals. Tensile strength measures how much pulling stress a material can withstand before breaking.",
+        "The team discovered that it could further enhance the material by introducing nanosheets of boron nitride during the growth process. Boron nitride is a compound of boron and nitrogen that is particularly useful in applications requiring efficient heat transfer.",
+        "Integrating these extremely thin sheets into the bacterial cellulose produced a hybrid material with a tensile strength of approximately 553 megapascals, nearly 27% higher than that of the strongest cellulose sheets without the additive. The hybrid material also dissipated heat at three times the rate of control samples.",
+        "The combination of mechanical strength and improved heat dissipation could be particularly valuable in electronics, where managing excess heat is essential for maintaining performance and reliability.",
+        "“This dynamic biosynthesis approach enables the creation of stronger materials with greater functionality,” Saadi said. “The method allows for the easy integration of various nanoscale additives directly into the bacterial cellulose, making it possible to customize material properties for specific applications.”",
+        "Rather than developing a single material for every purpose, the approach provides a potential platform for growing a variety of materials with properties tailored to different industrial needs.",
+        "“The synthesis process is essentially like training a disciplined bacterial cohort,” Saadi explained. “Instead of having the bacteria move randomly, we instruct them to move in a specific direction, thus precisely aligning their cellulose production. This disciplined motion and the versatility of the biosynthesis technique allow us to simultaneously engineer both alignment and multifunctionality.”",
+        "One of the most promising aspects of the technology is that it combines fiber alignment and material customization in a single step. Its scalability could make it particularly attractive for industrial manufacturing. Potential applications extend well beyond replacing everyday plastic products, including packaging, textiles, structural components, environmentally friendly electronics, energy storage systems, and technologies designed to manage and dissipate heat.",
+        "If the manufacturing technique can be successfully adopted on an industrial scale, bacteria could become microscopic factories for a wide range of renewable materials, potentially reducing dependence on conventional plastics and their associated environmental impacts.",
+        "“This work is a great example of interdisciplinary research at the intersection of materials science, biology and nanoengineering,” Rahman added. “We envision these strong, multifunctional and eco-friendly bacterial cellulose sheets becoming ubiquitous, replacing plastics in various industries and helping mitigate environmental damage.”"
+      ],
+      "paragraphAnalyses": [
+        {
+          "index": 0,
+          "translationZh": "莱斯大学和休斯敦大学的研究人员发现了一种引导细菌培育出超强材料的方法，这种材料未来有望在多个行业取代传统塑料。由此制成的材料在强度上可与部分金属相媲美，同时仍保持柔韧、透明且可折叠的特性。",
+          "grammar": {
+            "sentence": "The resulting material rivals some metals in strength while remaining flexible, transparent, and foldable.",
+            "breakdown": "主干：The resulting material rivals some metals in strength；rival 在此作及物动词，意为“与……相媲美”；while remaining... 为“连词 + 现在分词”的省略结构（完整为 while it remains...），形成“强度比肩金属”与“依然柔韧透明”的鲜明对比。"
+          }
+        },
+        {
+          "index": 1,
+          "translationZh": "这项发表在《自然·通讯》上的研究推出了一种名为“动态生物合成”的可扩展制造技术。该方法并非在材料成形后再进行后处理，而是在细菌生长过程中直接控制它们生成纤维素纤维的方式，从而打造出极其耐用且性能可定制的薄片材料。",
+          "grammar": {
+            "sentence": "Rather than processing materials after they have formed, the method controls the way bacteria produce cellulose fibers as they grow, creating remarkably durable sheets with customizable properties.",
+            "breakdown": "主干：the method controls the way...；句首 Rather than + 动名词短语作对比状语；the way 后省略关系词（that/in which）接定语从句；句末现在分词短语 creating... 作结果状语。"
+          }
+        },
+        {
+          "index": 2,
+          "translationZh": "传统塑料带来了持续性的环境难题。当许多合成聚合物分解时，它们会碎裂成被称为“微塑料”的微小颗粒，并在生态系统中不断累积。部分塑料还会释放双酚 A（BPA）、邻苯二甲酸酯以及与致癌风险相关的潜在有害化学物质。",
+          "grammar": null
+        },
+        {
+          "index": 3,
+          "translationZh": "为了寻找更具可持续性的替代品，由穆罕默德·马克苏德·拉赫曼领导的团队将目光投向了地球上最丰富的天然聚合物之一——纤维素。纤维素最广为人知的作用是赋予植物细胞壁结构与强度；然而，某些细菌也能以精密的微观纤维网络形式生成极其纯净的纤维素。这种被称为“细菌纤维素”的可再生、可生物降解材料，为开发石油基塑料的替代品提供了极具吸引力的起点。",
+          "grammar": {
+            "sentence": "Known as bacterial cellulose, this renewable and biodegradable material offers an attractive starting point for developing alternatives to petroleum-based plastics.",
+            "breakdown": "主干：this renewable and biodegradable material offers an attractive starting point...；句首过去分词短语 Known as bacterial cellulose 作状语引出术语名称；alternatives to... 为雅思环保类写作固定搭配。"
+          }
+        },
+        {
+          "index": 4,
+          "translationZh": "尽管细菌纤维素具备令人鼓舞的天然特性，但其纤维通常会朝随机方向生长。这种无序排列限制了材料的强度及其在严苛应用场景中的实用价值。",
+          "grammar": null
+        },
+        {
+          "index": 5,
+          "translationZh": "研究人员通过开发一种专门的旋转生物反应器克服了这一局限——这是一种为微生物生长提供受控环境的装置。通过操控反应器内部流体的运动，团队能够引导细菌并影响它们沉积纤维素的方向。",
+          "grammar": {
+            "sentence": "By manipulating the movement of fluid inside the reactor, the team was able to guide the bacteria and influence the direction in which they deposited cellulose.",
+            "breakdown": "主干：the team was able to guide... and influence...；句首 By + 动名词短语作方式状语；in which 引导定语从句修饰 the direction，介词 in 对应 deposit cellulose in a direction。"
+          }
+        },
+        {
+          "index": 6,
+          "translationZh": "“我们的方法涉及开发一种旋转生物反应器，用以引导产纤维素细菌的运动，在它们生长期间使其运动方向保持一致，”该研究第一作者、莱斯大学材料科学与纳米工程博士生 M.A.S.R. 萨阿迪表示，“这种定向排列显著增强了微生物纤维素的力学性能，创造出强度媲美部分金属与玻璃、却依然柔韧、可折叠、透明且环保的材料。”",
+          "grammar": null
+        },
+        {
+          "index": 7,
+          "translationZh": "这一原理类似于一束平行排列的纤维沿其长度方向能比杂乱排列的纤维承受更大的拉力。通过在细菌生长期间直接排列极其纤细的纤维素纳米原纤维，研究人员制得了抗拉强度高达 436 兆帕的薄片。抗拉强度用于衡量材料在断裂前能够承受的拉伸应力大小。",
+          "grammar": {
+            "sentence": "By organizing the cellulose nanofibrils, which are extraordinarily thin fibers, directly during bacterial growth, the researchers produced sheets with a tensile strength of up to 436 megapascals.",
+            "breakdown": "主干：the researchers produced sheets with a tensile strength of up to 436 megapascals；句首 By + 动名词短语作方式状语，内部插入由 which 引导的非限制性定语从句解释专业名词 cellulose nanofibrils。"
+          }
+        },
+        {
+          "index": 8,
+          "translationZh": "研究团队发现，在生长过程中引入氮化硼纳米片可以进一步强化该材料。氮化硼是一种由硼和氮组成的化合物，在需要高效导热的应用中尤为有用。",
+          "grammar": null
+        },
+        {
+          "index": 9,
+          "translationZh": "将这些极薄的纳米片整合进细菌纤维素后，得到了一种抗拉强度约为 553 兆帕的复合材料，比未添加任何添加剂的最强纤维素薄片高出近 27%。此外，这种复合材料的散热速率也是对照样本的三倍。",
+          "grammar": {
+            "sentence": "Integrating these extremely thin sheets into the bacterial cellulose produced a hybrid material with a tensile strength of approximately 553 megapascals, nearly 27% higher than that of the strongest cellulose sheets without the additive.",
+            "breakdown": "主干：Integrating these extremely thin sheets...（动名词短语作主语）+ produced + a hybrid material...；逗号后为形容词比较级短语作后置补充说明，其中代词 that 特指前文提到的 tensile strength，避免重复，是雅思小作文/科技阅读的经典指代用法。"
+          }
+        },
+        {
+          "index": 10,
+          "translationZh": "机械强度与更优散热能力的结合在电子领域可能极具价值，因为在电子设备中，有效管理多余热量对于维持性能与可靠性至关重要。",
+          "grammar": {
+            "sentence": "The combination of mechanical strength and improved heat dissipation could be particularly valuable in electronics, where managing excess heat is essential for maintaining performance and reliability.",
+            "breakdown": "主干：The combination... could be particularly valuable in electronics；where 引导非限制性定语从句修饰抽象领域名词 electronics，从句主语为动名词短语 managing excess heat。"
+          }
+        },
+        {
+          "index": 11,
+          "translationZh": "“这种动态生物合成方法使我们能够打造出更强韧、功能更丰富的材料，”萨阿迪说，“该方法可以轻松地将各种纳米级添加剂直接融入细菌纤维素中，从而能够针对特定应用定制材料属性。”",
+          "grammar": null
+        },
+        {
+          "index": 12,
+          "translationZh": "与其为所有用途开发单一材料，这一方法提供了一个潜在平台，可以培育出满足不同工业需求的定制化材料。",
+          "grammar": null
+        },
+        {
+          "index": 13,
+          "translationZh": "“整个合成过程本质上就像训练一支纪律严明的细菌军团，”萨阿迪解释道，“我们不是让细菌随机游动，而是指令它们朝特定方向移动，从而精准对齐其纤维素产出。这种有序运动与生物合成技术的多功能性，使我们能够同时设计材料的定向排列与多功能特性。”",
+          "grammar": null
+        },
+        {
+          "index": 14,
+          "translationZh": "该技术最具前景的亮点之一，在于它将纤维定向排列与材料定制合二为一。其可扩展性有望使其在工业制造中极具吸引力。潜在应用远远超出替代日常塑料制品，还涵盖包装、纺织品、结构部件、环保电子设备、储能系统以及用于热量管理与散热的技术。",
+          "grammar": null
+        },
+        {
+          "index": 15,
+          "translationZh": "如果这项制造技术能够成功在工业规模上推广应用，细菌就有望成为生产各类可再生材料的微型工厂，从而有望降低人类对传统塑料的依赖及其相关的环境影响。",
+          "grammar": {
+            "sentence": "If the manufacturing technique can be successfully adopted on an industrial scale, bacteria could become microscopic factories for a wide range of renewable materials, potentially reducing dependence on conventional plastics and their associated environmental impacts.",
+            "breakdown": "主干：bacteria could become microscopic factories...；If 引导条件状语从句；句末现在分词短语 potentially reducing... 作结果状语，dependence on... 表达“对……的依赖”。"
+          }
+        },
+        {
+          "index": 16,
+          "translationZh": "“这项研究是材料科学、生物学与纳米工程交叉领域跨学科研究的绝佳范例，”拉赫曼补充道，“我们设想这些强韧、多功能且环保的细菌纤维素薄片将变得无处不在，在各行各业取代塑料并助力减轻环境破坏。”",
+          "grammar": {
+            "sentence": "We envision these strong, multifunctional and eco-friendly bacterial cellulose sheets becoming ubiquitous, replacing plastics in various industries and helping mitigate environmental damage.",
+            "breakdown": "主干：We envision these... sheets becoming ubiquitous；envision sb/sth doing sth 意为“设想/展望某事物成为……”；句末两个并列的现在分词短语 replacing... 和 helping mitigate... 作伴随/结果状语。"
+          }
+        }
+      ],
+      "vocabulary": {
+        "rivals": {
+          "word": "rival",
+          "lemma": "rival",
+          "forms": [
+            "rival",
+            "rivals",
+            "rivaled",
+            "rivaling"
+          ],
+          "phoneticUK": "/ˈraɪ.vəl/",
+          "phoneticUS": "/ˈraɪ.vəl/",
+          "pos": "v.",
+          "meaningZh": "与……相媲美，比得上，竞争（作动词是外刊科技对比的极高频高级表达）",
+          "mnemonic": "名词是“竞争对手”，转作动词即“足以与之匹敌、相媲美”。",
+          "synonyms": [
+            "match",
+            "equal",
+            "compete with",
+            "measure up to"
+          ],
+          "collocations": [
+            "rival metals in strength",
+            "rival conventional plastics",
+            "without rival"
+          ]
+        },
+        "scalable": {
+          "word": "scalable",
+          "lemma": "scalable",
+          "forms": [
+            "scalable",
+            "scalability"
+          ],
+          "phoneticUK": "/ˈskeɪ.lə.bəl/",
+          "phoneticUS": "/ˈskeɪ.lə.bəl/",
+          "pos": "adj.",
+          "meaningZh": "可扩展的，可规模化量产的（科技与商业新闻高频词，指技术能从实验室放大到工厂量产）",
+          "mnemonic": "scale（规模、比例）+ -able（能够……的）→ 能够扩大规模的。",
+          "synonyms": [
+            "expandable",
+            "adaptable",
+            "reproducible",
+            "extensible"
+          ],
+          "collocations": [
+            "scalable technique",
+            "highly scalable",
+            "scalable solution"
+          ]
+        },
+        "durable": {
+          "word": "durable",
+          "lemma": "durable",
+          "forms": [
+            "durable"
+          ],
+          "phoneticUK": "/ˈdʒʊə.rə.bəl/",
+          "phoneticUS": "/ˈdʊr.ə.bəl/",
+          "pos": "adj.",
+          "meaningZh": "耐用的，持久的，经久耐磨的",
+          "mnemonic": "词根 dur-（持久、坚硬，同 endure / duration）+ -able → 能够经久耐用的。",
+          "synonyms": [
+            "long-lasting",
+            "resilient",
+            "sturdy",
+            "hard-wearing"
+          ],
+          "collocations": [
+            "durable sheets",
+            "durable materials",
+            "remarkably durable"
+          ]
+        },
+        "persistent": {
+          "word": "persistent",
+          "lemma": "persistent",
+          "forms": [
+            "persistent"
+          ],
+          "phoneticUK": "/pəˈsɪs.tənt/",
+          "phoneticUS": "/pɚˈsɪs.tənt/",
+          "pos": "adj.",
+          "meaningZh": "持续存在的，顽固的，坚持不懈的（常用于修饰长期难以解决的环境或社会问题）",
+          "mnemonic": "per-（自始至终）+ sist（站立）+ -ent → 从头到尾一直站在那儿不走，即“持续存在的”。",
+          "synonyms": [
+            "ongoing",
+            "chronic",
+            "enduring",
+            "lingering"
+          ],
+          "collocations": [
+            "persistent environmental problem",
+            "persistent challenge",
+            "persistent pollution"
+          ]
+        },
+        "synthetic": {
+          "word": "synthetic",
+          "lemma": "synthetic",
+          "forms": [
+            "synthetic"
+          ],
+          "phoneticUK": "/sɪnˈθet.ɪk/",
+          "phoneticUS": "/sɪnˈθet̬.ɪk/",
+          "pos": "adj.",
+          "meaningZh": "合成的，人造的（与 natural 相对，如 synthetic polymers“合成聚合物”）",
+          "mnemonic": "syn-（共同）+ thet（放置）+ -ic → 人工拼合到一起的，即“合成的”。",
+          "synonyms": [
+            "artificial",
+            "man-made",
+            "manufactured",
+            "fabricated"
+          ],
+          "collocations": [
+            "synthetic polymers",
+            "synthetic materials",
+            "synthetic fibers"
+          ]
+        },
+        "fragment": {
+          "word": "fragment",
+          "lemma": "fragment",
+          "forms": [
+            "fragment",
+            "fragmented",
+            "fragments",
+            "fragmenting"
+          ],
+          "phoneticUK": "/fræɡˈment/",
+          "phoneticUS": "/fræɡˈment/",
+          "pos": "v.",
+          "meaningZh": "碎裂，分裂成碎片（作动词用时重音在后，意为分解破碎成微粒）",
+          "mnemonic": "词根 frag-（打碎，同 fragile 脆弱的）+ -ment → 碎成一块块小碎片。",
+          "synonyms": [
+            "break up",
+            "shatter",
+            "disintegrate",
+            "splinter"
+          ],
+          "collocations": [
+            "fragment into tiny particles",
+            "fragment ecosystems",
+            "severely fragmented"
+          ]
+        },
+        "abundant": {
+          "word": "abundant",
+          "lemma": "abundant",
+          "forms": [
+            "abundant"
+          ],
+          "phoneticUK": "/əˈbʌn.dənt/",
+          "phoneticUS": "/əˈbʌn.dənt/",
+          "pos": "adj.",
+          "meaningZh": "丰富的，充裕的，大量的（修饰自然资源或原材料的高频雅思核心词）",
+          "mnemonic": "ab-（加强）+ und（波浪、涌出）+ -ant → 如浪潮般源源不断涌出的，即“丰富的”。",
+          "synonyms": [
+            "plentiful",
+            "ample",
+            "copious",
+            "rich"
+          ],
+          "collocations": [
+            "abundant natural polymers",
+            "abundant resources",
+            "in abundant supply"
+          ]
+        },
+        "intricate": {
+          "word": "intricate",
+          "lemma": "intricate",
+          "forms": [
+            "intricate"
+          ],
+          "phoneticUK": "/ˈɪn.trɪ.kət/",
+          "phoneticUS": "/ˈɪn.trə.kət/",
+          "pos": "adj.",
+          "meaningZh": "错综复杂的，精细的（常形容微观网络、工艺结构或复杂机制）",
+          "mnemonic": "in-（进入）+ tric（细微纠缠，同 trick）+ -ate → 缠绕得极其细密复杂的。",
+          "synonyms": [
+            "complex",
+            "elaborate",
+            "detailed",
+            "sophisticated"
+          ],
+          "collocations": [
+            "intricate network",
+            "intricate structure",
+            "intricate design"
+          ]
+        },
+        "biodegradable": {
+          "word": "biodegradable",
+          "lemma": "biodegradable",
+          "forms": [
+            "biodegradable"
+          ],
+          "phoneticUK": "/ˌbaɪ.əʊ.dɪˈɡreɪ.də.bəl/",
+          "phoneticUS": "/ˌbaɪ.oʊ.dɪˈɡreɪ.də.bəl/",
+          "pos": "adj.",
+          "meaningZh": "可生物降解的（雅思环保话题读写必备高频词）",
+          "mnemonic": "bio-（生物）+ degrade（降解）+ -able → 能被自然界生物分解掉的。",
+          "synonyms": [
+            "compostable",
+            "eco-friendly",
+            "decomposable",
+            "sustainable"
+          ],
+          "collocations": [
+            "biodegradable material",
+            "biodegradable packaging",
+            "fully biodegradable"
+          ]
+        },
+        "manipulating": {
+          "word": "manipulate",
+          "lemma": "manipulate",
+          "forms": [
+            "manipulate",
+            "manipulated",
+            "manipulates",
+            "manipulating"
+          ],
+          "phoneticUK": "/məˈnɪp.jə.leɪt/",
+          "phoneticUS": "/məˈnɪp.jə.leɪt/",
+          "pos": "v.",
+          "meaningZh": "精准操控，操纵（在科学工程语境为中性词，指精准控制流体、基因或设备）",
+          "mnemonic": "词根 mani-（手，同 manual）+ pul（拉、握）+ -ate → 用手灵巧操控。",
+          "synonyms": [
+            "control",
+            "steer",
+            "direct",
+            "maneuver"
+          ],
+          "collocations": [
+            "manipulate fluid movement",
+            "precisely manipulate",
+            "manipulate data"
+          ]
+        },
+        "aligning": {
+          "word": "align",
+          "lemma": "align",
+          "forms": [
+            "align",
+            "aligned",
+            "aligns",
+            "aligning",
+            "alignment"
+          ],
+          "phoneticUK": "/əˈlaɪn/",
+          "phoneticUS": "/əˈlaɪn/",
+          "pos": "v.",
+          "meaningZh": "使排成一线，使对齐，使保持一致",
+          "mnemonic": "a-（去）+ line（直线）→ 排成一条整齐的直线，即“对齐”。",
+          "synonyms": [
+            "line up",
+            "orient",
+            "coordinate",
+            "arrange"
+          ],
+          "collocations": [
+            "align their motion",
+            "fiber alignment",
+            "align with goals"
+          ]
+        },
+        "enhances": {
+          "word": "enhance",
+          "lemma": "enhance",
+          "forms": [
+            "enhance",
+            "enhanced",
+            "enhances",
+            "enhancing"
+          ],
+          "phoneticUK": "/ɪnˈhɑːns/",
+          "phoneticUS": "/ɪnˈhæns/",
+          "pos": "v.",
+          "meaningZh": "增强，提升，提高（雅思写作替代 improve 的高频高分动词）",
+          "mnemonic": "en-（使）+ hance（高）→ 使变得更高更好，即“增强、提升”。",
+          "synonyms": [
+            "boost",
+            "strengthen",
+            "improve",
+            "augment"
+          ],
+          "collocations": [
+            "enhance mechanical properties",
+            "significantly enhance",
+            "enhance performance"
+          ]
+        },
+        "withstand": {
+          "word": "withstand",
+          "lemma": "withstand",
+          "forms": [
+            "withstand",
+            "withstood",
+            "withstands",
+            "withstanding"
+          ],
+          "phoneticUK": "/wɪðˈstænd/",
+          "phoneticUS": "/wɪðˈstænd/",
+          "pos": "v.",
+          "meaningZh": "承受，经受住，抵御（材料科学中常指承受拉力、压力或极端温度）",
+          "mnemonic": "with-（对抗、向后）+ stand（站立）→ 顶着外力稳稳站住，即“承受、经受住”。",
+          "synonyms": [
+            "endure",
+            "resist",
+            "bear",
+            "tolerate"
+          ],
+          "collocations": [
+            "withstand pulling forces",
+            "withstand stress",
+            "withstand extreme heat"
+          ]
+        },
+        "hybrid": {
+          "word": "hybrid",
+          "lemma": "hybrid",
+          "forms": [
+            "hybrid"
+          ],
+          "phoneticUK": "/ˈhaɪ.brɪd/",
+          "phoneticUS": "/ˈhaɪ.brɪd/",
+          "pos": "adj.",
+          "meaningZh": "混合的，复合的，杂交的（hybrid material 指由两种不同组分复合而成的新材料）",
+          "mnemonic": "源自生物学的“杂交品种”，引申为材料、动力（混动车）或工作模式的“混合型”。",
+          "synonyms": [
+            "composite",
+            "blended",
+            "combined",
+            "mixed"
+          ],
+          "collocations": [
+            "hybrid material",
+            "hybrid model",
+            "hybrid vehicle"
+          ]
+        },
+        "dissipated": {
+          "word": "dissipate",
+          "lemma": "dissipate",
+          "forms": [
+            "dissipate",
+            "dissipated",
+            "dissipates",
+            "dissipating",
+            "dissipation"
+          ],
+          "phoneticUK": "/ˈdɪs.ɪ.peɪt/",
+          "phoneticUS": "/ˈdɪs.ə.peɪt/",
+          "pos": "v.",
+          "meaningZh": "消散，散发（尤指热量、能量或雾气迅速散开，heat dissipation 为“散热”）",
+          "mnemonic": "dis-（分散）+ sip（抛掷）+ -ate → 向四周抛散出去，即“消散、散发”。",
+          "synonyms": [
+            "disperse",
+            "scatter",
+            "radiate",
+            "diffuse"
+          ],
+          "collocations": [
+            "dissipate heat",
+            "heat dissipation",
+            "gradually dissipate"
+          ]
+        },
+        "excess": {
+          "word": "excess",
+          "lemma": "excess",
+          "forms": [
+            "excess"
+          ],
+          "phoneticUK": "/ɪkˈses/",
+          "phoneticUS": "/ˈek.ses/",
+          "pos": "adj.",
+          "meaningZh": "过量的，多余的，额外的（excess heat 指电子设备产生的“多余热量”）",
+          "mnemonic": "ex-（超出）+ cess（走，同 exceed）→ 走过头超出来的，即“过量的”。",
+          "synonyms": [
+            "surplus",
+            "extra",
+            "redundant",
+            "excessive"
+          ],
+          "collocations": [
+            "excess heat",
+            "in excess of",
+            "remove excess"
+          ]
+        },
+        "tailored": {
+          "word": "tailor",
+          "lemma": "tailor",
+          "forms": [
+            "tailor",
+            "tailored",
+            "tailors",
+            "tailoring"
+          ],
+          "phoneticUK": "/ˈteɪ.lər/",
+          "phoneticUS": "/ˈteɪ.lɚ/",
+          "pos": "v.",
+          "meaningZh": "量身定制，专门调整以适应（常以被动分词 tailored to 出现）",
+          "mnemonic": "名词 tailor 是“裁缝”→ 像裁缝量体裁衣一样“量身定制”。",
+          "synonyms": [
+            "customize",
+            "adapt",
+            "personalize",
+            "fine-tune"
+          ],
+          "collocations": [
+            "tailored to industrial needs",
+            "specifically tailored",
+            "tailor-made"
+          ]
+        },
+        "versatility": {
+          "word": "versatility",
+          "lemma": "versatility",
+          "forms": [
+            "versatility"
+          ],
+          "phoneticUK": "/ˌvɜː.səˈtɪl.ə.ti/",
+          "phoneticUS": "/ˌvɝː.səˈtɪl.ə.t̬i/",
+          "pos": "n.",
+          "meaningZh": "多功能性，多才多艺，通用性（形容词 versatile 为雅思高频褒义词）",
+          "mnemonic": "词根 vers-（转动、转换）+ -atile + -ity → 能灵活转向各种用途的能力，即“多功能性”。",
+          "synonyms": [
+            "flexibility",
+            "adaptability",
+            "multifunctionality",
+            "resourcefulness"
+          ],
+          "collocations": [
+            "versatility of the technique",
+            "remarkable versatility",
+            "offer versatility"
+          ]
+        },
+        "interdisciplinary": {
+          "word": "interdisciplinary",
+          "lemma": "interdisciplinary",
+          "forms": [
+            "interdisciplinary"
+          ],
+          "phoneticUK": "/ˌɪn.tə.dɪs.əˈplɪn.ər.i/",
+          "phoneticUS": "/ˌɪn.t̬ɚˈdɪs.ə.plə.ner.i/",
+          "pos": "adj.",
+          "meaningZh": "跨学科的，多学科交叉的（现代科研新闻核心词汇）",
+          "mnemonic": "inter-（在……之间）+ discipline（学科）+ -ary → 跨越多个学科之间的。",
+          "synonyms": [
+            "multidisciplinary",
+            "cross-disciplinary",
+            "collaborative",
+            "integrated"
+          ],
+          "collocations": [
+            "interdisciplinary research",
+            "interdisciplinary approach",
+            "interdisciplinary team"
+          ]
+        },
+        "envision": {
+          "word": "envision",
+          "lemma": "envision",
+          "forms": [
+            "envision",
+            "envisioned",
+            "envisions",
+            "envisioning"
+          ],
+          "phoneticUK": "/ɪnˈvɪʒ.ən/",
+          "phoneticUS": "/ɪnˈvɪʒ.ən/",
+          "pos": "v.",
+          "meaningZh": "设想，展望，预见（比 imagine 更正式的书面词汇）",
+          "mnemonic": "en-（进入）+ vision（视野、愿景）→ 放入未来视野中去构想，即“展望、设想”。",
+          "synonyms": [
+            "envisage",
+            "foresee",
+            "picture",
+            "conceive"
+          ],
+          "collocations": [
+            "envision a future",
+            "envision becoming ubiquitous",
+            "envision applications"
+          ]
+        },
+        "ubiquitous": {
+          "word": "ubiquitous",
+          "lemma": "ubiquitous",
+          "forms": [
+            "ubiquitous"
+          ],
+          "phoneticUK": "/juːˈbɪk.wɪ.təs/",
+          "phoneticUS": "/juːˈbɪk.wə.t̬əs/",
+          "pos": "adj.",
+          "meaningZh": "无处不在的，普遍存在的（Band 8+ 高频亮眼形容词，替代 everywhere）",
+          "mnemonic": "拉丁词根 ubiqu-（到处、处处）+ -itous → 随处可见的，即“无处不在的”。",
+          "synonyms": [
+            "omnipresent",
+            "pervasive",
+            "universal",
+            "everywhere"
+          ],
+          "collocations": [
+            "become ubiquitous",
+            "ubiquitous technology",
+            "ubiquitous presence"
+          ]
+        },
+        "mitigate": {
+          "word": "mitigate",
+          "lemma": "mitigate",
+          "forms": [
+            "mitigate",
+            "mitigated",
+            "mitigates",
+            "mitigating"
+          ],
+          "phoneticUK": "/ˈmɪt.ɪ.ɡeɪt/",
+          "phoneticUS": "/ˈmɪt̬.ə.ɡeɪt/",
+          "pos": "v.",
+          "meaningZh": "减轻，缓和，缓解（雅思环保与政策类写作 Task 2 必背动词）",
+          "mnemonic": "词根 mit-（温和、柔软，同 mild）+ -igate → 使严峻后果变得缓和，即“减轻、缓解”。",
+          "synonyms": [
+            "alleviate",
+            "reduce",
+            "lessen",
+            "ease"
+          ],
+          "collocations": [
+            "mitigate environmental damage",
+            "mitigate climate change",
+            "mitigate risks"
+          ]
+        }
+      },
+      "quizzes": [
+        {
+          "id": 1,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "In the new dynamic biosynthesis technique, researchers first let bacteria produce random cellulose sheets and then chemically stretch them afterward.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 2 段（¶2）明确指出：“Rather than processing materials after they have formed, the method controls the way bacteria produce cellulose fibers as they grow”（该方法并非在材料成形后再进行处理，而是在细菌生长过程中直接控制纤维素的生成方式），且第 6、8 段也强调是在生长期间通过旋转生物反应器直接定向排列纤维。"
+        },
+        {
+          "id": 2,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "Adding boron nitride nanosheets to bacterial cellulose improved both its tensile strength and its ability to dissipate heat.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 0,
+          "explanationZh": "答案为 TRUE。原文第 10 段（¶10）明确指出，加入氮化硼纳米片后，复合材料的抗拉强度提升至约 553 兆帕（比未添加剂的最强薄片高近 27%），同时其散热速率达到了对照样本的三倍（dissipated heat at three times the rate of control samples），与题干完全一致。"
+        },
+        {
+          "id": 3,
+          "type": "MULTIPLE CHOICE",
+          "question": "Why did naturally grown bacterial cellulose previously have limited usefulness in demanding industrial applications?",
+          "options": [
+            "A. It could not be broken down naturally in the environment.",
+            "B. Its microscopic fibers grew in random, disorganized directions.",
+            "C. It released harmful chemicals such as bisphenol A during production.",
+            "D. Bacteria could only produce cellulose when mixed with petroleum-based plastics."
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 B。原文第 5 段（¶5）明确说明：“Although bacterial cellulose has promising natural properties, its fibers typically grow in random directions. This disorganized arrangement limits the material’s strength and its usefulness in demanding applications.” A、C 项描述的是传统塑料的问题，D 项与原文不符。"
+        }
+      ]
+    },
     {
       "id": "2026-12-17-lingjing-stone-tools-ice-age-innovation",
       "date": "2026-12-17",
