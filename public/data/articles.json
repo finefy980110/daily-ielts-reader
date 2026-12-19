@@ -1,9 +1,730 @@
 {
   "meta": {
     "maxArticles": 60,
-    "updatedAt": "2026-12-18"
+    "updatedAt": "2026-12-19"
   },
   "articles": [
+    {
+      "id": "2026-12-19-tardigrades-survive-mars-1000-years",
+      "date": "2026-12-19",
+      "section": "Science",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm",
+      "author": "Penn State",
+      "difficulty": "Band 7.0–7.5",
+      "title": "One of Earth’s toughest creatures could survive on Mars for over 1,000 years",
+      "standfirst": "Microscopic creatures known as tardigrades could survive on Mars for more than 1,000 years if properly shielded from ultraviolet radiation while in a dormant state.",
+      "summaryZh": "宾夕法尼亚州立大学领衔发表于《天体生物学》的国际研究表明，地球上最顽强的微观生物之一——缓步动物（水熊虫）——在脱水休眠状态且免受紫外线直射的条件下，有望在火星环境中存活超过一千年。然而实验同时发现，火星表层土壤（风化层）不仅本身对水熊虫具有毒性，还会显著加剧辐射损伤，这一发现为评估地球生命在外星环境的生存极限提供了重要参考。",
+      "paragraphs": [
+        "A microscopic animal barely larger than a punctuation mark could help scientists understand how life might survive beyond Earth. Known as tardigrades, these remarkably resilient creatures can withstand extreme temperatures, prolonged starvation, the vacuum of space, and a host of other conditions that would kill most living organisms.",
+        "However, even these extraordinary survivors have their limits. An international study co-led by researchers at Penn State Altoona found that radiation and minerals on the Martian surface pose significant threats to tardigrades. Despite these challenges, the researchers estimate that the tiny animals could survive on Mars for more than 1,000 years if they remain dormant and receive adequate protection from ultraviolet radiation.",
+        "Tardigrades are commonly known as “water bears” because of their plump bodies, clawed limbs, and lumbering movements when viewed under a microscope. Understanding how these animals cope with extraterrestrial environments could eventually help scientists develop strategies to protect humans on Mars.",
+        "“Tardigrades are so good at surviving extreme conditions that it gives us, as researchers, an endpoint of survival for terrestrial life,” said Corien Bakermans, professor of microbiology at Penn State Altoona and author of the study published in Astrobiology. “If we can understand how the hardiest organisms survive in these extreme conditions — like those on Mars — it gives us a framework for how less hardy organisms, including humans, might or might not survive. It also helps us understand how terrestrial organisms might impact extraterrestrial spaces.”",
+        "In previous research, the team discovered that a mixture of minerals designed to mimic the material covering the Martian surface, known as regolith, reduced tardigrade activity. However, washing the simulated regolith with water helped lessen its harmful effects.",
+        "For the latest study, the researchers used the same mineral mixture while also subjecting the animals to radiation and atmospheric conditions similar to those on Mars. Importantly, the tardigrades entered the experiments in a dormant form known as a tun. In this state, the animals lose much of their body water, curl up, and dramatically reduce their metabolic activity, allowing them to endure conditions they could not normally survive.",
+        "To investigate how the animals would respond to Mars, the scientists placed nearly 6,000 dehydrated tardigrades into several experimental containers. One contained soil from Earth and was exposed to Earth’s atmosphere, providing a comparison for the other samples. The remaining containers held a simulated Martian regolith known as MGS-1.",
+        "Over 28 days, the researchers exposed these samples to ultraviolet radiation, a simulated Martian atmosphere consisting primarily of carbon dioxide, or a combination of both. After the exposure period, the researchers rehydrated the tardigrades for 24 hours and examined them for signs of activity.",
+        "Surprisingly, the simulated Martian atmosphere had no significant effect on survival. Bakermans suggested that the extremely low oxygen content of the atmosphere may actually help preserve tardigrades while they remain dormant. “We saw no decrease in survival over four weeks,” she said.",
+        "Although the atmosphere appeared relatively harmless, both radiation and simulated Martian regolith significantly reduced tardigrade survival. Their effects were particularly damaging when combined.",
+        "As radiation doses increased, fewer tardigrades became active following rehydration. Only a small number survived the highest dose tested, which was 6,000 grays, a unit of absorbed radiation dose. According to Bakermans, accumulating even half that radiation dose on Mars would take approximately 39,000 years. The researchers selected 6,000 grays as their upper exposure limit because it represents the highest known lethal radiation dose for dormant tardigrades.",
+        "The experiments also revealed that more tardigrades survived in MGS-1 that had been washed with water. This finding reinforces the team’s earlier research suggesting that the simulated Martian surface material contains something harmful to the animals.",
+        "The lowest survival rates occurred among tardigrades exposed to both radiation and simulated regolith. Bakermans explained that the mineral mixture may intensify the damaging effects of radiation. “The only significant synergy identified was exacerbation of radiation sensitivity by regolith type, and the result is that tuns in unwashed MGS-1 were more sensitive to radiation,” she said.",
+        "Using the experimental results, the researchers developed a statistical model to determine which environmental factors were most likely to influence tardigrade survival over extended periods. Their analysis suggests that dormant tardigrades could endure the Martian environment for more than a millennium with sufficient protection from ultraviolet radiation. Returning to an active state, however, could be much more difficult because of the potentially harmful substances in Martian regolith.",
+        "“The data suggest that dehydrated tardigrades could survive long times on Mars — more than 1,000 years — when adequately shielded from UV, but would have difficulty surviving in regolith upon hydration, especially if the regolith is not washed to reduce toxicity,” Bakermans said.",
+        "She cautioned that although scientists aim to reproduce Martian regolith as accurately as possible, the simulated material may differ from the actual mineral composition of the planet’s surface. Even so, these data complement previous work on tardigrade survival and demonstrate the extreme hardiness of their tun state on Mars."
+      ],
+      "paragraphAnalyses": [
+        {
+          "index": 0,
+          "translationZh": "一种几乎不比标点符号大多少的微观动物，或许能帮助科学家理解生命如何在地球之外存续。这种被称为“缓步动物”（tardigrades）的生物极具韧性，能够承受极端温度、长期饥饿、太空真空以及足以杀死绝大多数生物体的一系列严苛环境。",
+          "grammar": {
+            "sentence": "Known as tardigrades, these remarkably resilient creatures can withstand extreme temperatures, prolonged starvation, the vacuum of space, and a host of other conditions that would kill most living organisms.",
+            "breakdown": "主干：these remarkably resilient creatures can withstand...；句首过去分词短语 Known as tardigrades 作状语；withstand 后接四个并列宾语，最后一个由 that 引导的定语从句修饰 conditions，其中 would kill 表达虚拟/假设性后果；a host of 意为“一大批、许多”。"
+          }
+        },
+        {
+          "index": 1,
+          "translationZh": "然而，即便是这些非凡的幸存者也有其极限。宾夕法尼亚州立大学阿尔图纳分校研究人员共同领导的一项国际研究发现，火星表面的辐射和矿物质对缓步动物构成重大威胁。尽管面临这些挑战，研究人员估算，只要它们保持休眠状态并获得足够的紫外线防护，这些微小动物就能在火星上存活超过 1,000 年。",
+          "grammar": {
+            "sentence": "Despite these challenges, the researchers estimate that the tiny animals could survive on Mars for more than 1,000 years if they remain dormant and receive adequate protection from ultraviolet radiation.",
+            "breakdown": "主干：the researchers estimate that...；句首 Despite these challenges 作让步状语；that 引导宾语从句，内部嵌套 if 引导的条件状语从句，由 and 连接两个并列谓语 remain dormant 和 receive adequate protection。"
+          }
+        },
+        {
+          "index": 2,
+          "translationZh": "由于在显微镜下看起来身躯圆胖、四肢带爪且步态笨拙，缓步动物常被称为“水熊虫”。了解这些动物如何应对地外环境，最终可能有助于科学家制定在火星上保护人类的策略。",
+          "grammar": null
+        },
+        {
+          "index": 3,
+          "translationZh": "“缓步动物在极端条件下的生存能力如此出色，为我们研究人员提供了陆地生命生存极限的参照终点，”宾夕法尼亚州立大学阿尔图纳分校微生物学教授、发表于《天体生物学》的该研究作者科里恩·贝克曼斯表示，“如果我们能理解最顽强的生物如何在火星这样的极端环境中存活，就能为我们提供一个框架，推演包括人类在内的耐受力较弱的生物能否生存。这也有助于我们了解地球生物可能对地外空间产生何种影响。”",
+          "grammar": {
+            "sentence": "Tardigrades are so good at surviving extreme conditions that it gives us, as researchers, an endpoint of survival for terrestrial life.",
+            "breakdown": "so... that... 引导结果状语从句；as researchers 为插入语限定 us 的身份；terrestrial life（地球生命）与后文的 extraterrestrial spaces（地外空间）形成精准的词根对照（terra- 地球 / extra- 之外）。"
+          }
+        },
+        {
+          "index": 4,
+          "translationZh": "在先前的研究中，该团队发现一种旨在模拟火星表层物质（称为风化层）的矿物混合物会降低缓步动物的活动能力；不过，用水冲洗模拟风化层有助于减轻其有害影响。",
+          "grammar": {
+            "sentence": "In previous research, the team discovered that a mixture of minerals designed to mimic the material covering the Martian surface, known as regolith, reduced tardigrade activity.",
+            "breakdown": "主干：the team discovered that a mixture of minerals... reduced tardigrade activity；过去分词短语 designed to mimic... 和现在分词短语 covering the Martian surface 层层后置修饰，两个逗号间的 known as regolith 作插入定语解释专业术语。"
+          }
+        },
+        {
+          "index": 5,
+          "translationZh": "在最新研究中，研究人员使用了相同的矿物混合物，同时让这些动物经受类似于火星的辐射与大气条件。关键在于，缓步动物是以一种被称为“桶状休眠态”（tun）的休眠形式进入实验的。在这种状态下，它们会排出体内大部分水分、蜷缩成团并大幅降低新陈代谢活动，从而得以熬过正常状态下无法承受的极端条件。",
+          "grammar": {
+            "sentence": "In this state, the animals lose much of their body water, curl up, and dramatically reduce their metabolic activity, allowing them to endure conditions they could not normally survive.",
+            "breakdown": "主干由三个并列谓语构成（lose..., curl up, and... reduce...）；逗号后现在分词短语 allowing them to endure... 作结果状语；conditions 后省略关系代词 that/which 接定语从句。"
+          }
+        },
+        {
+          "index": 6,
+          "translationZh": "为了探究这些动物对火星环境的反应，科学家将近 6,000 只脱水缓步动物放入多个实验容器中。其中一个容器装有地球土壤并暴露在地球大气中，作为其余样本的对照组；其余容器则装有名为 MGS-1 的模拟火星风化层。",
+          "grammar": null
+        },
+        {
+          "index": 7,
+          "translationZh": "在 28 天的时间里，研究人员将这些样本暴露于紫外线辐射、主要由二氧化碳组成的模拟火星大气，或两者的组合环境中。暴露期结束后，研究人员对缓步动物进行了 24 小时的复水处理，并检查它们是否恢复活动迹象。",
+          "grammar": null
+        },
+        {
+          "index": 8,
+          "translationZh": "令人惊讶的是，模拟火星大气对存活率并未产生显著影响。贝克曼斯推测，火星大气中极低的含氧量实际上可能有助于在缓步动物休眠期间保护它们。“在四周时间内，我们没有观察到存活率有任何下降，”她说。",
+          "grammar": null
+        },
+        {
+          "index": 9,
+          "translationZh": "尽管火星大气看似相对无害，但辐射和模拟火星风化层都显著降低了缓步动物的存活率，而且两者叠加时的破坏力尤为严重。",
+          "grammar": null
+        },
+        {
+          "index": 10,
+          "translationZh": "随着辐射剂量的增加，复水后恢复活力的缓步动物越来越少。只有极少数个体挺过了测试的最高剂量——6,000 戈瑞（吸收辐射剂量的单位）。据贝克曼斯称，在火星上累积哪怕一半的这一辐射剂量，也需要大约 3.9 万年。研究人员之所以选择 6,000 戈瑞作为暴露上限，是因为它代表了休眠态缓步动物已知的最高致死辐射剂量。",
+          "grammar": {
+            "sentence": "The researchers selected 6,000 grays as their upper exposure limit because it represents the highest known lethal radiation dose for dormant tardigrades.",
+            "breakdown": "主干：The researchers selected 6,000 grays as...；because 引导原因状语从句，解释实验参数设定的科学依据；highest known lethal radiation dose 为多形容词叠加修饰中心名词 dose。"
+          }
+        },
+        {
+          "index": 11,
+          "translationZh": "实验还显示，在用水冲洗过的 MGS-1 中，有更多缓步动物存活下来。这一发现进一步印证了该团队此前的研究，即模拟火星表层物质中含有对这些动物有害的成分。",
+          "grammar": {
+            "sentence": "This finding reinforces the team’s earlier research suggesting that the simulated Martian surface material contains something harmful to the animals.",
+            "breakdown": "主干：This finding reinforces the team’s earlier research；现在分词短语 suggesting that... 作后置定语修饰 research；形容词短语 harmful to the animals 后置修饰不定代词 something。"
+          }
+        },
+        {
+          "index": 12,
+          "translationZh": "存活率最低的是同时暴露在辐射和模拟风化层下的缓步动物。贝克曼斯解释说，矿物混合物可能会加剧辐射的破坏作用。“我们发现的唯一显著协同效应，是风化层类型加剧了辐射敏感性，结果就是处于未冲洗 MGS-1 中的休眠体对辐射更为敏感，”她说。",
+          "grammar": null
+        },
+        {
+          "index": 13,
+          "translationZh": "利用实验结果，研究人员构建了一个统计模型，以确定哪些环境因素最有可能在长时间尺度上影响缓步动物的生存。他们的分析表明，只要有足够的紫外线防护，休眠态缓步动物可以在火星环境中熬过一千年以上；但要重新恢复活跃状态则可能困难得多，因为火星风化层中存在潜在有害物质。",
+          "grammar": {
+            "sentence": "Their analysis suggests that dormant tardigrades could endure the Martian environment for more than a millennium with sufficient protection from ultraviolet radiation.",
+            "breakdown": "主干：Their analysis suggests that...；that 引导宾语从句，with sufficient protection from... 介词短语作条件状语，简洁替代 if they have sufficient protection。"
+          }
+        },
+        {
+          "index": 14,
+          "translationZh": "“数据表明，脱水缓步动物在充分屏蔽紫外线的情况下可以在火星上存活很长时间——超过 1,000 年——但在复水后将很难在风化层中存活，尤其是如果风化层未经冲洗以降低毒性的话，”贝克曼斯说。",
+          "grammar": null
+        },
+        {
+          "index": 15,
+          "translationZh": "她提醒道，尽管科学家力求尽可能精确地还原火星风化层，但模拟材料仍可能与火星表面实际的矿物成分存在差异。即便如此，这些数据补充了此前关于缓步动物生存能力的研究，并证明了其休眠态在火星上的极强耐受力。",
+          "grammar": {
+            "sentence": "She cautioned that although scientists aim to reproduce Martian regolith as accurately as possible, the simulated material may differ from the actual mineral composition of the planet’s surface.",
+            "breakdown": "主干：She cautioned that...；that 引导宾语从句，内部嵌套 although 引导的让步状语从句，体现科研报告对实验局限性的审慎态度；differ from 为核心对比动词搭配。"
+          }
+        }
+      ],
+      "vocabulary": {
+        "resilient": {
+          "word": "resilient",
+          "lemma": "resilient",
+          "forms": [
+            "resilient"
+          ],
+          "phoneticUK": "/rɪˈzɪl.jənt/",
+          "phoneticUS": "/rɪˈzɪl.jənt/",
+          "pos": "adj.",
+          "meaningZh": "有韧性的，适应力强的，能迅速恢复的（雅思阅读与写作形容生物、经济或心理抗压的高频褒义词）",
+          "mnemonic": "re-（回）+ sil（跳，同 salient）+ -ient → 被压下去还能弹回来的，即“有韧性的”。",
+          "synonyms": [
+            "tough",
+            "hardy",
+            "robust",
+            "adaptable"
+          ],
+          "collocations": [
+            "remarkably resilient",
+            "resilient creatures",
+            "resilient ecosystem"
+          ]
+        },
+        "prolonged": {
+          "word": "prolonged",
+          "lemma": "prolonged",
+          "forms": [
+            "prolonged"
+          ],
+          "phoneticUK": "/prəˈlɒŋd/",
+          "phoneticUS": "/prəˈlɑːŋd/",
+          "pos": "adj.",
+          "meaningZh": "长期的，持续很久的，拖延的（常修饰饥饿、干旱、暴露或压力）",
+          "mnemonic": "pro-（向前）+ long（长）+ -ed → 向前拉得很长的，即“长期的”。",
+          "synonyms": [
+            "extended",
+            "sustained",
+            "protracted",
+            "lengthy"
+          ],
+          "collocations": [
+            "prolonged starvation",
+            "prolonged exposure",
+            "prolonged period"
+          ]
+        },
+        "dormant": {
+          "word": "dormant",
+          "lemma": "dormant",
+          "forms": [
+            "dormant"
+          ],
+          "phoneticUK": "/ˈdɔː.mənt/",
+          "phoneticUS": "/ˈdɔːr.mənt/",
+          "pos": "adj.",
+          "meaningZh": "休眠的，蛰伏的，暂停活动的（生物学、火山学与经济类雅思阅读高频词）",
+          "mnemonic": "词根 dorm-（睡眠，同 dormitory 宿舍）+ -ant → 正在沉睡的，即“休眠的”。",
+          "synonyms": [
+            "inactive",
+            "hibernating",
+            "latent",
+            "quiescent"
+          ],
+          "collocations": [
+            "remain dormant",
+            "dormant state",
+            "dormant volcano"
+          ]
+        },
+        "adequate": {
+          "word": "adequate",
+          "lemma": "adequate",
+          "forms": [
+            "adequate",
+            "adequately"
+          ],
+          "phoneticUK": "/ˈæd.ə.kwət/",
+          "phoneticUS": "/ˈæd.ə.kwət/",
+          "pos": "adj.",
+          "meaningZh": "足够的，充分的，胜任的（雅思读写替代 enough 的标准学术词汇）",
+          "mnemonic": "ad-（去）+ equ（相等，同 equal）+ -ate → 刚好达到同等需求标准的，即“足够的”。",
+          "synonyms": [
+            "sufficient",
+            "ample",
+            "satisfactory",
+            "enough"
+          ],
+          "collocations": [
+            "adequate protection",
+            "adequately shielded",
+            "adequate resources"
+          ]
+        },
+        "extraterrestrial": {
+          "word": "extraterrestrial",
+          "lemma": "extraterrestrial",
+          "forms": [
+            "extraterrestrial"
+          ],
+          "phoneticUK": "/ˌek.strə.təˈres.tri.əl/",
+          "phoneticUS": "/ˌek.strə.təˈres.tri.əl/",
+          "pos": "adj.",
+          "meaningZh": "地球以外的，地外的，天外的",
+          "mnemonic": "extra-（在……之外）+ terr（土地、地球）+ -estrial → 地球之外的。",
+          "synonyms": [
+            "off-world",
+            "alien",
+            "outer-space",
+            "cosmic"
+          ],
+          "collocations": [
+            "extraterrestrial environments",
+            "extraterrestrial life",
+            "extraterrestrial spaces"
+          ]
+        },
+        "terrestrial": {
+          "word": "terrestrial",
+          "lemma": "terrestrial",
+          "forms": [
+            "terrestrial"
+          ],
+          "phoneticUK": "/təˈres.tri.əl/",
+          "phoneticUS": "/təˈres.tri.əl/",
+          "pos": "adj.",
+          "meaningZh": "地球的，陆生的，陆地的（与 extraterrestrial / marine 相对）",
+          "mnemonic": "词根 terr-（土地、地球，同 terrain 地形）+ -estrial → 属于地球/陆地的。",
+          "synonyms": [
+            "earthly",
+            "land-based",
+            "planetary",
+            "earth-bound"
+          ],
+          "collocations": [
+            "terrestrial life",
+            "terrestrial organisms",
+            "terrestrial ecosystems"
+          ]
+        },
+        "hardiest": {
+          "word": "hardy",
+          "lemma": "hardy",
+          "forms": [
+            "hardy",
+            "hardier",
+            "hardiest",
+            "hardiness"
+          ],
+          "phoneticUK": "/ˈhɑː.di/",
+          "phoneticUS": "/ˈhɑːr.di/",
+          "pos": "adj.",
+          "meaningZh": "耐寒的，能吃苦耐劳的，顽强的（多用于形容能在恶劣气候下存活的动植物）",
+          "mnemonic": "hard（坚硬的、艰难的）+ -y → 经得起艰难环境考验的，即“顽强的”。",
+          "synonyms": [
+            "robust",
+            "resilient",
+            "rugged",
+            "sturdy"
+          ],
+          "collocations": [
+            "hardiest organisms",
+            "extreme hardiness",
+            "hardy plants"
+          ]
+        },
+        "mimic": {
+          "word": "mimic",
+          "lemma": "mimic",
+          "forms": [
+            "mimic",
+            "mimicked",
+            "mimics",
+            "mimicking"
+          ],
+          "phoneticUK": "/ˈmɪm.ɪk/",
+          "phoneticUS": "/ˈmɪm.ɪk/",
+          "pos": "v.",
+          "meaningZh": "模仿，模拟（科研语境常指用人工材料“模拟”自然环境或生物结构）",
+          "mnemonic": "联想哑剧（mime）→ 模仿他人的动作神态，即“模拟、模仿”。",
+          "synonyms": [
+            "imitate",
+            "simulate",
+            "replicate",
+            "emulate"
+          ],
+          "collocations": [
+            "mimic the material",
+            "closely mimic",
+            "mimic natural conditions"
+          ]
+        },
+        "subjecting": {
+          "word": "subject",
+          "lemma": "subject",
+          "forms": [
+            "subject",
+            "subjected",
+            "subjects",
+            "subjecting"
+          ],
+          "phoneticUK": "/səbˈdʒekt/",
+          "phoneticUS": "/səbˈdʒekt/",
+          "pos": "v.",
+          "meaningZh": "使经受，使遭受（常与介词 to 搭配：subject A to B，作动词时重音在第二音节）",
+          "mnemonic": "sub-（在下面）+ ject（扔）→ 扔到某种条件或压力下面去经受考验。",
+          "synonyms": [
+            "expose",
+            "submit",
+            "put through",
+            "undergo"
+          ],
+          "collocations": [
+            "subject to radiation",
+            "subject to extreme heat",
+            "subject to testing"
+          ]
+        },
+        "metabolic": {
+          "word": "metabolic",
+          "lemma": "metabolic",
+          "forms": [
+            "metabolic"
+          ],
+          "phoneticUK": "/ˌmet.əˈbɒl.ɪk/",
+          "phoneticUS": "/ˌmet̬.əˈbɑː.lɪk/",
+          "pos": "adj.",
+          "meaningZh": "新陈代谢的（名词为 metabolism）",
+          "mnemonic": "meta-（变化）+ bol（转化）+ -ic → 体内物质与能量转化的。",
+          "synonyms": [
+            "physiological",
+            "biological",
+            "biochemical"
+          ],
+          "collocations": [
+            "metabolic activity",
+            "metabolic rate",
+            "metabolic health"
+          ]
+        },
+        "endure": {
+          "word": "endure",
+          "lemma": "endure",
+          "forms": [
+            "endure",
+            "endured",
+            "endures",
+            "enduring"
+          ],
+          "phoneticUK": "/ɪnˈdʒʊər/",
+          "phoneticUS": "/ɪnˈdʊr/",
+          "pos": "v.",
+          "meaningZh": "忍受，经受住，持久存在",
+          "mnemonic": "en-（使）+ dur（坚硬、持久，同 durable）+ -e → 咬牙坚持挺过去，即“忍受、经受住”。",
+          "synonyms": [
+            "withstand",
+            "survive",
+            "tolerate",
+            "bear"
+          ],
+          "collocations": [
+            "endure extreme conditions",
+            "endure the Martian environment",
+            "endure hardship"
+          ]
+        },
+        "dehydrated": {
+          "word": "dehydrated",
+          "lemma": "dehydrate",
+          "forms": [
+            "dehydrate",
+            "dehydrated",
+            "dehydrates",
+            "dehydrating"
+          ],
+          "phoneticUK": "/ˌdiː.haɪˈdreɪ.tɪd/",
+          "phoneticUS": "/ˌdiːˈhaɪ.dreɪ.t̬ɪd/",
+          "pos": "adj.",
+          "meaningZh": "脱水的，干化的（与后文 rehydrated“复水的”形成精准词根对照）",
+          "mnemonic": "de-（去除）+ hydr（水，同 hydrate / hydrogen）+ -ated → 把水分去掉的。",
+          "synonyms": [
+            "desiccated",
+            "dried",
+            "parched",
+            "water-depleted"
+          ],
+          "collocations": [
+            "dehydrated tardigrades",
+            "severely dehydrated",
+            "become dehydrated"
+          ]
+        },
+        "simulated": {
+          "word": "simulate",
+          "lemma": "simulate",
+          "forms": [
+            "simulate",
+            "simulated",
+            "simulates",
+            "simulating"
+          ],
+          "phoneticUK": "/ˈsɪm.jə.leɪt/",
+          "phoneticUS": "/ˈsɪm.jə.leɪt/",
+          "pos": "v.",
+          "meaningZh": "模拟，仿真（实验科学中指人工重现真实环境，如 simulated Martian atmosphere）",
+          "mnemonic": "词根 simil-（相似，同 similar）+ -ate → 造出极其相似的环境，即“模拟”。",
+          "synonyms": [
+            "replicate",
+            "imitate",
+            "reproduce",
+            "emulate"
+          ],
+          "collocations": [
+            "simulated regolith",
+            "simulated atmosphere",
+            "computer-simulated"
+          ]
+        },
+        "lethal": {
+          "word": "lethal",
+          "lemma": "lethal",
+          "forms": [
+            "lethal"
+          ],
+          "phoneticUK": "/ˈliː.θəl/",
+          "phoneticUS": "/ˈliː.θəl/",
+          "pos": "adj.",
+          "meaningZh": "致命的，致死的（比 deadly 更偏医学/科研正式用语）",
+          "mnemonic": "源自希腊神话忘川河 Lethe（死亡遗忘之河）+ -al → 带来死亡的，即“致命的”。",
+          "synonyms": [
+            "fatal",
+            "deadly",
+            "mortal",
+            "life-threatening"
+          ],
+          "collocations": [
+            "lethal radiation dose",
+            "potentially lethal",
+            "lethal weapon"
+          ]
+        },
+        "reinforces": {
+          "word": "reinforce",
+          "lemma": "reinforce",
+          "forms": [
+            "reinforce",
+            "reinforced",
+            "reinforces",
+            "reinforcing"
+          ],
+          "phoneticUK": "/ˌriː.ɪnˈfɔːs/",
+          "phoneticUS": "/ˌriː.ɪnˈfɔːrs/",
+          "pos": "v.",
+          "meaningZh": "加强，印证，巩固（科研文章常指新发现“进一步印证”先前结论）",
+          "mnemonic": "re-（再次）+ in-（使）+ force（力量）→ 再次注入力量加固，即“加强、印证”。",
+          "synonyms": [
+            "strengthen",
+            "corroborate",
+            "confirm",
+            "bolster"
+          ],
+          "collocations": [
+            "reinforce earlier research",
+            "reinforce evidence",
+            "mutually reinforce"
+          ]
+        },
+        "intensify": {
+          "word": "intensify",
+          "lemma": "intensify",
+          "forms": [
+            "intensify",
+            "intensified",
+            "intensifies",
+            "intensifying"
+          ],
+          "phoneticUK": "/ɪnˈten.sɪ.faɪ/",
+          "phoneticUS": "/ɪnˈten.sə.faɪ/",
+          "pos": "v.",
+          "meaningZh": "加剧，增强，使更剧烈",
+          "mnemonic": "intense（强烈的、剧烈的）+ -ify（使……）→ 使程度更加剧烈。",
+          "synonyms": [
+            "amplify",
+            "heighten",
+            "aggravate",
+            "escalate"
+          ],
+          "collocations": [
+            "intensify damaging effects",
+            "intensify competition",
+            "rapidly intensify"
+          ]
+        },
+        "synergy": {
+          "word": "synergy",
+          "lemma": "synergy",
+          "forms": [
+            "synergy"
+          ],
+          "phoneticUK": "/ˈsɪn.ə.dʒi/",
+          "phoneticUS": "/ˈsɪn.ɚ.dʒi/",
+          "pos": "n.",
+          "meaningZh": "协同效应，增效作用（指两种因素叠加后产生 1+1>2 的综合效应）",
+          "mnemonic": "syn-（共同）+ erg（工作、能量，同 energy）+ -y → 共同发力产生的综合效应。",
+          "synonyms": [
+            "interaction",
+            "combined effect",
+            "cooperation",
+            "collaboration"
+          ],
+          "collocations": [
+            "significant synergy",
+            "create synergy",
+            "synergy between factors"
+          ]
+        },
+        "exacerbation": {
+          "word": "exacerbation",
+          "lemma": "exacerbate",
+          "forms": [
+            "exacerbate",
+            "exacerbated",
+            "exacerbates",
+            "exacerbating",
+            "exacerbation"
+          ],
+          "phoneticUK": "/ɪɡˌzæs.əˈbeɪ.ʃən/",
+          "phoneticUS": "/ɪɡˌzæs.ɚˈbeɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "恶化，加剧，加重（动词 exacerbate 是雅思写作 Task 2 替代 worsen 的顶级高分词）",
+          "mnemonic": "ex-（加强）+ acerb（尖刻、苦涩）+ -ation → 让糟糕的情况变得更苦涩严峻，即“加剧、恶化”。",
+          "synonyms": [
+            "aggravation",
+            "worsening",
+            "intensification",
+            "escalation"
+          ],
+          "collocations": [
+            "exacerbation of sensitivity",
+            "exacerbate the problem",
+            "further exacerbation"
+          ]
+        },
+        "millennium": {
+          "word": "millennium",
+          "lemma": "millennium",
+          "forms": [
+            "millennium",
+            "millennia"
+          ],
+          "phoneticUK": "/mɪˈlen.i.əm/",
+          "phoneticUS": "/mɪˈlen.i.əm/",
+          "pos": "n.",
+          "meaningZh": "一千年，千年期（注意复数形式可为 millennia 或 millenniums）",
+          "mnemonic": "mill-（千，同 millimeter 毫米）+ enn（年，同 annual）+ -ium → 一千年。",
+          "synonyms": [
+            "thousand years",
+            "epoch",
+            "era",
+            "age"
+          ],
+          "collocations": [
+            "more than a millennium",
+            "turn of the millennium",
+            "for millennia"
+          ]
+        },
+        "toxicity": {
+          "word": "toxicity",
+          "lemma": "toxicity",
+          "forms": [
+            "toxicity"
+          ],
+          "phoneticUK": "/tɒkˈsɪs.ə.ti/",
+          "phoneticUS": "/tɑːkˈsɪs.ə.t̬i/",
+          "pos": "n.",
+          "meaningZh": "毒性，有毒程度（形容词为 toxic）",
+          "mnemonic": "toxic（有毒的）+ -ity（名词后缀）→ 毒性。",
+          "synonyms": [
+            "poisonousness",
+            "harmfulness",
+            "virulence",
+            "hazard"
+          ],
+          "collocations": [
+            "reduce toxicity",
+            "high toxicity",
+            "chemical toxicity"
+          ]
+        },
+        "cautioned": {
+          "word": "caution",
+          "lemma": "caution",
+          "forms": [
+            "caution",
+            "cautioned",
+            "cautions",
+            "cautioning"
+          ],
+          "phoneticUK": "/ˈkɔː.ʃən/",
+          "phoneticUS": "/ˈkɑː.ʃən/",
+          "pos": "v.",
+          "meaningZh": "提醒，告诫，谨慎指出（科研报道结尾引出研究局限性时的标志性动词）",
+          "mnemonic": "名词是“小心谨慎”，作动词即“告诫别人要保持谨慎”。",
+          "synonyms": [
+            "warn",
+            "advise",
+            "remind",
+            "caveat"
+          ],
+          "collocations": [
+            "cautioned that",
+            "exercise caution",
+            "urge caution"
+          ]
+        },
+        "complement": {
+          "word": "complement",
+          "lemma": "complement",
+          "forms": [
+            "complement",
+            "complemented",
+            "complements",
+            "complementing"
+          ],
+          "phoneticUK": "/ˈkɒm.plɪ.ment/",
+          "phoneticUS": "/ˈkɑːm.plə.ment/",
+          "pos": "v.",
+          "meaningZh": "补充，与……相辅相成（注意与 compliment“赞美”拼写区分：e 代表 complete 补全）",
+          "mnemonic": "与 complete（完整）同源 → 补足使之完整，即“补充、互补”。",
+          "synonyms": [
+            "supplement",
+            "enhance",
+            "round out",
+            "corroborate"
+          ],
+          "collocations": [
+            "complement previous work",
+            "complement each other",
+            "perfectly complement"
+          ]
+        }
+      },
+      "quizzes": [
+        {
+          "id": 1,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "Exposing dormant tardigrades to the simulated Martian atmosphere alone caused a sharp decline in their survival rate over four weeks.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 9 段（¶9）明确指出：“Surprisingly, the simulated Martian atmosphere had no significant effect on survival... ‘We saw no decrease in survival over four weeks,’ she said.”（模拟火星大气对存活率没有显著影响，四周内未观察到存活率下降），与题干中的“caused a sharp decline”完全相反。"
+        },
+        {
+          "id": 2,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "Washing the simulated Martian regolith (MGS-1) with water improved tardigrade survival compared with unwashed samples.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 0,
+          "explanationZh": "答案为 TRUE。原文第 5 段（¶5）与第 12 段（¶12）均明确指出：“washing the simulated regolith with water helped lessen its harmful effects”以及“more tardigrades survived in MGS-1 that had been washed with water”，与题干表述完全一致。"
+        },
+        {
+          "id": 3,
+          "type": "MULTIPLE CHOICE",
+          "question": "What did the researchers identify as the most damaging condition for dormant tardigrades in the experiment?",
+          "options": [
+            "A. Exposure to the carbon-dioxide-rich Martian atmosphere with very low oxygen.",
+            "B. The combined exposure to both ultraviolet radiation and unwashed simulated Martian regolith.",
+            "C. Rehydrating the tardigrades for 24 hours inside containers filled with Earth soil.",
+            "D. Remaining curled up in their dormant tun state for more than 28 days."
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 B。原文第 13 段（¶13）明确指出：“The lowest survival rates occurred among tardigrades exposed to both radiation and simulated regolith... tuns in unwashed MGS-1 were more sensitive to radiation.” A 项大气本身几乎无害；C 项地球土壤是对照组；D 项与全文“可休眠存活千年”相悖。"
+        }
+      ]
+    },
     {
       "id": "2026-12-18-bacteria-supermaterial-rivals-metal-replaces-plastic",
       "date": "2026-12-18",
