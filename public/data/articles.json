@@ -1,9 +1,757 @@
 {
   "meta": {
     "maxArticles": 60,
-    "updatedAt": "2026-12-19"
+    "updatedAt": "2026-12-20"
   },
   "articles": [
+    {
+      "id": "2026-12-20-volcanic-eruption-centuries-of-cold",
+      "date": "2026-12-20",
+      "section": "Environment",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261212075405.htm",
+      "author": "Swiss National Science Foundation",
+      "difficulty": "Band 7.0–7.5",
+      "title": "A single volcanic eruption could plunge Earth into centuries of cold",
+      "standfirst": "Scientists have discovered that powerful volcanic eruptions likely triggered Earth’s mysterious centuries-long cold periods by setting off a cascading series of climate disruptions.",
+      "summaryZh": "瑞士国家科学基金会资助并发表于《自然·通讯》的一项国际研究发现，过去一万两千年全新世中超过八成的冰川扩张事件，均与至少一次重大火山喷发高度重合。研究揭示，当喷发将含硫颗粒送入高层大气后，会引发北极海冰扩张、洋流转向与降雨带南移的“滚雪球”连锁反应，使气候降温持续数十年乃至数个世纪。",
+      "paragraphs": [
+        "Over the past few thousand years, Earth has experienced several mysterious cold periods that persisted for centuries. By comparing records of ancient volcanic eruptions with evidence of glacier expansion, researchers have identified a likely explanation. Under certain conditions, volcanic eruptions can set off a chain reaction that alters Earth’s climate for hundreds of years.",
+        "Earth has been in a relatively warm geological period known as the Holocene for approximately 12,000 years, following the last glacial period. Despite this generally warmer climate, the Holocene has experienced around 22 episodes of abrupt cooling. Some persisted for several centuries, causing glaciers to expand.",
+        "“Until now, there has been no convincing explanation for this phenomenon. It always seemed as though something was missing,” says Alice Paine, an SNSF-funded postdoctoral researcher based at the University of Basel. Previous explanations have included icebergs drifting southward, variations in solar activity, and shifts in ocean circulation.",
+        "Working with an international research team, Paine examined whether volcanic activity could account for these prolonged cold spells. The findings, published in the journal Nature Communications, suggest that volcanic eruptions were very likely responsible. The researchers also identified a mechanism that could explain why the cooling persisted for so long.",
+        "The researchers gathered available evidence of major volcanic eruptions throughout the Holocene from numerous sources, identifying 51 events in total. Many occurred in the western Pacific along the Pacific Ring of Fire. This region contains numerous active volcanoes, where the collision and movement of tectonic plates can generate enormous, explosive eruptions.",
+        "To establish precisely when these eruptions occurred, the team examined ice cores from both the Arctic and Antarctic and determined the ages of organic materials preserved within volcanic ash deposits. Updated age estimates for volcanic rocks provided further evidence.",
+        "The researchers compared the eruption records with the timing of prolonged cold periods during the Holocene. To reconstruct these cooling episodes, they primarily relied on evidence showing when glaciers reached their greatest extent. In particular, they examined moraines, deposits of rock debris transported by advancing glaciers.",
+        "The results revealed a striking connection: more than 80 percent of glacier advances coincided with at least one major volcanic eruption. “By combining the results of our statistical analysis with existing paleoclimate reconstructions, we are very confident that this is no coincidence. What’s more, the analysis also reconciles all the findings to date on these mechanisms,” says Paine.",
+        "The findings suggest that certain volcanic eruptions can disturb Earth’s energy balance enough to produce lasting changes in the global climate. When an eruption sends sulfur particles high into the atmosphere, they reflect a portion of incoming sunlight back into space, causing surface temperatures across the Northern Hemisphere to fall.",
+        "As temperatures decline, Arctic sea ice expands, limiting the amount of heat transferred from the ocean to the atmosphere. Ocean currents subsequently shift, as does a belt of low pressure and heavy rainfall near the equator, which moves southward. Together, these changes cause the area affected by cooling to spread.",
+        "“All these effects reinforce one another; it’s a snowball effect,” says Paine. As cooling intensifies, glaciers begin to expand, particularly in high-altitude regions such as Switzerland.",
+        "However, not every volcanic eruption can initiate this chain reaction. An eruption that is too weak may fail to deliver sulfur particles into the upper atmosphere. Surprisingly, an excessively powerful eruption can also be less effective. Its enormous plume may collapse under its own weight, preventing much of the sulfur from reaching the necessary altitude.",
+        "Paine distinguishes this mechanism from the events surrounding 1816, famously known as the “Year Without a Summer.” The eruption of Mount Tambora in what is now Indonesia caused temperatures to fall by several degrees, contributing to widespread crop failures and famines around the world. However, this cooling effect lasted only about a year, as volcanic particles eventually disappeared from the atmosphere.",
+        "During prolonged cold periods, volcanic particles initiate a much larger disruption. Once the interconnected climate processes are set in motion, they can continue reinforcing one another even after the original volcanic material is gone. “The sulfur particles simply get the snowball rolling. But their impact on the Earth system lasts for decades or even centuries, long after the particles have been washed out of the atmosphere,” Paine says.",
+        "An important unanswered question is whether a volcanic eruption could initiate a similarly prolonged cold period in the near future. Predicting such an event is particularly challenging because Earth’s climate is now undergoing unprecedented changes driven by human activity.",
+        "Some researchers argue that human-driven climate change could make Earth’s climate system more vulnerable to disruptions such as volcanic eruptions. Others suggest that the influence of an eruption might be relatively small compared with the enormous atmospheric changes already underway. “The more our climate changes, the more complex the processes become,” says Paine. “There is still a huge knowledge gap to be filled here.”"
+      ],
+      "paragraphAnalyses": [
+        {
+          "index": 0,
+          "translationZh": "过去几千年来，地球曾经历过多次持续数个世纪的神秘寒冷时期。通过将古代火山喷发记录与冰川扩张证据进行对比，研究人员找到了一个很有可能的解释：在特定条件下，火山喷发能够引发连锁反应，使地球气候在数百年内发生改变。",
+          "grammar": {
+            "sentence": "Under certain conditions, volcanic eruptions can set off a chain reaction that alters Earth’s climate for hundreds of years.",
+            "breakdown": "主干：volcanic eruptions can set off a chain reaction；set off 意为“触发、引发”；that 引导定语从句修饰 a chain reaction，简明交代全文核心机制。"
+          }
+        },
+        {
+          "index": 1,
+          "translationZh": "继上一次冰期结束后，地球在过去约 1.2 万年里一直处于被称为“全新世”的相对温暖地质时期。尽管整体气候较暖，但全新世仍经历了约 22 次突发性降温事件，其中部分持续了数个世纪并导致冰川扩张。",
+          "grammar": {
+            "sentence": "Despite this generally warmer climate, the Holocene has experienced around 22 episodes of abrupt cooling.",
+            "breakdown": "主干：the Holocene has experienced around 22 episodes of abrupt cooling；句首 Despite + 名词短语作让步状语，引出“温暖大背景”与“突发寒冷期”的学术矛盾点。"
+          }
+        },
+        {
+          "index": 2,
+          "translationZh": "“直到现在，这一现象一直没有令人信服的解释，似乎总缺少了关键一环，”瑞士国家科学基金会资助的巴塞尔大学博士后研究员爱丽丝·佩恩说道。先前的假说包括冰山南漂、太阳活动变化以及大洋环流偏移。",
+          "grammar": null
+        },
+        {
+          "index": 3,
+          "translationZh": "佩恩与一支国际研究团队合作，检验火山活动是否能解释这些持久的寒冷期。这项发表于《自然·通讯》的研究结果表明，火山喷发极有可能是罪魁祸首；研究人员还揭示了一种能够解释降温为何如此持久的机制。",
+          "grammar": {
+            "sentence": "Working with an international research team, Paine examined whether volcanic activity could account for these prolonged cold spells.",
+            "breakdown": "主干：Paine examined whether...；句首现在分词短语 Working with... 作伴随状语；whether 引导宾语从句，account for 为雅思高频核心短语，意为“解释……的原因”。"
+          }
+        },
+        {
+          "index": 4,
+          "translationZh": "研究人员从多个来源收集了整个全新世期间重大火山喷发的现有证据，共识别出 51 次事件。其中许多发生在西太平洋的环太平洋火山带——该区域遍布活火山，构造板块的碰撞与运动能够引发规模巨大、极具爆发力的喷发。",
+          "grammar": {
+            "sentence": "This region contains numerous active volcanoes, where the collision and movement of tectonic plates can generate enormous, explosive eruptions.",
+            "breakdown": "主干：This region contains numerous active volcanoes；where 引导非限制性定语从句修饰地域先行词，说明板块碰撞如何产生剧烈喷发。"
+          }
+        },
+        {
+          "index": 5,
+          "translationZh": "为了精确确定这些喷发发生的时间，研究团队分析了来自北极和南极的冰芯，并测定了保存在火山灰沉积物中有机物质的年代；更新后的火山岩年代估算也提供了进一步佐证。",
+          "grammar": null
+        },
+        {
+          "index": 6,
+          "translationZh": "研究人员将喷发记录与全新世持久寒冷期的时间节点进行了比对。为了重建这些降温阶段，他们主要依赖显示冰川达到最大范围的证据，特别是研究了冰碛——即由推进中的冰川搬运而来的岩石碎屑堆积物。",
+          "grammar": null
+        },
+        {
+          "index": 7,
+          "translationZh": "结果揭示出一个惊人的关联：超过 80% 的冰川推进与至少一次重大火山喷发时间重合。“将我们的统计分析结果与现有古气候重建结合起来，我们非常确信这绝非巧合。更重要的是，这项分析还调和了迄今为止关于这些机制的所有研究成果，”佩恩表示。",
+          "grammar": {
+            "sentence": "By combining the results of our statistical analysis with existing paleoclimate reconstructions, we are very confident that this is no coincidence.",
+            "breakdown": "主干：we are very confident that...；句首 By + 动名词短语作方式状语；that 引导形容词 confident 后的宾语从句，no coincidence 意为“绝非巧合”。"
+          }
+        },
+        {
+          "index": 8,
+          "translationZh": "研究结果表明，某些火山喷发足以扰乱地球的能量平衡，从而对全球气候造成持久改变。当喷发将含硫颗粒抛入高空大气时，这些颗粒会把一部分入射阳光反射回太空，导致北半球地表温度下降。",
+          "grammar": {
+            "sentence": "When an eruption sends sulfur particles high into the atmosphere, they reflect a portion of incoming sunlight back into space, causing surface temperatures across the Northern Hemisphere to fall.",
+            "breakdown": "主干：they reflect a portion of incoming sunlight back into space；When 引导时间/条件状语从句；句末现在分词短语 causing... to fall 作结果状语，清晰串联物理因果链。"
+          }
+        },
+        {
+          "index": 9,
+          "translationZh": "随着气温下降，北极海冰扩张，限制了海洋向大气传递的热量。随后，洋流发生偏移，赤道附近的低压与强降雨带也随之向南移动。这些变化叠加在一起，使得受降温影响的区域不断扩大。",
+          "grammar": {
+            "sentence": "Ocean currents subsequently shift, as does a belt of low pressure and heavy rainfall near the equator, which moves southward.",
+            "breakdown": "主干：Ocean currents subsequently shift；as does... 为“as + 助动词 + 主语”的倒装结构（意为“……也同样如此”），指代前文的 shift；句末 which 引导非限制性定语从句说明降雨带的移动方向。"
+          }
+        },
+        {
+          "index": 10,
+          "translationZh": "“所有这些效应相互强化，形成滚雪球效应，”佩恩说。随着降温加剧，冰川开始扩张，尤其是在瑞士等高海拔地区。",
+          "grammar": null
+        },
+        {
+          "index": 11,
+          "translationZh": "然而，并非每一次火山喷发都能触发这种连锁反应。威力过弱的喷发可能无法将含硫颗粒送入高层大气；令人惊讶的是，威力过强的喷发效果也可能大打折扣——其庞大的火山羽流可能会在自身重量下坍塌，阻碍大部分硫物质到达所需高度。",
+          "grammar": {
+            "sentence": "Its enormous plume may collapse under its own weight, preventing much of the sulfur from reaching the necessary altitude.",
+            "breakdown": "主干：Its enormous plume may collapse under its own weight；现在分词短语 preventing... from reaching... 作结果状语，说明火山喷发并非越强越能导致长效降温。"
+          }
+        },
+        {
+          "index": 12,
+          "translationZh": "佩恩将这一机制与 1816 年著名的“无夏之年”事件区分开来。当时位于今印度尼西亚境内的坦博拉火山喷发导致全球气温下降数度，引发世界各地大范围农作物歉收与饥荒；但随着火山颗粒最终从大气中消散，那次降温效应仅持续了大约一年。",
+          "grammar": null
+        },
+        {
+          "index": 13,
+          "translationZh": "而在持久的寒冷期中，火山颗粒引发的是规模大得多的系统扰动。一旦相互关联的气候过程被启动，即便最初的火山物质已经消失，它们仍能继续彼此强化。“含硫颗粒只是让雪球滚动起来，但它们对地球系统的影响会持续数十年甚至数百年，远远超过颗粒被雨水冲刷出大气的时间，”佩恩说。",
+          "grammar": {
+            "sentence": "Once the interconnected climate processes are set in motion, they can continue reinforcing one another even after the original volcanic material is gone.",
+            "breakdown": "主干：they can continue reinforcing one another；句首 Once 引导条件/时间状语从句，set in motion 为地道短语“启动、使运转起来”；even after 引导让步时间状语从句。"
+          }
+        },
+        {
+          "index": 14,
+          "translationZh": "一个尚未解答的重要问题是，火山喷发在不久的将来是否可能引发类似的持久寒冷期。预测此类事件尤为棘手，因为地球气候如今正在经历由人类活动驱动的前所未有的剧变。",
+          "grammar": null
+        },
+        {
+          "index": 15,
+          "translationZh": "部分研究人员认为，人为气候变化可能会让地球气候系统面对火山喷发等扰动时变得更加脆弱；另一些学者则认为，与当前正在发生的巨大大气变化相比，一次火山喷发的影响可能相对有限。“我们的气候变化越大，相关过程就变得越复杂，”佩恩表示，“这里仍然存在巨大的认知空白有待填补。”",
+          "grammar": {
+            "sentence": "Some researchers argue that human-driven climate change could make Earth’s climate system more vulnerable to disruptions such as volcanic eruptions.",
+            "breakdown": "主干：Some researchers argue that...；make + 宾语 + 宾补（more vulnerable to...）表达“使气候系统更容易受到……的冲击”，与下一句 Others suggest that... 构成学术讨论经典的“正反观点并置”结构。"
+          }
+        }
+      ],
+      "vocabulary": {
+        "persisted": {
+          "word": "persist",
+          "lemma": "persist",
+          "forms": [
+            "persist",
+            "persisted",
+            "persists",
+            "persisting"
+          ],
+          "phoneticUK": "/pəˈsɪst/",
+          "phoneticUS": "/pɚˈsɪst/",
+          "pos": "v.",
+          "meaningZh": "持续存在，坚持不懈（常用于形容寒冷期、趋势或问题持续很长时间）",
+          "mnemonic": "per-（自始至终）+ sist（站立）→ 从头到尾一直站着不退，即“持续、坚持”。",
+          "synonyms": [
+            "continue",
+            "endure",
+            "linger",
+            "last"
+          ],
+          "collocations": [
+            "persist for centuries",
+            "cooling persisted",
+            "persist in doing"
+          ]
+        },
+        "episodes": {
+          "word": "episode",
+          "lemma": "episode",
+          "forms": [
+            "episode",
+            "episodes"
+          ],
+          "phoneticUK": "/ˈep.ɪ.səʊd/",
+          "phoneticUS": "/ˈep.ə.soʊd/",
+          "pos": "n.",
+          "meaningZh": "（气候或历史上的）一段时期、一次事件（雅思科学阅读高频词，并非仅指电视剧“一集”）",
+          "mnemonic": "epi-（在旁边/插入）+ sode（道路）→ 漫长历史长河中插入的一段插曲或时期。",
+          "synonyms": [
+            "period",
+            "event",
+            "phase",
+            "occurrence"
+          ],
+          "collocations": [
+            "episodes of abrupt cooling",
+            "cooling episodes",
+            "brief episode"
+          ]
+        },
+        "abrupt": {
+          "word": "abrupt",
+          "lemma": "abrupt",
+          "forms": [
+            "abrupt"
+          ],
+          "phoneticUK": "/əˈbrʌpt/",
+          "phoneticUS": "/əˈbrʌpt/",
+          "pos": "adj.",
+          "meaningZh": "突然的，急剧的，骤然的（气候类文章常用以修饰降温或转折）",
+          "mnemonic": "ab-（离开）+ rupt（断裂，同 erupt 喷发）→ 突然断开转折，即“突然的、骤然的”。",
+          "synonyms": [
+            "sudden",
+            "sharp",
+            "rapid",
+            "precipitous"
+          ],
+          "collocations": [
+            "abrupt cooling",
+            "abrupt shift",
+            "come to an abrupt end"
+          ]
+        },
+        "convincing": {
+          "word": "convincing",
+          "lemma": "convincing",
+          "forms": [
+            "convincing"
+          ],
+          "phoneticUK": "/kənˈvɪn.sɪŋ/",
+          "phoneticUS": "/kənˈvɪn.sɪŋ/",
+          "pos": "adj.",
+          "meaningZh": "令人信服的，有说服力的",
+          "mnemonic": "con-（彻底）+ vinc（征服，同 victory）+ -ing → 彻底征服别人心智的，即“令人信服的”。",
+          "synonyms": [
+            "compelling",
+            "persuasive",
+            "credible",
+            "plausible"
+          ],
+          "collocations": [
+            "convincing explanation",
+            "convincing evidence",
+            "sound convincing"
+          ]
+        },
+        "variations": {
+          "word": "variation",
+          "lemma": "variation",
+          "forms": [
+            "variation",
+            "variations"
+          ],
+          "phoneticUK": "/ˌveə.riˈeɪ.ʃən/",
+          "phoneticUS": "/ˌver.iˈeɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "变化，变动，差异（雅思图表小作文与科学阅读核心词汇）",
+          "mnemonic": "vary（变化）+ -ation（名词后缀）→ 变化、波动。",
+          "synonyms": [
+            "fluctuation",
+            "change",
+            "shift",
+            "difference"
+          ],
+          "collocations": [
+            "variations in solar activity",
+            "seasonal variation",
+            "regional variations"
+          ]
+        },
+        "circulation": {
+          "word": "circulation",
+          "lemma": "circulation",
+          "forms": [
+            "circulation"
+          ],
+          "phoneticUK": "/ˌsɜː.kjəˈleɪ.ʃən/",
+          "phoneticUS": "/ˌsɝː.kjəˈleɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "环流，循环，流通（ocean circulation 为地理气候类雅思核心词组“大洋环流”）",
+          "mnemonic": "circul（圆圈）+ -ation → 周而复始地绕圈流动，即“循环、环流”。",
+          "synonyms": [
+            "flow",
+            "movement",
+            "cycle",
+            "current"
+          ],
+          "collocations": [
+            "ocean circulation",
+            "blood circulation",
+            "atmospheric circulation"
+          ]
+        },
+        "prolonged": {
+          "word": "prolonged",
+          "lemma": "prolonged",
+          "forms": [
+            "prolonged"
+          ],
+          "phoneticUK": "/prəˈlɒŋd/",
+          "phoneticUS": "/prəˈlɑːŋd/",
+          "pos": "adj.",
+          "meaningZh": "持久的，长期的，旷日持久的",
+          "mnemonic": "pro-（向前）+ long（长）+ -ed → 拉长延续很久的。",
+          "synonyms": [
+            "extended",
+            "sustained",
+            "protracted",
+            "lengthy"
+          ],
+          "collocations": [
+            "prolonged cold spells",
+            "prolonged period",
+            "prolonged drought"
+          ]
+        },
+        "mechanism": {
+          "word": "mechanism",
+          "lemma": "mechanism",
+          "forms": [
+            "mechanism",
+            "mechanisms"
+          ],
+          "phoneticUK": "/ˈmek.ə.nɪ.zəm/",
+          "phoneticUS": "/ˈmek.ə.nɪ.zəm/",
+          "pos": "n.",
+          "meaningZh": "机制，机理，运作方式（科学解释类阅读最高频核心名词之一）",
+          "mnemonic": "mechan（机械、结构）+ -ism → 像精密机械一样环环相扣的“运作机制”。",
+          "synonyms": [
+            "process",
+            "system",
+            "pathway",
+            "workings"
+          ],
+          "collocations": [
+            "identify a mechanism",
+            "cooling mechanism",
+            "feedback mechanism"
+          ]
+        },
+        "collision": {
+          "word": "collision",
+          "lemma": "collision",
+          "forms": [
+            "collision",
+            "collisions"
+          ],
+          "phoneticUK": "/kəˈlɪʒ.ən/",
+          "phoneticUS": "/kəˈlɪʒ.ən/",
+          "pos": "n.",
+          "meaningZh": "碰撞，相撞，冲突（地质学指构造板块的“碰撞”）",
+          "mnemonic": "col-（共同）+ lis（撞击，同 collide）+ -ion → 撞到一起，即“碰撞”。",
+          "synonyms": [
+            "impact",
+            "crash",
+            "clash",
+            "convergence"
+          ],
+          "collocations": [
+            "collision of tectonic plates",
+            "head-on collision",
+            "on a collision course"
+          ]
+        },
+        "reconstruct": {
+          "word": "reconstruct",
+          "lemma": "reconstruct",
+          "forms": [
+            "reconstruct",
+            "reconstructed",
+            "reconstructs",
+            "reconstructing",
+            "reconstructions"
+          ],
+          "phoneticUK": "/ˌriː.kənˈstrʌkt/",
+          "phoneticUS": "/ˌriː.kənˈstrʌkt/",
+          "pos": "v.",
+          "meaningZh": "重建，复原（古气候学与考古学核心动词，指依据零散证据还原历史面貌）",
+          "mnemonic": "re-（重新）+ construct（建造）→ 重新拼凑复原。",
+          "synonyms": [
+            "rebuild",
+            "recreate",
+            "restore",
+            "piece together"
+          ],
+          "collocations": [
+            "reconstruct cooling episodes",
+            "paleoclimate reconstructions",
+            "reconstruct history"
+          ]
+        },
+        "debris": {
+          "word": "debris",
+          "lemma": "debris",
+          "forms": [
+            "debris"
+          ],
+          "phoneticUK": "/ˈdeb.riː/",
+          "phoneticUS": "/dəˈbriː/",
+          "pos": "n.",
+          "meaningZh": "碎屑，残骸，瓦砾（不可数名词，注意末尾字母 s 不发音）",
+          "mnemonic": "源自法语“打碎的残片”→ 冰川搬运的“岩石碎屑”或太空垃圾。",
+          "synonyms": [
+            "fragments",
+            "rubble",
+            "remains",
+            "detritus"
+          ],
+          "collocations": [
+            "rock debris",
+            "volcanic debris",
+            "space debris"
+          ]
+        },
+        "coincided": {
+          "word": "coincide",
+          "lemma": "coincide",
+          "forms": [
+            "coincide",
+            "coincided",
+            "coincides",
+            "coinciding",
+            "coincidence"
+          ],
+          "phoneticUK": "/ˌkəʊ.ɪnˈsaɪd/",
+          "phoneticUS": "/ˌkoʊ.ɪnˈsaɪd/",
+          "pos": "v.",
+          "meaningZh": "同时发生，时间重合，一致（固定搭配 coincide with）",
+          "mnemonic": "co-（共同）+ in-（落入）+ cid（落下，同 incident）→ 刚好落在同一时间点上，即“重合”。",
+          "synonyms": [
+            "overlap",
+            "correspond",
+            "align",
+            "concur"
+          ],
+          "collocations": [
+            "coincide with an eruption",
+            "no coincidence",
+            "coincide closely"
+          ]
+        },
+        "reconciles": {
+          "word": "reconcile",
+          "lemma": "reconcile",
+          "forms": [
+            "reconcile",
+            "reconciled",
+            "reconciles",
+            "reconciling"
+          ],
+          "phoneticUK": "/ˈrek.ən.saɪl/",
+          "phoneticUS": "/ˈrek.ən.saɪl/",
+          "pos": "v.",
+          "meaningZh": "调和，使一致，使兼容（科研语境指把先前看似矛盾的多项研究发现统一起来）",
+          "mnemonic": "re-（再次）+ con-（共同）+ cil（召唤）→ 把各方拉到一起达成一致，即“调和”。",
+          "synonyms": [
+            "harmonize",
+            "resolve",
+            "integrate",
+            "unify"
+          ],
+          "collocations": [
+            "reconcile all findings",
+            "reconcile differences",
+            "hard to reconcile"
+          ]
+        },
+        "disturb": {
+          "word": "disturb",
+          "lemma": "disturb",
+          "forms": [
+            "disturb",
+            "disturbed",
+            "disturbs",
+            "disturbing"
+          ],
+          "phoneticUK": "/dɪˈstɜːb/",
+          "phoneticUS": "/dɪˈstɝːb/",
+          "pos": "v.",
+          "meaningZh": "扰乱，打破平衡，打扰（文中指打破地球的能量平衡）",
+          "mnemonic": "dis-（分开、乱）+ turb（搅动，同 turbulent 动荡的）→ 搅乱原本的平衡。",
+          "synonyms": [
+            "disrupt",
+            "upset",
+            "unsettle",
+            "destabilize"
+          ],
+          "collocations": [
+            "disturb energy balance",
+            "disturb the ecosystem",
+            "severely disturbed"
+          ]
+        },
+        "subsequently": {
+          "word": "subsequently",
+          "lemma": "subsequently",
+          "forms": [
+            "subsequently"
+          ],
+          "phoneticUK": "/ˈsʌb.sɪ.kwənt.li/",
+          "phoneticUS": "/ˈsʌb.sə.kwənt.li/",
+          "pos": "adv.",
+          "meaningZh": "随后，紧接着，后来（雅思写作流程图与因果链描写的高级衔接词）",
+          "mnemonic": "sub-（在后面）+ sequ（跟随）+ -ently → 紧跟在后面地，即“随后”。",
+          "synonyms": [
+            "afterward",
+            "thereafter",
+            "consequently",
+            "later"
+          ],
+          "collocations": [
+            "subsequently shift",
+            "subsequently confirmed",
+            "subsequently led to"
+          ]
+        },
+        "reinforce": {
+          "word": "reinforce",
+          "lemma": "reinforce",
+          "forms": [
+            "reinforce",
+            "reinforced",
+            "reinforces",
+            "reinforcing"
+          ],
+          "phoneticUK": "/ˌriː.ɪnˈfɔːs/",
+          "phoneticUS": "/ˌriː.ɪnˈfɔːrs/",
+          "pos": "v.",
+          "meaningZh": "强化，加强，相互巩固（气候学中常指正反馈循环中各因素“相互强化”）",
+          "mnemonic": "re-（再次）+ in-（使）+ force（力量）→ 不断叠加力量使之更强。",
+          "synonyms": [
+            "strengthen",
+            "amplify",
+            "intensify",
+            "bolster"
+          ],
+          "collocations": [
+            "reinforce one another",
+            "mutually reinforcing",
+            "reinforce the effect"
+          ]
+        },
+        "intensifies": {
+          "word": "intensify",
+          "lemma": "intensify",
+          "forms": [
+            "intensify",
+            "intensified",
+            "intensifies",
+            "intensifying"
+          ],
+          "phoneticUK": "/ɪnˈten.sɪ.faɪ/",
+          "phoneticUS": "/ɪnˈten.sə.faɪ/",
+          "pos": "v.",
+          "meaningZh": "加剧，增强，变得更强烈",
+          "mnemonic": "intense（强烈的）+ -ify（使……）→ 使程度加剧。",
+          "synonyms": [
+            "escalate",
+            "heighten",
+            "deepen",
+            "amplify"
+          ],
+          "collocations": [
+            "cooling intensifies",
+            "intensify efforts",
+            "rapidly intensify"
+          ]
+        },
+        "initiate": {
+          "word": "initiate",
+          "lemma": "initiate",
+          "forms": [
+            "initiate",
+            "initiated",
+            "initiates",
+            "initiating"
+          ],
+          "phoneticUK": "/ɪˈnɪʃ.i.eɪt/",
+          "phoneticUS": "/ɪˈnɪʃ.i.eɪt/",
+          "pos": "v.",
+          "meaningZh": "引发，启动，开启（比 start 更正式的学术动词）",
+          "mnemonic": "init（开始，同 initial）+ -iate → 启动开端。",
+          "synonyms": [
+            "trigger",
+            "launch",
+            "spark",
+            "set off"
+          ],
+          "collocations": [
+            "initiate a chain reaction",
+            "initiate a cold period",
+            "initiate a disruption"
+          ]
+        },
+        "excessively": {
+          "word": "excessively",
+          "lemma": "excessively",
+          "forms": [
+            "excessively"
+          ],
+          "phoneticUK": "/ɪkˈses.ɪv.li/",
+          "phoneticUS": "/ekˈses.ɪv.li/",
+          "pos": "adv.",
+          "meaningZh": "过度地，过分地，极端地",
+          "mnemonic": "ex-（超出）+ cess（走）+ -ively → 超出合理限度地。",
+          "synonyms": [
+            "overly",
+            "unduly",
+            "extremely",
+            "immoderately"
+          ],
+          "collocations": [
+            "excessively powerful",
+            "excessively high",
+            "rely excessively on"
+          ]
+        },
+        "collapse": {
+          "word": "collapse",
+          "lemma": "collapse",
+          "forms": [
+            "collapse",
+            "collapsed",
+            "collapses",
+            "collapsing"
+          ],
+          "phoneticUK": "/kəˈlæps/",
+          "phoneticUS": "/kəˈlæps/",
+          "pos": "v.",
+          "meaningZh": "坍塌，崩溃，瓦解（文中指过于庞大的火山羽流在自身重力下“坍塌”）",
+          "mnemonic": "col-（共同、全部）+ lapse（滑落）→ 整体一起滑落垮掉，即“坍塌”。",
+          "synonyms": [
+            "crumble",
+            "give way",
+            "cave in",
+            "fall apart"
+          ],
+          "collocations": [
+            "collapse under its own weight",
+            "economic collapse",
+            "sudden collapse"
+          ]
+        },
+        "distinguishes": {
+          "word": "distinguish",
+          "lemma": "distinguish",
+          "forms": [
+            "distinguish",
+            "distinguished",
+            "distinguishes",
+            "distinguishing"
+          ],
+          "phoneticUK": "/dɪˈstɪŋ.ɡwɪʃ/",
+          "phoneticUS": "/dɪˈstɪŋ.ɡwɪʃ/",
+          "pos": "v.",
+          "meaningZh": "区分，辨别，把……区别开来（固定搭配 distinguish A from B）",
+          "mnemonic": "dis-（分开）+ stingu（刺、标记，同 distinct）→ 标出记号把两者区分开。",
+          "synonyms": [
+            "differentiate",
+            "tell apart",
+            "separate",
+            "discern"
+          ],
+          "collocations": [
+            "distinguish A from B",
+            "clearly distinguish",
+            "distinguishing feature"
+          ]
+        },
+        "unprecedented": {
+          "word": "unprecedented",
+          "lemma": "unprecedented",
+          "forms": [
+            "unprecedented"
+          ],
+          "phoneticUK": "/ʌnˈpres.ɪ.den.tɪd/",
+          "phoneticUS": "/ʌnˈpres.ə.den.t̬ɪd/",
+          "pos": "adj.",
+          "meaningZh": "前所未有的，史无前例的（气候变化与科技报道最高频词之一）",
+          "mnemonic": "un-（无）+ precedent（先例）+ -ed → 历史上没有先例的。",
+          "synonyms": [
+            "unparalleled",
+            "unheard-of",
+            "extraordinary",
+            "historic"
+          ],
+          "collocations": [
+            "unprecedented changes",
+            "at an unprecedented rate",
+            "unprecedented scale"
+          ]
+        },
+        "vulnerable": {
+          "word": "vulnerable",
+          "lemma": "vulnerable",
+          "forms": [
+            "vulnerable"
+          ],
+          "phoneticUK": "/ˈvʌl.nər.ə.bəl/",
+          "phoneticUS": "/ˈvʌl.nɚ.ə.bəl/",
+          "pos": "adj.",
+          "meaningZh": "脆弱的，易受冲击的（固定搭配 vulnerable to）",
+          "mnemonic": "词根 vulner-（伤，同 wound）+ -able → 容易受伤的，即“脆弱的”。",
+          "synonyms": [
+            "susceptible",
+            "exposed",
+            "fragile",
+            "sensitive"
+          ],
+          "collocations": [
+            "vulnerable to disruptions",
+            "climate vulnerable",
+            "particularly vulnerable"
+          ]
+        }
+      },
+      "quizzes": [
+        {
+          "id": 1,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "According to the study, the more explosive a volcanic eruption is, the more reliably it delivers sulfur particles into the upper atmosphere.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 12 段（¶12）明确指出：“Surprisingly, an excessively powerful eruption can also be less effective. Its enormous plume may collapse under its own weight, preventing much of the sulfur from reaching the necessary altitude.”（过于剧烈的喷发反而可能效果更差，因为庞大的羽流会在自重下坍塌，阻止大部分硫到达所需高度），与题干相反。"
+        },
+        {
+          "id": 2,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "The researchers found that over 80 percent of Holocene glacier advances occurred around the same time as at least one major volcanic eruption.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 0,
+          "explanationZh": "答案为 TRUE。原文第 8 段（¶8）明确指出：“more than 80 percent of glacier advances coincided with at least one major volcanic eruption.” 与题干表述完全一致。"
+        },
+        {
+          "id": 3,
+          "type": "MULTIPLE CHOICE",
+          "question": "How does the cooling triggered by prolonged Holocene volcanic events differ from the 1816 'Year Without a Summer' caused by Mount Tambora?",
+          "options": [
+            "A. Mount Tambora's cooling lasted for several decades because its sulfur particles never left the atmosphere.",
+            "B. In prolonged cold periods, interconnected climate feedbacks keep reinforcing cooling long after the volcanic particles disappear.",
+            "C. Mount Tambora did not affect temperatures or agriculture outside Indonesia.",
+            "D. Prolonged Holocene cold periods were caused solely by variations in solar activity rather than volcanic sulfur."
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 B。原文第 13–14 段（¶13–14）对比指出，1816 年坦博拉火山喷发导致的降温在火山颗粒消散后仅持续约一年；而在持久寒冷期中，相互关联的气候过程一旦启动，即便火山物质已从大气中被冲刷殆尽，它们仍会继续相互强化数十年乃至数百年。A、C、D 均与原文相悖。"
+        }
+      ]
+    },
     {
       "id": "2026-12-19-tardigrades-survive-mars-1000-years",
       "date": "2026-12-19",
