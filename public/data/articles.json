@@ -1,9 +1,707 @@
 {
   "meta": {
     "maxArticles": 60,
-    "updatedAt": "2026-12-20"
+    "updatedAt": "2026-12-21"
   },
   "articles": [
+    {
+      "id": "2026-12-21-greenland-cold-war-sediment-ice-sheet-warning",
+      "date": "2026-12-21",
+      "section": "Environment",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
+      "author": "University at Buffalo",
+      "difficulty": "Band 7.0–7.5",
+      "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
+      "standfirst": "Ancient sediment buried beneath a former secret U.S. military base reveals that Greenland’s ice sheet experienced a dramatic retreat when summers were just 4.7°C warmer than today.",
+      "summaryZh": "布法罗大学领衔发表于《过去气候》的一项研究，通过分析冷战时期美军格陵兰秘密基地“世纪营”冰层下钻取并尘封数十年的古老沉积物，首次量化出约 41.6 万年前当地夏季气温仅比今天高出 4.7 摄氏度，却足以引发格陵兰冰盖大幅退缩超过 60 英里。研究同时指出，变暖的持续时间与升温幅度同等重要，而当今人类驱动的气候变暖不仅更剧烈，且可能持续数百年至数千年，对冰盖未来构成深远警示。",
+      "paragraphs": [
+        "An ancient sediment sample collected beneath a former U.S. military base in Greenland has revealed that the area was once free of ice when summers were only a few degrees warmer than they are today, according to new research led by the University at Buffalo (UB).",
+        "The study found that approximately 416,000 years ago, summer temperatures at Camp Century were 4.7 degrees Celsius (8.5 degrees Fahrenheit) higher than they are today. During the Cold War, the U.S. Army used the site to pursue a secret plan to conceal nuclear missiles beneath Greenland’s ice.",
+        "Exposing the ground at Camp Century would have required the Greenland Ice Sheet to retreat more than 60 miles from its current boundary in that region. “It’s striking that a period of moderately warmer temperatures coincided with such a substantial retreat of the ice sheet,” says the study’s first author, John Michael Aguilar, a postdoctoral fellow at the UB RENEW Institute.",
+        "The research, published in Climate of the Past, provides important context for the considerable warming expected across the Arctic over the coming decades. According to the Intergovernmental Panel on Climate Change (IPCC), average annual temperatures in the Arctic could increase by between 3.3 and 10 degrees Celsius by the end of this century, depending on future emissions.",
+        "“This work gives us a better understanding of how the ice sheet responds to sustained warming and what may be possible in the future,” says corresponding author Elizabeth Thomas, associate professor in the Department of Earth Sciences at UB.",
+        "Recovered from nearly a mile below the surface of the Greenland Ice Sheet during the unsuccessful Project Iceworm, the sediment has become a valuable record of past environmental conditions at Camp Century. Previous research by Thomas and her colleagues established that the site was free of ice around 416,000 years ago, the last time the sediment was exposed to sunlight.",
+        "In the latest study, the team used these ancient samples to determine how warm summers were at Camp Century when the ground was exposed. The researchers believe their results represent the first numerical estimate of summer temperatures on land anywhere in Greenland during this ancient warm interval. Reconstructing temperatures from that period has proved particularly difficult because the subsequent expansion of ice sheets destroyed much of the sedimentary record.",
+        "To overcome this challenge, the researchers examined fatty molecules that bacteria had produced and left behind in the sediment. “The types and proportions of these molecules change depending on the temperature,” Aguilar says. “By comparing them with similar molecules found in modern Arctic lakes, we were able to estimate how warm it was at Camp Century.”",
+        "The reconstructed temperatures presented the scientists with an unexpected puzzle. Between approximately 5,000 and 10,000 years ago, following the last Ice Age, Greenland experienced summer temperatures comparable to those recorded during the much earlier warm period. Despite these conditions, ice continued to cover Camp Century.",
+        "The contrast suggests that the length of a warm period may be as influential as the degree of warming itself. Elevated temperatures around 416,000 years ago may have persisted for considerably longer, possibly tens of thousands of years, allowing more time for the Greenland Ice Sheet to shrink.",
+        "Thomas warns, however, that the results should not provide a sense of reassurance about modern climate change. “Today’s human-caused warming is more intense than the warm period 400,000 years ago,” Thomas says. “And climate projections suggest that this warmth could persist for hundreds or thousands of years. Both the magnitude and duration of warming are important to understanding how the ice sheet will respond.”",
+        "The remarkable history of the sediment, which has been featured in an Emmy Award-winning documentary, stretches back decades at the University at Buffalo. Chester Langway, who oversaw ice core drilling at Camp Century, brought the samples to UB in 1975. They were preserved at the university’s Central Ice Core Storage Facility until Langway retired in the mid-1990s.",
+        "The samples subsequently ended up at the University of Copenhagen in Denmark, where they remained largely overlooked for more than 20 years. An unexpected discovery during a freezer cleanout in 2018 brought the ancient sediment back to the attention of researchers.",
+        "Since its rediscovery, Thomas has worked alongside collaborators from the University of Vermont to uncover the information preserved within the sediment. She views the latest findings as the culmination of years of research with Aguilar.",
+        "“The type of molecular analysis we did in this study is something we do all the time in my lab, but interpreting the results was unusually challenging. We had to account for how the land’s elevation changed as the ice sheet grew and melted, which affects how temperatures can be compared across time,” Thomas says. “What may look like a routine analysis actually took years to figure out. It’s been quite a journey, not unlike the journey these sediment samples took to get here.”"
+      ],
+      "paragraphAnalyses": [
+        {
+          "index": 0,
+          "translationZh": "布法罗大学（UB）领衔的一项新研究显示，从格陵兰一处前美军基地冰层下方采集的古老沉积物样本表明，当夏季气温仅比今天高出几度时，该地区曾经完全没有冰雪覆盖。",
+          "grammar": {
+            "sentence": "An ancient sediment sample collected beneath a former U.S. military base in Greenland has revealed that the area was once free of ice when summers were only a few degrees warmer than they are today, according to new research led by the University at Buffalo.",
+            "breakdown": "主干：An ancient sediment sample has revealed that...；过去分词短语 collected beneath... 作后置定语修饰 sample；that 引导宾语从句，内部嵌套 when 引导的时间状语从句，be free of... 意为“没有、免于……”。"
+          }
+        },
+        {
+          "index": 1,
+          "translationZh": "该研究发现，大约 41.6 万年前，“世纪营”（Camp Century）的夏季气温比今天高出 4.7 摄氏度（8.5 华氏度）。冷战期间，美国陆军曾利用这一基地推进一项在格陵兰冰层下秘密隐藏核导弹的计划。",
+          "grammar": null
+        },
+        {
+          "index": 2,
+          "translationZh": "要让世纪营的地面裸露出来，格陵兰冰盖在该区域必须从目前的边界向后退缩超过 60 英里。“令人震惊的是，一段温和升温的时期竟然伴随着冰盖如此大规模的退缩，”该研究第一作者、布法罗大学 RENEW 研究所博士后研究员约翰·迈克尔·阿吉拉尔说道。",
+          "grammar": {
+            "sentence": "Exposing the ground at Camp Century would have required the Greenland Ice Sheet to retreat more than 60 miles from its current boundary in that region.",
+            "breakdown": "主干：Exposing the ground at Camp Century（动名词短语作主语）+ would have required + 宾语 + 不定式宾补（to retreat...）；would have required 对过去未直接观测的地质条件进行必然推演（“当时必然需要……”）。"
+          }
+        },
+        {
+          "index": 3,
+          "translationZh": "这项发表于《过去气候》的研究，为未来几十年北极地区预计将出现的显著升温提供了重要参照背景。根据政府间气候变化专门委员会（IPCC）的评估，视未来碳排放情况而定，到本世纪末北极年均气温可能上升 3.3 至 10 摄氏度。",
+          "grammar": {
+            "sentence": "The research, published in Climate of the Past, provides important context for the considerable warming expected across the Arctic over the coming decades.",
+            "breakdown": "主干：The research provides important context for the considerable warming；两个逗号间的 published in... 和句末 expected across... 均为过去分词短语作后置定语，结构紧凑精炼。"
+          }
+        },
+        {
+          "index": 4,
+          "translationZh": "“这项工作让我们更深入地理解冰盖如何响应持续变暖，以及未来可能发生的情景，”论文通讯作者、布法罗大学地球科学系副教授伊丽莎白·托马斯表示。",
+          "grammar": null
+        },
+        {
+          "index": 5,
+          "translationZh": "这些沉积物是在未获成功的“冰虫计划”期间从格陵兰冰盖表面以下近一英里深处采集的，如今已成为记录世纪营过去环境状况的珍贵档案。托马斯及其同事此前的研究已经确定，该地点在约 41.6 万年前曾处于无冰状态——那也是这些沉积物最后一次暴露在阳光下的时刻。",
+          "grammar": {
+            "sentence": "Recovered from nearly a mile below the surface of the Greenland Ice Sheet during the unsuccessful Project Iceworm, the sediment has become a valuable record of past environmental conditions at Camp Century.",
+            "breakdown": "主干：the sediment has become a valuable record...；句首过去分词短语 Recovered from... 作状语，交代样本的传奇来源与埋藏深度，是科普与雅思阅读常见的“背景前置”句式。"
+          }
+        },
+        {
+          "index": 6,
+          "translationZh": "在最新研究中，研究团队利用这些古老样本测定了地面裸露时期世纪营夏季究竟有多温暖。研究人员认为，他们的成果代表了格陵兰陆地在该远古温暖间期内的首次夏季气温数值估算。重建那一时期的气温历来极为困难，因为随后冰盖的重新扩张摧毁了大部分沉积记录。",
+          "grammar": {
+            "sentence": "Reconstructing temperatures from that period has proved particularly difficult because the subsequent expansion of ice sheets destroyed much of the sedimentary record.",
+            "breakdown": "主干：Reconstructing temperatures...（动名词短语作主语）+ has proved particularly difficult（系表结构）；because 引导原因状语从句，解释古气候数据缺失的客观地质原因。"
+          }
+        },
+        {
+          "index": 7,
+          "translationZh": "为了攻克这一难题，研究人员分析了细菌在沉积物中产生并遗留下来的脂肪分子。“这些分子的种类和比例会随温度而变化，”阿吉拉尔说，“通过将它们与现代北极湖泊中发现的类似分子进行比对，我们得以估算出当时世纪营的温暖程度。”",
+          "grammar": null
+        },
+        {
+          "index": 8,
+          "translationZh": "重建出的气温给科学家带来了一个意想不到的谜团：在上一次冰期结束后的约 5,000 至 10,000 年前，格陵兰经历了与更早期温暖阶段相当的夏季高温，然而尽管条件相似，冰雪当时依然覆盖着世纪营。",
+          "grammar": {
+            "sentence": "Between approximately 5,000 and 10,000 years ago, following the last Ice Age, Greenland experienced summer temperatures comparable to those recorded during the much earlier warm period.",
+            "breakdown": "主干：Greenland experienced summer temperatures...；形容词短语 comparable to those recorded... 作后置定语修饰 temperatures，其中代词 those 指代 temperatures，recorded 为过去分词作后置定语。"
+          }
+        },
+        {
+          "index": 9,
+          "translationZh": "这一反差表明，温暖期持续的长度可能与升温程度本身同样具有决定性影响。大约 41.6 万年前的高温可能持续了相当长的时间——或许长达数万年——从而为格陵兰冰盖的萎缩留出了更充足的时间。",
+          "grammar": {
+            "sentence": "Elevated temperatures around 416,000 years ago may have persisted for considerably longer, possibly tens of thousands of years, allowing more time for the Greenland Ice Sheet to shrink.",
+            "breakdown": "主干：Elevated temperatures... may have persisted for considerably longer；may have persisted 对过去持续时间做科学推测；句末现在分词短语 allowing more time for... to shrink 作结果状语。"
+          }
+        },
+        {
+          "index": 10,
+          "translationZh": "不过托马斯警告称，这些结果绝不应让人对现代气候变化产生宽慰感。“当今由人类活动引发的变暖比 40 万年前的温暖期更为剧烈，”托马斯说，“而且气候预测显示，这种温暖可能持续数百年甚至数千年。要理解冰盖将如何响应，变暖的幅度与持续时间同样重要。”",
+          "grammar": null
+        },
+        {
+          "index": 11,
+          "translationZh": "这些沉积物的传奇历史曾登上艾美奖获奖纪录片，在布法罗大学可追溯至数十年前。曾在世纪营监督冰芯钻探工作的切斯特·兰韦于 1975 年将样本带回布法罗大学，它们一直保存在该校的中央冰芯储存库中，直到兰韦于 20 世纪 90 年代中期退休。",
+          "grammar": null
+        },
+        {
+          "index": 12,
+          "translationZh": "这些样本随后辗转来到丹麦哥本哈根大学，并在那里被遗忘了 20 多年。2018 年一次清理冷库时的意外发现，才让这些古老沉积物重新回到研究人员的视野之中。",
+          "grammar": {
+            "sentence": "The samples subsequently ended up at the University of Copenhagen in Denmark, where they remained largely overlooked for more than 20 years.",
+            "breakdown": "主干：The samples subsequently ended up at...；where 引导非限制性定语从句修饰地点先行词；remained largely overlooked 为“系动词 + 过去分词”结构，形象表达“长期被忽视/遗忘”。"
+          }
+        },
+        {
+          "index": 13,
+          "translationZh": "自样本重见天日以来，托马斯一直与佛蒙特大学的合作者携手挖掘沉积物中封存的信息。她将最新成果视为与阿吉拉尔多年研究的集大成之作。",
+          "grammar": null
+        },
+        {
+          "index": 14,
+          "translationZh": "“我们在这项研究中采用的分子分析方法在实验室里其实司空见惯，但解读结果却异常棘手。我们必须把冰盖消长导致陆地海拔高度变化这一因素考虑进去，因为这会影响不同时期气温的对比，”托马斯说道，“看似常规的分析其实花费了数年才理清头绪。这真是一段漫长的旅程，丝毫不亚于这些沉积物样本一路辗转来到这里的经历。”",
+          "grammar": {
+            "sentence": "We had to account for how the land’s elevation changed as the ice sheet grew and melted, which affects how temperatures can be compared across time.",
+            "breakdown": "主干：We had to account for...（account for 在此意为“把……考虑在内、计入”）；how 引导宾语从句，内部含 as 引导的时间状语从句；句末 which 引导非限制性定语从句修饰前面整个陆地海拔变化的事实。"
+          }
+        }
+      ],
+      "vocabulary": {
+        "sediment": {
+          "word": "sediment",
+          "lemma": "sediment",
+          "forms": [
+            "sediment",
+            "sedimentary"
+          ],
+          "phoneticUK": "/ˈsed.ɪ.mənt/",
+          "phoneticUS": "/ˈsed.ə.mənt/",
+          "pos": "n.",
+          "meaningZh": "沉积物，沉淀物（地质学与古气候类雅思阅读最高频名词之一）",
+          "mnemonic": "词根 sed-（坐、沉降，同 sedentary 久坐的）+ -iment → 沉降到底部的泥沙物质，即“沉积物”。",
+          "synonyms": [
+            "deposit",
+            "silt",
+            "residue",
+            "alluvium"
+          ],
+          "collocations": [
+            "ancient sediment",
+            "sedimentary record",
+            "sediment sample"
+          ]
+        },
+        "conceal": {
+          "word": "conceal",
+          "lemma": "conceal",
+          "forms": [
+            "conceal",
+            "concealed",
+            "conceals",
+            "concealing"
+          ],
+          "phoneticUK": "/kənˈsiːl/",
+          "phoneticUS": "/kənˈsiːl/",
+          "pos": "v.",
+          "meaningZh": "隐藏，隐瞒，掩盖（比 hide 更正式的书面词汇）",
+          "mnemonic": "con-（完全）+ ceal（盖住，同 ceiling 天花板）→ 严严实实盖住藏起来，即“隐藏”。",
+          "synonyms": [
+            "hide",
+            "mask",
+            "cover up",
+            "disguise"
+          ],
+          "collocations": [
+            "conceal nuclear missiles",
+            "conceal evidence",
+            "barely concealed"
+          ]
+        },
+        "retreat": {
+          "word": "retreat",
+          "lemma": "retreat",
+          "forms": [
+            "retreat",
+            "retreated",
+            "retreats",
+            "retreating"
+          ],
+          "phoneticUK": "/rɪˈtriːt/",
+          "phoneticUS": "/rɪˈtriːt/",
+          "pos": "v.",
+          "meaningZh": "退缩，后退，消融退却（冰川学常用以描述冰盖/冰川融化萎缩后移）",
+          "mnemonic": "re-（往回）+ treat（拉、走）→ 往后退回，即“退缩、撤退”。",
+          "synonyms": [
+            "recede",
+            "withdraw",
+            "pull back",
+            "shrink"
+          ],
+          "collocations": [
+            "ice sheet retreat",
+            "substantial retreat",
+            "retreat from its boundary"
+          ]
+        },
+        "boundary": {
+          "word": "boundary",
+          "lemma": "boundary",
+          "forms": [
+            "boundary",
+            "boundaries"
+          ],
+          "phoneticUK": "/ˈbaʊn.dər.i/",
+          "phoneticUS": "/ˈbaʊn.dri/",
+          "pos": "n.",
+          "meaningZh": "边界，界线，分界线",
+          "mnemonic": "bound（界限、范围）+ -ary → 划定范围的边线，即“边界”。",
+          "synonyms": [
+            "border",
+            "edge",
+            "limit",
+            "margin"
+          ],
+          "collocations": [
+            "current boundary",
+            "push the boundaries",
+            "natural boundary"
+          ]
+        },
+        "moderately": {
+          "word": "moderately",
+          "lemma": "moderately",
+          "forms": [
+            "moderately"
+          ],
+          "phoneticUK": "/ˈmɒd.ər.ət.li/",
+          "phoneticUS": "/ˈmɑː.dɚ.ət.li/",
+          "pos": "adv.",
+          "meaningZh": "适度地，温和地，中等程度地（文中修饰 warmer，强调升温幅度并不算极端）",
+          "mnemonic": "moderate（适度的、温和的）+ -ly → 温和地、适度地。",
+          "synonyms": [
+            "mildly",
+            "modestly",
+            "reasonably",
+            "fairly"
+          ],
+          "collocations": [
+            "moderately warmer",
+            "moderately priced",
+            "moderately high"
+          ]
+        },
+        "coincided": {
+          "word": "coincide",
+          "lemma": "coincide",
+          "forms": [
+            "coincide",
+            "coincided",
+            "coincides",
+            "coinciding"
+          ],
+          "phoneticUK": "/ˌkəʊ.ɪnˈsaɪd/",
+          "phoneticUS": "/ˌkoʊ.ɪnˈsaɪd/",
+          "pos": "v.",
+          "meaningZh": "同时发生，重合，一致（常与 with 连用）",
+          "mnemonic": "co-（共同）+ in-（落入）+ cid（落下）→ 落在同一个时间节点上，即“重合”。",
+          "synonyms": [
+            "overlap",
+            "correspond",
+            "concur",
+            "align"
+          ],
+          "collocations": [
+            "coincided with a retreat",
+            "coincide closely",
+            "coincide with an event"
+          ]
+        },
+        "substantial": {
+          "word": "substantial",
+          "lemma": "substantial",
+          "forms": [
+            "substantial"
+          ],
+          "phoneticUK": "/səbˈstæn.ʃəl/",
+          "phoneticUS": "/səbˈstæn.ʃəl/",
+          "pos": "adj.",
+          "meaningZh": "大量的，重大的，可观的（雅思读写替代 big/large 的高频核心词）",
+          "mnemonic": "substance（实质、物质）+ -ial → 有实质分量的，即“重大的、可观的”。",
+          "synonyms": [
+            "significant",
+            "considerable",
+            "marked",
+            "extensive"
+          ],
+          "collocations": [
+            "substantial retreat",
+            "substantial increase",
+            "substantial evidence"
+          ]
+        },
+        "context": {
+          "word": "context",
+          "lemma": "context",
+          "forms": [
+            "context"
+          ],
+          "phoneticUK": "/ˈkɒn.tekst/",
+          "phoneticUS": "/ˈkɑːn.tekst/",
+          "pos": "n.",
+          "meaningZh": "背景，语境，参照环境（provide context for 是科研报道高频搭配）",
+          "mnemonic": "con-（共同）+ text（编织、文本）→ 围绕事件编织起来的整体背景。",
+          "synonyms": [
+            "background",
+            "framework",
+            "setting",
+            "perspective"
+          ],
+          "collocations": [
+            "provide important context",
+            "in the context of",
+            "historical context"
+          ]
+        },
+        "considerable": {
+          "word": "considerable",
+          "lemma": "considerable",
+          "forms": [
+            "considerable",
+            "considerably"
+          ],
+          "phoneticUK": "/kənˈsɪd.ər.ə.bəl/",
+          "phoneticUS": "/kənˈsɪd.ɚ.ə.bəl/",
+          "pos": "adj.",
+          "meaningZh": "相当大的，值得重视的，显著的",
+          "mnemonic": "consider（考虑、重视）+ -able → 大到值得认真重视的，即“相当大的”。",
+          "synonyms": [
+            "substantial",
+            "significant",
+            "marked",
+            "sizable"
+          ],
+          "collocations": [
+            "considerable warming",
+            "considerably longer",
+            "considerable impact"
+          ]
+        },
+        "sustained": {
+          "word": "sustained",
+          "lemma": "sustained",
+          "forms": [
+            "sustained"
+          ],
+          "phoneticUK": "/səˈsteɪnd/",
+          "phoneticUS": "/səˈsteɪnd/",
+          "pos": "adj.",
+          "meaningZh": "持续的，持久的，不断延续的（常修饰升温、增长或努力）",
+          "mnemonic": "sus-（在下面）+ tain（支撑、维持）+ -ed → 持续维持下去的。",
+          "synonyms": [
+            "prolonged",
+            "continuous",
+            "ongoing",
+            "persistent"
+          ],
+          "collocations": [
+            "sustained warming",
+            "sustained growth",
+            "sustained effort"
+          ]
+        },
+        "subsequent": {
+          "word": "subsequent",
+          "lemma": "subsequent",
+          "forms": [
+            "subsequent",
+            "subsequently"
+          ],
+          "phoneticUK": "/ˈsʌb.sɪ.kwənt/",
+          "phoneticUS": "/ˈsʌb.sɪ.kwənt/",
+          "pos": "adj.",
+          "meaningZh": "随后的，后来的，紧接着的",
+          "mnemonic": "sub-（在后面）+ sequ（跟随，同 sequence）+ -ent → 紧跟在后面的。",
+          "synonyms": [
+            "following",
+            "later",
+            "ensuing",
+            "succeeding"
+          ],
+          "collocations": [
+            "subsequent expansion",
+            "subsequently ended up",
+            "in subsequent years"
+          ]
+        },
+        "proportions": {
+          "word": "proportion",
+          "lemma": "proportion",
+          "forms": [
+            "proportion",
+            "proportions"
+          ],
+          "phoneticUK": "/prəˈpɔː.ʃən/",
+          "phoneticUS": "/prəˈpɔːr.ʃən/",
+          "pos": "n.",
+          "meaningZh": "比例，份额，占比（雅思小作文与科研文章核心名词）",
+          "mnemonic": "pro-（按照）+ portion（部分、份额）→ 各部分所占的份额，即“比例”。",
+          "synonyms": [
+            "ratio",
+            "percentage",
+            "share",
+            "fraction"
+          ],
+          "collocations": [
+            "types and proportions",
+            "a large proportion of",
+            "in proportion to"
+          ]
+        },
+        "comparable": {
+          "word": "comparable",
+          "lemma": "comparable",
+          "forms": [
+            "comparable"
+          ],
+          "phoneticUK": "/ˈkɒm.pər.ə.bəl/",
+          "phoneticUS": "/ˈkɑːm.pɚ.ə.bəl/",
+          "pos": "adj.",
+          "meaningZh": "可比的，相当的，类似的（固定搭配 comparable to）",
+          "mnemonic": "compare（比较）+ -able → 足以相提并论的，即“相当的、类似的”。",
+          "synonyms": [
+            "similar",
+            "equivalent",
+            "analogous",
+            "akin"
+          ],
+          "collocations": [
+            "comparable to",
+            "roughly comparable",
+            "comparable levels"
+          ]
+        },
+        "influential": {
+          "word": "influential",
+          "lemma": "influential",
+          "forms": [
+            "influential"
+          ],
+          "phoneticUK": "/ˌɪn.fluˈen.ʃəl/",
+          "phoneticUS": "/ˌɪn.fluˈen.ʃəl/",
+          "pos": "adj.",
+          "meaningZh": "有影响力的，起决定性作用的",
+          "mnemonic": "influence（影响）+ -tial → 具有强大影响作用的。",
+          "synonyms": [
+            "decisive",
+            "significant",
+            "pivotal",
+            "powerful"
+          ],
+          "collocations": [
+            "as influential as",
+            "highly influential",
+            "influential factor"
+          ]
+        },
+        "elevated": {
+          "word": "elevated",
+          "lemma": "elevated",
+          "forms": [
+            "elevated"
+          ],
+          "phoneticUK": "/ˈel.ɪ.veɪ.tɪd/",
+          "phoneticUS": "/ˈel.ə.veɪ.t̬ɪd/",
+          "pos": "adj.",
+          "meaningZh": "升高的，偏高的（学术英语中修饰气温、海平面或指标的正式形容词）",
+          "mnemonic": "e-（向上）+ lev（举起，同 elevator）+ -ated → 被抬高的，即“升高的”。",
+          "synonyms": [
+            "raised",
+            "heightened",
+            "increased",
+            "high"
+          ],
+          "collocations": [
+            "elevated temperatures",
+            "elevated levels",
+            "elevated risk"
+          ]
+        },
+        "reassurance": {
+          "word": "reassurance",
+          "lemma": "reassurance",
+          "forms": [
+            "reassurance"
+          ],
+          "phoneticUK": "/ˌriː.əˈʃʊə.rəns/",
+          "phoneticUS": "/ˌriː.əˈʃʊr.əns/",
+          "pos": "n.",
+          "meaningZh": "安慰，宽慰，放心（文中指该结果不应让人对现代变暖感到“宽慰/掉以轻心”）",
+          "mnemonic": "re-（再次）+ assure（使安心、保证）+ -ance → 再次让人安心的话或感觉。",
+          "synonyms": [
+            "comfort",
+            "consolation",
+            "encouragement",
+            "certainty"
+          ],
+          "collocations": [
+            "sense of reassurance",
+            "offer reassurance",
+            "seek reassurance"
+          ]
+        },
+        "projections": {
+          "word": "projection",
+          "lemma": "projection",
+          "forms": [
+            "projection",
+            "projections"
+          ],
+          "phoneticUK": "/prəˈdʒek.ʃən/",
+          "phoneticUS": "/prəˈdʒek.ʃən/",
+          "pos": "n.",
+          "meaningZh": "预测，推算，预期（气候学与经济学常用 climate projections 指基于模型的未来预测）",
+          "mnemonic": "pro-（向前）+ ject（投射）+ -ion → 向前投射推演未来趋势，即“预测”。",
+          "synonyms": [
+            "forecast",
+            "prediction",
+            "estimate",
+            "outlook"
+          ],
+          "collocations": [
+            "climate projections",
+            "economic projections",
+            "long-term projections"
+          ]
+        },
+        "magnitude": {
+          "word": "magnitude",
+          "lemma": "magnitude",
+          "forms": [
+            "magnitude"
+          ],
+          "phoneticUK": "/ˈmæɡ.nɪ.tjuːd/",
+          "phoneticUS": "/ˈmæɡ.nə.tuːd/",
+          "pos": "n.",
+          "meaningZh": "幅度，程度，量级，震级（文中与 duration“持续时间”并列，强调升温幅度）",
+          "mnemonic": "词根 magn-（大，同 magnificent 宏伟的）+ -itude → 规模或程度的大小，即“幅度、量级”。",
+          "synonyms": [
+            "scale",
+            "extent",
+            "degree",
+            "severity"
+          ],
+          "collocations": [
+            "magnitude and duration",
+            "order of magnitude",
+            "full magnitude"
+          ]
+        },
+        "duration": {
+          "word": "duration",
+          "lemma": "duration",
+          "forms": [
+            "duration"
+          ],
+          "phoneticUK": "/djʊəˈreɪ.ʃən/",
+          "phoneticUS": "/dʊˈreɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "持续时间，期间（雅思读写表达时间长度的高级名词）",
+          "mnemonic": "词根 dur-（持久，同 durable / endure）+ -ation → 持续的时间长度。",
+          "synonyms": [
+            "length",
+            "span",
+            "period",
+            "timescale"
+          ],
+          "collocations": [
+            "duration of warming",
+            "for the duration of",
+            "short duration"
+          ]
+        },
+        "overlooked": {
+          "word": "overlook",
+          "lemma": "overlook",
+          "forms": [
+            "overlook",
+            "overlooked",
+            "overlooks",
+            "overlooking"
+          ],
+          "phoneticUK": "/ˌəʊ.vəˈlʊk/",
+          "phoneticUS": "/ˌoʊ.vɚˈlʊk/",
+          "pos": "v.",
+          "meaningZh": "忽视，忽略，遗忘（样本在哥本哈根冷库中“被遗忘”了二十多年）",
+          "mnemonic": "over（越过）+ look（看）→ 目光直接越过去没看见，即“忽视、忽略”。",
+          "synonyms": [
+            "neglect",
+            "ignore",
+            "miss",
+            "disregard"
+          ],
+          "collocations": [
+            "remained largely overlooked",
+            "easily overlooked",
+            "overlook a detail"
+          ]
+        },
+        "culmination": {
+          "word": "culmination",
+          "lemma": "culmination",
+          "forms": [
+            "culmination"
+          ],
+          "phoneticUK": "/ˌkʌl.mɪˈneɪ.ʃən/",
+          "phoneticUS": "/ˌkʌl.məˈneɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "顶点，最高潮，集大成之成果（常与 of 连用：the culmination of years of research）",
+          "mnemonic": "词根 culm-（顶峰、山顶）+ -ination → 攀登到达最顶峰的成果，即“顶点、集大成”。",
+          "synonyms": [
+            "peak",
+            "pinnacle",
+            "climax",
+            "crowning achievement"
+          ],
+          "collocations": [
+            "culmination of years of research",
+            "reach a culmination",
+            "logical culmination"
+          ]
+        },
+        "elevation": {
+          "word": "elevation",
+          "lemma": "elevation",
+          "forms": [
+            "elevation"
+          ],
+          "phoneticUK": "/ˌel.ɪˈveɪ.ʃən/",
+          "phoneticUS": "/ˌel.əˈveɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "海拔高度，地势高度，抬升（冰盖融化减重会导致陆地反弹抬升，从而改变海拔）",
+          "mnemonic": "elevate（抬高）+ -ion → 抬升到的高度，即“海拔高度”。",
+          "synonyms": [
+            "altitude",
+            "height",
+            "level",
+            "uplift"
+          ],
+          "collocations": [
+            "land’s elevation",
+            "high elevation",
+            "change in elevation"
+          ]
+        }
+      },
+      "quizzes": [
+        {
+          "id": 1,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "Between 5,000 and 10,000 years ago, Camp Century became completely ice-free whenever summer temperatures matched those from 416,000 years ago.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 9 段（¶9）明确指出：“Between approximately 5,000 and 10,000 years ago, following the last Ice Age, Greenland experienced summer temperatures comparable to those recorded during the much earlier warm period. Despite these conditions, ice continued to cover Camp Century.”（尽管气温相当，但冰层依然覆盖着世纪营），与题干中的“became completely ice-free”完全相反。"
+        },
+        {
+          "id": 2,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "The Camp Century sediment samples spent more than two decades largely forgotten at the University of Copenhagen before being rediscovered in 2018.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 0,
+          "explanationZh": "答案为 TRUE。原文第 13 段（¶13）明确指出：“The samples subsequently ended up at the University of Copenhagen in Denmark, where they remained largely overlooked for more than 20 years. An unexpected discovery during a freezer cleanout in 2018 brought the ancient sediment back to the attention of researchers.” 与题干表述完全一致。"
+        },
+        {
+          "id": 3,
+          "type": "MULTIPLE CHOICE",
+          "question": "How did the researchers estimate the summer temperatures at Camp Century 416,000 years ago?",
+          "options": [
+            "A. By measuring trapped air bubbles inside ice cores drilled during the 2018 freezer cleanout.",
+            "B. By analyzing the types and proportions of bacterial fatty molecules preserved in the ancient sediment and comparing them with modern Arctic lakes.",
+            "C. By reviewing historical temperature logs recorded by U.S. Army personnel during Project Iceworm.",
+            "D. By calculating the distance between Camp Century and the current boundary of the Greenland Ice Sheet."
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 B。原文第 8 段（¶8）明确说明：“the researchers examined fatty molecules that bacteria had produced and left behind in the sediment. ‘The types and proportions of these molecules change depending on the temperature... By comparing them with similar molecules found in modern Arctic lakes, we were able to estimate how warm it was at Camp Century.’” A、C、D 均与原文方法不符。"
+        }
+      ]
+    },
     {
       "id": "2026-12-20-volcanic-eruption-centuries-of-cold",
       "date": "2026-12-20",
