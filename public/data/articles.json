@@ -1,9 +1,714 @@
 {
   "meta": {
     "maxArticles": 60,
-    "updatedAt": "2026-12-21"
+    "updatedAt": "2026-12-22"
   },
   "articles": [
+    {
+      "id": "2026-12-22-missing-nutrients-honeybees-engineered-yeast",
+      "date": "2026-12-22",
+      "section": "Science",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "author": "University of Oxford / ScienceDaily",
+      "difficulty": "Band 7.0–7.5",
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15-fold",
+      "standfirst": "Researchers discovered that supplying missing pollen sterols via engineered yeast enabled honeybee colonies to raise up to 15 times as many young to the pupal stage and nearly halved winter losses in commercial trials.",
+      "summaryZh": "牛津大学领衔的国际研究团队利用合成生物学与精密发酵技术，改造酵母菌生产花粉中罕见却不可或缺的六种关键固醇，使温室受控试验中蜂群培育至蛹期的幼虫数量暴增至对照组的 15 倍。2026 年在美国商业蜂场开展的实地试验进一步表明，营养完备的新型花粉替代饲料可将蜂群冬季死亡率几乎减半，为保障全球粮食安全并减轻野生传粉昆虫的竞争压力带来新希望。",
+      "paragraphs": [
+        "A handful of nutrients missing from conventional bee food could hold the key to protecting struggling honeybee colonies. In controlled feeding trials, researchers found that an engineered food supplement containing essential nutrients normally obtained from pollen enabled honeybee colonies to raise up to 15 times as many larvae to the pupal stage as colonies receiving control diets.",
+        "The breakthrough, first reported in the journal Nature, emerged from a study led by the University of Oxford in collaboration with Royal Botanic Gardens Kew, the University of Greenwich, and the Technical University of Denmark. Further research published in 2026 has strengthened the case for improving honeybee nutrition: large commercial field trials of a related pollen replacement found that a more complete diet could nearly halve winter colony losses.",
+        "Climate change, habitat loss, and increasingly intensive agricultural practices have made it more difficult for honeybees to find the diverse flowering plants they need to thrive. While nectar primarily supplies energy in the form of sugars, pollen provides proteins, fats, vitamins, and other nutrients essential for growth and development.",
+        "Among these nutrients are sterols, a class of fatty compounds that help maintain cell membranes and play important roles in hormone production and insect development. Honeybees cannot manufacture the sterols they require from scratch and must instead obtain them through their diet.",
+        "When natural pollen becomes scarce, beekeepers frequently provide artificial substitutes to keep their colonies healthy. These commercial feeds typically contain protein flour, sugars, and oils. However, conventional formulations lack the precise combination of sterols that bees need, making them nutritionally incomplete.",
+        "To overcome this limitation, the Oxford-led research team genetically engineered a species of yeast called Yarrowia lipolytica to produce a carefully balanced mixture of six important sterols. The researchers incorporated the modified yeast into experimental bee feeds and conducted three-month feeding trials inside enclosed greenhouses, preventing the bees from collecting outside pollen.",
+        "By the end of the experiment, colonies fed the engineered yeast had raised up to 15 times as many larvae to the viable pupal stage as colonies receiving control diets. Colonies consuming diets deficient in sterols had stopped producing brood by the end of the 90-day period, whereas colonies receiving the enriched feed continued raising young throughout the trial.",
+        "The ability to sustain brood production is particularly important for colony survival. Worker honeybees must be continually replaced as older bees die, meaning prolonged nutritional shortages can leave colonies without enough workers to maintain the hive.",
+        "“Our study demonstrates how we can harness synthetic biology to solve real-world ecological challenges,” said senior author Professor Geraldine Wright of the University of Oxford. “Most of the pollen sterols used by bees are not available naturally in quantities that could be harvested on a commercial scale, making it otherwise impossible to create a nutritionally complete feed that is a substitute for pollen.”",
+        "Rather than attempting to extract large quantities of scarce sterols from plants, the researchers used CRISPR-Cas9 gene editing to program the yeast through precision fermentation, growing it inside specialized bioreactors before drying the biomass into a powder.",
+        "More recent findings suggest that the benefits extend far beyond controlled greenhouse experiments. A 2026 study led by Washington State University monitored five commercial beekeeping operations in California and Idaho over two winter seasons. By the following March, 85% of colonies receiving the nutritionally complete feed were still alive, compared with approximately 71% of colonies receiving conventional commercial feeds — representing a roughly 48% reduction in colony mortality.",
+        "Colonies consuming the improved diet also had approximately 36% larger adult bee populations and 40% more brood after almond pollination. The economic implications could also be substantial: researchers estimated that a 100-colony beekeeping operation could generate roughly $12,000 in additional gross revenue during its first year.",
+        "More than 70% of the world’s leading crops benefit from animal pollination, making bees essential to agricultural productivity and biodiversity. Yet honeybees face numerous overlapping threats, including nutritional deficiencies, parasitic mites, viral diseases, and pesticide exposure.",
+        "The benefits could also extend beyond commercial hives. In agricultural regions where large numbers of managed honeybees are introduced to pollinate crops, competition for scarce flowering plants can place additional pressure on wild bee species. Providing managed colonies with nutritionally complete artificial feeds could reduce that competition.",
+        "While artificial feeds cannot replace the ecological benefits of diverse flowering landscapes, these discoveries highlight the potential of precision nutrition to become a valuable additional tool for protecting honeybee colonies, supporting biodiversity, and strengthening global food security."
+      ],
+      "paragraphAnalyses": [
+        {
+          "index": 0,
+          "translationZh": "传统蜜蜂饲料中缺失的几种营养物质，或许正是保护陷入困境的蜜蜂群落的关键。在受控饲喂试验中，研究人员发现，一种含有通常来自花粉的必需营养素的工程化食品补充剂，能使蜂群培育至蛹期的幼虫数量达到对照组蜂群的 15 倍之多。",
+          "grammar": {
+            "sentence": "In controlled feeding trials, researchers found that an engineered food supplement containing essential nutrients normally obtained from pollen enabled honeybee colonies to raise up to 15 times as many larvae to the pupal stage as colonies receiving control diets.",
+            "breakdown": "主干：researchers found that an engineered food supplement... enabled honeybee colonies to raise...；现在分词短语 containing... 和过去分词短语 normally obtained from... 层层后置修饰 supplement 和 nutrients；倍数比较结构 15 times as many A as B 是雅思数据阅读与小作文高频句型。"
+          }
+        },
+        {
+          "index": 1,
+          "translationZh": "这项最初发表在《自然》杂志上的突破，源自牛津大学联合英国皇家植物园邱园、格林威治大学和丹麦技术大学共同开展的研究。2026 年发表的进一步研究更加有力地支持了改善蜜蜂营养的必要性：针对一款相关花粉替代品开展的大规模商业实地试验发现，更完备的饮食可将蜂群冬季损失几乎减半。",
+          "grammar": null
+        },
+        {
+          "index": 2,
+          "translationZh": "气候变化、栖息地丧失以及日益集约化的农业生产方式，使蜜蜂越来越难以找到赖以繁衍的多样化开花植物。花蜜主要以糖分形式提供能量，而花粉则提供生长发育所必需的蛋白质、脂肪、维生素和其他营养素。",
+          "grammar": {
+            "sentence": "Climate change, habitat loss, and increasingly intensive agricultural practices have made it more difficult for honeybees to find the diverse flowering plants they need to thrive.",
+            "breakdown": "主干：Climate change, habitat loss, and... practices have made it more difficult for honeybees to find...；形式宾语结构 make it + adj. + for sb to do sth；plants 后省略关系代词 that 接定语从句 they need to thrive。"
+          }
+        },
+        {
+          "index": 3,
+          "translationZh": "在这些营养素中包括固醇——一类有助于维持细胞膜结构、并在激素生成与昆虫发育中发挥重要作用的脂类化合物。蜜蜂无法从零开始自行合成所需的固醇，因此必须通过饮食摄取。",
+          "grammar": {
+            "sentence": "Among these nutrients are sterols, a class of fatty compounds that help maintain cell membranes and play important roles in hormone production and insect development.",
+            "breakdown": "介词短语提前引起的全部倒装句（正常语序为 Sterols... are among these nutrients）；逗号后的 a class of fatty compounds... 作 sterols 的同位语，其中 that 引导定语从句并用 and 连接两个并列谓语。"
+          }
+        },
+        {
+          "index": 4,
+          "translationZh": "当天然花粉变得稀缺时，养蜂人通常会提供人工替代品以维持蜂群健康。这些商业饲料通常含有蛋白粉、糖和油脂，但传统配方缺乏蜜蜂所需的精准固醇组合，导致其营养并不完备。",
+          "grammar": null
+        },
+        {
+          "index": 5,
+          "translationZh": "为了克服这一局限，牛津大学领衔的研究团队对一种名为解脂耶氏酵母（Yarrowia lipolytica）的酵母菌进行了基因改造，使其能够生产经过精密配比的六种重要固醇。研究人员将改造后的酵母融入实验性蜂粮，并在封闭温室中开展了为期三个月的饲喂试验，从而防止蜜蜂采集外部花粉。",
+          "grammar": {
+            "sentence": "The researchers incorporated the modified yeast into experimental bee feeds and conducted three-month feeding trials inside enclosed greenhouses, preventing the bees from collecting outside pollen.",
+            "breakdown": "主干由 and 连接两个并列谓语 incorporated... and conducted...；句末现在分词短语 preventing the bees from collecting... 作结果/目的状语，交代受控实验设计的严谨性。"
+          }
+        },
+        {
+          "index": 6,
+          "translationZh": "到实验结束时，饲喂工程酵母的蜂群成功培育至可存活蛹期的幼虫数量，最高达到对照组蜂群的 15 倍。在 90 天试验结束时，食用缺乏固醇饲料的蜂群已停止繁育幼虫，而获得强化饲料的蜂群在整个试验期间都在持续育幼。",
+          "grammar": {
+            "sentence": "Colonies consuming diets deficient in sterols had stopped producing brood by the end of the 90-day period, whereas colonies receiving the enriched feed continued raising young throughout the trial.",
+            "breakdown": "whereas 引导鲜明对比状语从句；前半句 consuming...（现在分词）与 deficient in sterols（形容词短语）依次后置修饰 Colonies 和 diets，过去完成时 had stopped 强调到第 90 天为止已彻底停产。"
+          }
+        },
+        {
+          "index": 7,
+          "translationZh": "维持幼虫繁育的能力对蜂群生存尤为关键。随着年老工蜂死去，工蜂必须不断得到补充，这意味着长期营养短缺会导致蜂群缺乏足够的工蜂来维持蜂巢运转。",
+          "grammar": null
+        },
+        {
+          "index": 8,
+          "translationZh": "“我们的研究展示了如何利用合成生物学来解决现实世界中的生态挑战，”牛津大学资深作者杰拉尔丁·赖特教授说道，“蜜蜂所需的大多数花粉固醇在自然界中都无法以可供商业规模采集的数量存在，否则根本不可能制造出营养完备的花粉替代饲料。”",
+          "grammar": {
+            "sentence": "Most of the pollen sterols used by bees are not available naturally in quantities that could be harvested on a commercial scale, making it otherwise impossible to create a nutritionally complete feed that is a substitute for pollen.",
+            "breakdown": "主干：Most of the pollen sterols... are not available naturally in quantities...；that could be harvested... 修饰 quantities；句末现在分词短语 making it otherwise impossible to create... 作结果状语，it 为形式宾语，otherwise 含蓄表达“若没有合成生物学”。"
+          }
+        },
+        {
+          "index": 9,
+          "translationZh": "研究人员没有试图从植物中提取大量稀缺固醇，而是利用 CRISPR-Cas9 基因编辑技术，通过精密发酵对酵母进行编程，在专用生物反应器中培养后再将生物质干燥成粉末。",
+          "grammar": {
+            "sentence": "Rather than attempting to extract large quantities of scarce sterols from plants, the researchers used CRISPR-Cas9 gene editing to program the yeast through precision fermentation, growing it inside specialized bioreactors before drying the biomass into a powder.",
+            "breakdown": "主干：the researchers used CRISPR-Cas9 gene editing to program the yeast...；句首 Rather than + 动名词作对比状语；句末现在分词短语 growing it... before drying... 紧凑串起工艺流程。"
+          }
+        },
+        {
+          "index": 10,
+          "translationZh": "更近期的研究结果表明，这种益处远远超出受控温室实验。华盛顿州立大学领衔的一项 2026 年研究，跨越两个冬季监测了加利福尼亚州和爱达荷州的五家商业养蜂场。到次年三月，食用营养完备饲料的蜂群存活率达 85%，而食用传统商业饲料的蜂群约为 71%——相当于将蜂群死亡率降低了约 48%。",
+          "grammar": null
+        },
+        {
+          "index": 11,
+          "translationZh": "食用改良饮食的蜂群在杏仁授粉后，成年蜜蜂数量还多出约 36%，幼虫数量多出 40%。其经济影响同样可能相当可观：研究人员估算，一个拥有 100 个蜂群的养蜂场在第一年即可增加约 1.2 万美元的总收入。",
+          "grammar": null
+        },
+        {
+          "index": 12,
+          "translationZh": "全球超过 70% 的主要农作物受益于动物授粉，使蜜蜂成为农业生产力与生物多样性的核心支柱。然而，蜜蜂正面临多重叠加威胁，包括营养缺乏、寄生螨虫、病毒性疾病以及杀虫剂暴露。",
+          "grammar": null
+        },
+        {
+          "index": 13,
+          "translationZh": "这种益处还可能惠及商业蜂箱之外。在引入大量人工饲养蜜蜂为农作物授粉的农业产区，对稀缺开花植物的争夺会给野生蜂种带来额外压力；为人工蜂群提供营养完备的人工饲料，有望缓解这种竞争。",
+          "grammar": {
+            "sentence": "In agricultural regions where large numbers of managed honeybees are introduced to pollinate crops, competition for scarce flowering plants can place additional pressure on wild bee species.",
+            "breakdown": "主干：competition for scarce flowering plants can place additional pressure on wild bee species；句首介词短语嵌套 where 引导的定语从句修饰 regions；place pressure on 为雅思环保写作高频搭配。"
+          }
+        },
+        {
+          "index": 14,
+          "translationZh": "尽管人工饲料无法取代多样化开花景观所带来的生态效益，但这些发现凸显了精密营养的潜力——它有望成为保护蜜蜂群落、维系生物多样性以及强化全球粮食安全的宝贵辅助工具。",
+          "grammar": {
+            "sentence": "While artificial feeds cannot replace the ecological benefits of diverse flowering landscapes, these discoveries highlight the potential of precision nutrition to become a valuable additional tool for protecting honeybee colonies, supporting biodiversity, and strengthening global food security.",
+            "breakdown": "主干：these discoveries highlight the potential of precision nutrition to become...；句首 While 引导让步状语从句，客观限定人工饲料的定位；句末 for 后接三个并列动名词短语（protecting..., supporting..., and strengthening...），收束有力。"
+          }
+        }
+      ],
+      "vocabulary": {
+        "conventional": {
+          "word": "conventional",
+          "lemma": "conventional",
+          "forms": [
+            "conventional"
+          ],
+          "phoneticUK": "/kənˈven.ʃən.əl/",
+          "phoneticUS": "/kənˈven.ʃən.əl/",
+          "pos": "adj.",
+          "meaningZh": "传统的，常规的（与 engineered / innovative 形成对比，指现有的普通商业饲料）",
+          "mnemonic": "con-（共同）+ vent（来）+ -ional → 大家共同沿袭下来的常规做法，即“传统的”。",
+          "synonyms": [
+            "traditional",
+            "standard",
+            "ordinary",
+            "established"
+          ],
+          "collocations": [
+            "conventional bee food",
+            "conventional formulations",
+            "conventional methods"
+          ]
+        },
+        "supplement": {
+          "word": "supplement",
+          "lemma": "supplement",
+          "forms": [
+            "supplement",
+            "supplements"
+          ],
+          "phoneticUK": "/ˈsʌp.lɪ.mənt/",
+          "phoneticUS": "/ˈsʌp.lə.mənt/",
+          "pos": "n.",
+          "meaningZh": "补充剂，营养补剂，增补物",
+          "mnemonic": "sup-（向上、补充）+ ple（满，同 complete）+ -ment → 填补空缺使之完满的物质，即“补充剂”。",
+          "synonyms": [
+            "additive",
+            "complement",
+            "booster",
+            "addition"
+          ],
+          "collocations": [
+            "food supplement",
+            "dietary supplement",
+            "enriched supplement"
+          ]
+        },
+        "intensive": {
+          "word": "intensive",
+          "lemma": "intensive",
+          "forms": [
+            "intensive"
+          ],
+          "phoneticUK": "/ɪnˈten.sɪv/",
+          "phoneticUS": "/ɪnˈten.sɪv/",
+          "pos": "adj.",
+          "meaningZh": "集约化的，高强度的，密集的（intensive agricultural practices 为雅思环保与农业核心搭配）",
+          "mnemonic": "in-（加强）+ tens（拉紧，同 tense）+ -ive → 高密度紧绷投入资源的，即“集约化的”。",
+          "synonyms": [
+            "concentrated",
+            "high-intensity",
+            "industrialized",
+            "rigorous"
+          ],
+          "collocations": [
+            "intensive agricultural practices",
+            "intensive farming",
+            "labor-intensive"
+          ]
+        },
+        "thrive": {
+          "word": "thrive",
+          "lemma": "thrive",
+          "forms": [
+            "thrive",
+            "thrived",
+            "thrives",
+            "thriving"
+          ],
+          "phoneticUK": "/θraɪv/",
+          "phoneticUS": "/θraɪv/",
+          "pos": "v.",
+          "meaningZh": "茁壮成长，繁盛，兴旺（生态学描写物种健康繁衍的高频核心动词）",
+          "mnemonic": "谐音“死来福”→ 大难不死必有后福，越长越旺，即“茁壮成长、繁荣”。",
+          "synonyms": [
+            "flourish",
+            "prosper",
+            "bloom",
+            "succeed"
+          ],
+          "collocations": [
+            "need to thrive",
+            "thrive in harsh conditions",
+            "thriving ecosystem"
+          ]
+        },
+        "scarce": {
+          "word": "scarce",
+          "lemma": "scarce",
+          "forms": [
+            "scarce"
+          ],
+          "phoneticUK": "/skeəs/",
+          "phoneticUS": "/skers/",
+          "pos": "adj.",
+          "meaningZh": "稀缺的，匮乏的，不足的（名词为 scarcity，资源与生态类雅思阅读必背词）",
+          "mnemonic": "与 scare（惊恐）形近 → 食物和资源少得让人恐慌，即“稀缺的”。",
+          "synonyms": [
+            "rare",
+            "limited",
+            "insufficient",
+            "sparse"
+          ],
+          "collocations": [
+            "scarce flowering plants",
+            "become scarce",
+            "scarce resources"
+          ]
+        },
+        "substitutes": {
+          "word": "substitute",
+          "lemma": "substitute",
+          "forms": [
+            "substitute",
+            "substitutes"
+          ],
+          "phoneticUK": "/ˈsʌb.stɪ.tʃuːt/",
+          "phoneticUS": "/ˈsʌb.stə.tuːt/",
+          "pos": "n.",
+          "meaningZh": "替代品，代用品（固定搭配 a substitute for）",
+          "mnemonic": "sub-（在下面顶替）+ stitut（站立，同 institute）+ -e → 站出来顶替原位的东西，即“替代品”。",
+          "synonyms": [
+            "replacement",
+            "alternative",
+            "surrogate",
+            "stand-in"
+          ],
+          "collocations": [
+            "artificial substitutes",
+            "substitute for pollen",
+            "viable substitute"
+          ]
+        },
+        "formulations": {
+          "word": "formulation",
+          "lemma": "formulation",
+          "forms": [
+            "formulation",
+            "formulations"
+          ],
+          "phoneticUK": "/ˌfɔː.mjəˈleɪ.ʃən/",
+          "phoneticUS": "/ˌfɔːr.mjəˈleɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "配方，制剂，构想（食品、医药与化工领域的专业高频名词）",
+          "mnemonic": "formula（公式、配方）+ -ation → 按比例调配出的成品配方。",
+          "synonyms": [
+            "recipe",
+            "composition",
+            "mixture",
+            "preparation"
+          ],
+          "collocations": [
+            "conventional formulations",
+            "chemical formulation",
+            "policy formulation"
+          ]
+        },
+        "incorporated": {
+          "word": "incorporate",
+          "lemma": "incorporate",
+          "forms": [
+            "incorporate",
+            "incorporated",
+            "incorporates",
+            "incorporating"
+          ],
+          "phoneticUK": "/ɪnˈkɔː.pər.eɪt/",
+          "phoneticUS": "/ɪnˈkɔːr.pə.reɪt/",
+          "pos": "v.",
+          "meaningZh": "融入，将……加入，包含（固定搭配 incorporate A into B）",
+          "mnemonic": "in-（进入）+ corpor（身体、整体）+ -ate → 融合进同一个整体里。",
+          "synonyms": [
+            "integrate",
+            "include",
+            "blend",
+            "combine"
+          ],
+          "collocations": [
+            "incorporate into bee feeds",
+            "incorporate feedback",
+            "fully incorporated"
+          ]
+        },
+        "viable": {
+          "word": "viable",
+          "lemma": "viable",
+          "forms": [
+            "viable"
+          ],
+          "phoneticUK": "/ˈvaɪ.ə.bəl/",
+          "phoneticUS": "/ˈvaɪ.ə.bəl/",
+          "pos": "adj.",
+          "meaningZh": "能存活发育的，切实可行的（生物学中指胚胎/幼虫具备继续发育存活的能力）",
+          "mnemonic": "词根 vi-（生命，同 vital / survive）+ -able → 有生命力能存活下来的。",
+          "synonyms": [
+            "survivable",
+            "feasible",
+            "capable of developing",
+            "workable"
+          ],
+          "collocations": [
+            "viable pupal stage",
+            "viable alternative",
+            "commercially viable"
+          ]
+        },
+        "deficient": {
+          "word": "deficient",
+          "lemma": "deficient",
+          "forms": [
+            "deficient",
+            "deficiencies",
+            "deficiency"
+          ],
+          "phoneticUK": "/dɪˈfɪʃ.ənt/",
+          "phoneticUS": "/dɪˈfɪʃ.ənt/",
+          "pos": "adj.",
+          "meaningZh": "缺乏的，不足的，有缺陷的（固定搭配 deficient in，名词 deficiency）",
+          "mnemonic": "de-（向下、缺少）+ fic（做，同 sufficient）+ -ient → 做得不够充分的，即“缺乏的”。",
+          "synonyms": [
+            "lacking",
+            "short of",
+            "inadequate",
+            "insufficient"
+          ],
+          "collocations": [
+            "deficient in sterols",
+            "nutritional deficiencies",
+            "vitamin deficiency"
+          ]
+        },
+        "enriched": {
+          "word": "enriched",
+          "lemma": "enrich",
+          "forms": [
+            "enrich",
+            "enriched",
+            "enriches",
+            "enriching"
+          ],
+          "phoneticUK": "/ɪnˈrɪtʃt/",
+          "phoneticUS": "/ɪnˈrɪtʃt/",
+          "pos": "adj.",
+          "meaningZh": "营养强化的，富含营养的（食品科学中指额外添加了维生素或矿物质的）",
+          "mnemonic": "en-（使）+ rich（丰富）+ -ed → 使营养成分更加丰富的。",
+          "synonyms": [
+            "fortified",
+            "enhanced",
+            "supplemented",
+            "nutritious"
+          ],
+          "collocations": [
+            "enriched feed",
+            "enriched with vitamins",
+            "culturally enriched"
+          ]
+        },
+        "sustain": {
+          "word": "sustain",
+          "lemma": "sustain",
+          "forms": [
+            "sustain",
+            "sustained",
+            "sustains",
+            "sustaining"
+          ],
+          "phoneticUK": "/səˈsteɪn/",
+          "phoneticUS": "/səˈsteɪn/",
+          "pos": "v.",
+          "meaningZh": "维持，支撑，使持续下去（sustain brood production 指“维持持续育幼”）",
+          "mnemonic": "sus-（在下面）+ tain（托住、保持）→ 在下面稳稳托住，即“维持、支撑”。",
+          "synonyms": [
+            "maintain",
+            "support",
+            "uphold",
+            "keep up"
+          ],
+          "collocations": [
+            "sustain brood production",
+            "sustain life",
+            "sustain growth"
+          ]
+        },
+        "harness": {
+          "word": "harness",
+          "lemma": "harness",
+          "forms": [
+            "harness",
+            "harnessed",
+            "harnesses",
+            "harnessing"
+          ],
+          "phoneticUK": "/ˈhɑː.nəs/",
+          "phoneticUS": "/ˈhɑːr.nəs/",
+          "pos": "v.",
+          "meaningZh": "利用，驾驭，开发利用（雅思写作替代 use 表达利用自然力或前沿科技的高分动词）",
+          "mnemonic": "原指给马套上“马具（harness）”→ 驾驭力量为我所用，即“开发利用”。",
+          "synonyms": [
+            "utilize",
+            "exploit",
+            "leverage",
+            "tap into"
+          ],
+          "collocations": [
+            "harness synthetic biology",
+            "harness solar energy",
+            "harness the power of"
+          ]
+        },
+        "synthetic": {
+          "word": "synthetic",
+          "lemma": "synthetic",
+          "forms": [
+            "synthetic"
+          ],
+          "phoneticUK": "/sɪnˈθet.ɪk/",
+          "phoneticUS": "/sɪnˈθet̬.ɪk/",
+          "pos": "adj.",
+          "meaningZh": "合成的，人造的（synthetic biology“合成生物学”是前沿科技高频术语）",
+          "mnemonic": "syn-（共同）+ thet（放置）+ -ic → 人工组合合成的。",
+          "synonyms": [
+            "artificial",
+            "engineered",
+            "man-made",
+            "manufactured"
+          ],
+          "collocations": [
+            "synthetic biology",
+            "synthetic materials",
+            "synthetic fuel"
+          ]
+        },
+        "extract": {
+          "word": "extract",
+          "lemma": "extract",
+          "forms": [
+            "extract",
+            "extracted",
+            "extracts",
+            "extracting"
+          ],
+          "phoneticUK": "/ɪkˈstrækt/",
+          "phoneticUS": "/ɪkˈstrækt/",
+          "pos": "v.",
+          "meaningZh": "提取，萃取，开采（作动词时重音在后）",
+          "mnemonic": "ex-（向外）+ tract（拉，同 attract）→ 把有效成分从植物里拉出来，即“提取”。",
+          "synonyms": [
+            "obtain",
+            "derive",
+            "draw out",
+            "harvest"
+          ],
+          "collocations": [
+            "extract sterols from plants",
+            "extract resources",
+            "extract data"
+          ]
+        },
+        "fermentation": {
+          "word": "fermentation",
+          "lemma": "fermentation",
+          "forms": [
+            "fermentation"
+          ],
+          "phoneticUK": "/ˌfɜː.menˈteɪ.ʃən/",
+          "phoneticUS": "/ˌfɝː.menˈteɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "发酵（precision fermentation“精密发酵”指用工程微生物定向生产目标分子）",
+          "mnemonic": "ferment（发酵、酝酿）+ -ation → 微生物分解转化物质的发酵过程。",
+          "synonyms": [
+            "brewing",
+            "culturing",
+            "bioconversion"
+          ],
+          "collocations": [
+            "precision fermentation",
+            "fermentation process",
+            "yeast fermentation"
+          ]
+        },
+        "mortality": {
+          "word": "mortality",
+          "lemma": "mortality",
+          "forms": [
+            "mortality"
+          ],
+          "phoneticUK": "/mɔːˈtæl.ə.ti/",
+          "phoneticUS": "/mɔːrˈtæl.ə.t̬i/",
+          "pos": "n.",
+          "meaningZh": "死亡率，死亡数量（医学、生态学与人口统计核心词汇）",
+          "mnemonic": "词根 mort-（死亡，同 mortal 凡人/致命的）+ -ality → 死亡率。",
+          "synonyms": [
+            "death rate",
+            "fatality rate",
+            "loss rate"
+          ],
+          "collocations": [
+            "colony mortality",
+            "reduction in mortality",
+            "infant mortality"
+          ]
+        },
+        "implications": {
+          "word": "implication",
+          "lemma": "implication",
+          "forms": [
+            "implication",
+            "implications"
+          ],
+          "phoneticUK": "/ˌɪm.plɪˈkeɪ.ʃən/",
+          "phoneticUS": "/ˌɪm.plɪˈkeɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "可能的影响，后果，经济意义",
+          "mnemonic": "im-（向内）+ plic（折叠）+ -ation → 潜在折叠在事件背后的深远影响。",
+          "synonyms": [
+            "consequence",
+            "impact",
+            "ramification",
+            "significance"
+          ],
+          "collocations": [
+            "economic implications",
+            "far-reaching implications",
+            "practical implications"
+          ]
+        },
+        "revenue": {
+          "word": "revenue",
+          "lemma": "revenue",
+          "forms": [
+            "revenue",
+            "revenues"
+          ],
+          "phoneticUK": "/ˈrev.ən.juː/",
+          "phoneticUS": "/ˈrev.ə.nuː/",
+          "pos": "n.",
+          "meaningZh": "总收入，营业额，财政收入（gross revenue 指“总营收/毛收入”）",
+          "mnemonic": "re-（回来）+ ven（来，同 avenue）+ -ue → 经营后流回来的资金，即“收入”。",
+          "synonyms": [
+            "income",
+            "earnings",
+            "proceeds",
+            "turnover"
+          ],
+          "collocations": [
+            "gross revenue",
+            "generate revenue",
+            "tax revenue"
+          ]
+        },
+        "productivity": {
+          "word": "productivity",
+          "lemma": "productivity",
+          "forms": [
+            "productivity"
+          ],
+          "phoneticUK": "/ˌprɒd.ʌkˈtɪv.ə.ti/",
+          "phoneticUS": "/ˌproʊ.dʌkˈtɪv.ə.t̬i/",
+          "pos": "n.",
+          "meaningZh": "生产力，生产效率，产出率",
+          "mnemonic": "product（产品）+ -ive + -ity → 产出产品的能力与效率。",
+          "synonyms": [
+            "output",
+            "yield",
+            "efficiency",
+            "capacity"
+          ],
+          "collocations": [
+            "agricultural productivity",
+            "boost productivity",
+            "labor productivity"
+          ]
+        },
+        "biodiversity": {
+          "word": "biodiversity",
+          "lemma": "biodiversity",
+          "forms": [
+            "biodiversity"
+          ],
+          "phoneticUK": "/ˌbaɪ.əʊ.daɪˈvɜː.sə.ti/",
+          "phoneticUS": "/ˌbaɪ.oʊ.daɪˈvɝː.sə.t̬i/",
+          "pos": "n.",
+          "meaningZh": "生物多样性（雅思环保与生态类话题最高频核心词）",
+          "mnemonic": "bio-（生命、生物）+ diversity（多样性）→ 生物多样性。",
+          "synonyms": [
+            "ecological variety",
+            "species richness",
+            "biological variety"
+          ],
+          "collocations": [
+            "support biodiversity",
+            "loss of biodiversity",
+            "preserve biodiversity"
+          ]
+        },
+        "overlapping": {
+          "word": "overlapping",
+          "lemma": "overlap",
+          "forms": [
+            "overlap",
+            "overlapped",
+            "overlaps",
+            "overlapping"
+          ],
+          "phoneticUK": "/ˌəʊ.vəˈlæp.ɪŋ/",
+          "phoneticUS": "/ˌoʊ.vɚˈlæp.ɪŋ/",
+          "pos": "adj.",
+          "meaningZh": "重叠的，交织的，叠加的（文中指蜜蜂面临多种“相互叠加的”威胁）",
+          "mnemonic": "over（在上方）+ lap（搭接、膝盖）+ -ing → 层层搭接在一起的，即“重叠的”。",
+          "synonyms": [
+            "intersecting",
+            "compounding",
+            "intertwined",
+            "concurrent"
+          ],
+          "collocations": [
+            "overlapping threats",
+            "overlapping factors",
+            "overlapping interests"
+          ]
+        }
+      },
+      "quizzes": [
+        {
+          "id": 1,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "Honeybees can naturally synthesize the essential sterols they need for development as long as they receive enough sugar from nectar.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 4 段（¶4）明确指出：“Honeybees cannot manufacture the sterols they require from scratch and must instead obtain them through their diet.”（蜜蜂无法自行合成所需固醇，必须通过饮食获取），与题干直接相反。"
+        },
+        {
+          "id": 2,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "In the 2026 commercial field trials in California and Idaho, colonies fed the nutritionally complete pollen replacement had a significantly higher winter survival rate than those given conventional feeds.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 0,
+          "explanationZh": "答案为 TRUE。原文第 11 段（¶11）明确说明，到次年三月，食用营养完备饲料的蜂群有 85% 存活，而食用传统商业饲料的蜂群约为 71%，死亡率降低了约 48%，与题干表述完全一致。"
+        },
+        {
+          "id": 3,
+          "type": "MULTIPLE CHOICE",
+          "question": "According to the article, how could providing managed honeybees with nutritionally complete artificial feeds benefit wild bee species?",
+          "options": [
+            "A. Wild bees will directly consume the engineered yeast inside commercial beehives.",
+            "B. It could ease competition between managed honeybees and wild bees for limited natural flowering plants.",
+            "C. It will eliminate parasitic mites and viral diseases across all wild insect populations.",
+            "D. It removes the need to protect diverse flowering landscapes in agricultural regions."
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 B。原文第 14 段（¶14）明确指出，在大量引入人工蜂群授粉的农业地区，争夺稀缺开花植物会给野生蜂种带来压力，而提供营养完备的人工饲料“could reduce that competition”（能够缓解这种竞争）。A、C 项无依据；D 项与末段“cannot replace the ecological benefits of diverse flowering landscapes”相反。"
+        }
+      ]
+    },
     {
       "id": "2026-12-21-greenland-cold-war-sediment-ice-sheet-warning",
       "date": "2026-12-21",
