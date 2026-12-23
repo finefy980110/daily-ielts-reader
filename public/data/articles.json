@@ -1,9 +1,734 @@
 {
   "meta": {
     "maxArticles": 60,
-    "updatedAt": "2026-12-22"
+    "updatedAt": "2026-12-23"
   },
   "articles": [
+    {
+      "id": "2026-12-23-apollo-17-moon-rocks-sulfur-signature",
+      "date": "2026-12-23",
+      "section": "Science",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261222065140.htm",
+      "author": "Brown University",
+      "difficulty": "Band 7.0–7.5",
+      "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+      "standfirst": "Scientists analyzing Apollo 17 samples discovered a mysterious sulfur signature unlike anything found on Earth, pointing to an ancient lunar atmosphere or traces of the planet Theia.",
+      "summaryZh": "布朗大学领衔发表于《地球物理研究杂志：行星》的研究，利用现代二次离子质谱技术分析了自 1972 年阿波罗 17 号任务以来密封保存逾半个世纪的月球火山岩样本，意外发现其中硫-33 同位素比例与地球截然不同。科学家提出两种可能解释：要么月球早期曾存在稀薄大气并与月幔发生过未知的物质交换，要么这些样本保存了当年撞击原始地球并形成月球的火星大小天体“忒伊亚”（Theia）的化学遗迹。",
+      "paragraphs": [
+        "When NASA’s final Apollo mission returned from the Moon in 1972, several lunar samples were sealed and set aside rather than immediately studied. The idea was that future generations of scientists, equipped with more sophisticated technology, might uncover secrets that were beyond the reach of researchers at the time.",
+        "More than five decades later, that decision has paid off. A research team led by a Brown University scientist has uncovered an unexpected chemical signature in rocks collected from the Moon’s Taurus Littrow region during Apollo 17. The findings, published in the journal JGR: Planets, reveal that volcanic material within the samples contains unusually low levels of sulfur-33, one of four stable isotopes of sulfur. The sulfur isotope ratios differ dramatically from those typically found on Earth.",
+        "Isotopes are different forms of the same chemical element that vary slightly in atomic mass. The relative abundance of these isotopes can provide a distinctive chemical fingerprint, helping scientists determine where rocks originated and what processes they experienced. Similar isotope signatures in two rocks can indicate that they share a common source.",
+        "Previous research has established that Earth and the Moon have remarkably similar oxygen isotope compositions. Scientists had generally expected sulfur isotopes to follow the same pattern, according to James Dottin, an assistant professor of Earth, environmental and planetary sciences at Brown University who led the study.",
+        "“Before this, it was thought that the lunar mantle had the same sulfur isotope composition as Earth,” Dottin said. “That’s what I expected to see when analyzing these samples, but instead we saw values that are very different from anything we find on Earth.”",
+        "The material examined by Dottin came from a double drive tube, a hollow metal cylinder that Apollo 17 astronauts Gene Cernan and Harrison Schmitt pushed approximately 60 centimeters into the lunar soil. After the samples arrived on Earth, NASA sealed the tube inside a helium chamber to preserve its contents in pristine condition. This effort was part of the Apollo Next Generation Sample Analysis program, known as ANGSA, which was designed to make exceptionally well-preserved lunar material available for future scientific investigations.",
+        "In recent years, NASA has begun granting academic researchers access to these samples through a competitive application process. With support from LunaSCOPE, Brown University’s lunar science research consortium, Dottin proposed examining the sulfur isotope composition using secondary ion mass spectrometry. This highly sensitive analytical method was not available to researchers when the Apollo 17 samples originally arrived on Earth in 1972.",
+        "Dottin specifically selected volcanic rock fragments that appeared to have originated in the lunar mantle, the vast layer beneath the Moon’s crust. “I was targeting sulfur that had a texture that would suggest it was erupted with the rock and not added through a different process,” he said. The enormous difference between the sulfur isotope ratios in the lunar samples and those found on Earth initially left Dottin questioning his results, prompting the team to double-check every step.",
+        "Dottin has identified two possible explanations for the unusual sulfur signature. The first involves chemical reactions that may have occurred during the Moon’s early history. Unusually low levels of sulfur-33 can result from interactions between sulfur and ultraviolet radiation in an atmosphere thin enough to allow the radiation to penetrate.",
+        "Although the Moon lacks a substantial atmosphere today, scientists believe it may have possessed a temporary atmosphere early in its existence. Such an environment could have allowed sunlight to trigger chemical reactions that altered the sulfur isotope ratios.",
+        "If this process explains the unusual sulfur found in the volcanic samples, it could point to a previously unrecognized mechanism that transported material from the Moon’s surface into its deep interior. “That would be evidence of ancient exchange of materials from the lunar surface to the mantle,” Dottin said. “On Earth, we have plate tectonics that does that, but the Moon doesn’t have plate tectonics. So this idea of some kind of exchange mechanism on the early Moon is exciting.”",
+        "Another intriguing possibility is that the unusual sulfur dates back to the formation of the Moon itself. According to the leading theory of lunar formation, a planetary body roughly the size of Mars, known as Theia, collided with the young Earth. Material scattered into space by the enormous impact eventually came together to form the Moon.",
+        "If Theia possessed a sulfur isotope signature substantially different from Earth’s, remnants of that original chemical composition may have survived within the lunar mantle for billions of years. The Apollo 17 samples could therefore contain chemical clues left behind by the ancient planetary collision.",
+        "The current findings do not establish which of these two explanations is correct. Dottin hopes that future investigations of sulfur isotopes on Mars and other celestial bodies will provide the evidence needed to resolve the mystery. Ultimately, mapping the chemical fingerprints of different planetary bodies could help researchers reconstruct not only the Moon’s origins but also the processes that shaped the entire solar system."
+      ],
+      "paragraphAnalyses": [
+        {
+          "index": 0,
+          "translationZh": "1972 年美国宇航局最后一次阿波罗登月任务返回地球时，多份月球样本被密封保存起来，而非立即投入研究。当时的初衷是，配备更先进技术的后代科学家或许能揭开当时研究者力所不及的奥秘。",
+          "grammar": {
+            "sentence": "The idea was that future generations of scientists, equipped with more sophisticated technology, might uncover secrets that were beyond the reach of researchers at the time.",
+            "breakdown": "主干：The idea was that...（that 引导表语从句）；两个逗号间的过去分词短语 equipped with... 作定语修饰 scientists；句末 that 引导定语从句修饰 secrets，beyond the reach of 为地道固定搭配，意为“超出……的能力范围”。"
+          }
+        },
+        {
+          "index": 1,
+          "translationZh": "五十多年后，这一远见卓识的决定获得了回报。布朗大学一位科学家领衔的研究团队，在阿波罗 17 号于月球陶拉斯-利特罗山谷采集的岩石中发现了一种出人意料的化学特征。发表于《地球物理研究杂志：行星》的研究表明，样本中的火山物质含有异常偏低的硫-33（硫的四种稳定同位素之一），其硫同位素比值与地球上的常见数值截然不同。",
+          "grammar": {
+            "sentence": "The findings, published in the journal JGR: Planets, reveal that volcanic material within the samples contains unusually low levels of sulfur-33, one of four stable isotopes of sulfur.",
+            "breakdown": "主干：The findings reveal that...；published in... 为过去分词短语作插入定语；that 引导宾语从句，句末名词短语 one of four stable isotopes of sulfur 作 sulfur-33 的同位语。"
+          }
+        },
+        {
+          "index": 2,
+          "translationZh": "同位素是同一种化学元素在原子质量上略有差异的不同形态。这些同位素的相对丰度可以提供独特的化学指纹，帮助科学家判断岩石的起源以及它们所经历的地质过程。两块岩石若拥有相似的同位素特征，便可能意味着它们源自同一源头。",
+          "grammar": {
+            "sentence": "The relative abundance of these isotopes can provide a distinctive chemical fingerprint, helping scientists determine where rocks originated and what processes they experienced.",
+            "breakdown": "主干：The relative abundance of these isotopes can provide a distinctive chemical fingerprint；现在分词短语 helping scientists determine... 作结果状语，determine 后接由 where 和 what 引导的两个并列宾语从句。"
+          }
+        },
+        {
+          "index": 3,
+          "translationZh": "此前的多项研究已经证实，地球与月球拥有惊人相似的氧同位素组成。据领导这项研究的布朗大学地球、环境与行星科学系助理教授詹姆斯·多廷介绍，科学家们此前普遍认为硫同位素也会遵循同样的规律。",
+          "grammar": null
+        },
+        {
+          "index": 4,
+          "translationZh": "“在此之前，学界普遍认为月幔的硫同位素组成与地球相同，”多廷说，“我在分析这些样本时原本也预期会看到同样的结果，但我们实际测得的数值却与地球上发现的任何物质都大相径庭。”",
+          "grammar": null
+        },
+        {
+          "index": 5,
+          "translationZh": "多廷研究的样本来自一根双驱动采样管——一种由阿波罗 17 号宇航员尤金·塞尔南和哈里森·施密特插入月壤约 60 厘米深的中空金属圆筒。样本运抵地球后，NASA 将采样管密封在氦气舱内，以保持其原始纯净状态。这项举措属于“阿波罗新一代样本分析计划”（ANGSA），旨在将保存极为完好的月球物质留待未来的科学探索。",
+          "grammar": {
+            "sentence": "This effort was part of the Apollo Next Generation Sample Analysis program, known as ANGSA, which was designed to make exceptionally well-preserved lunar material available for future scientific investigations.",
+            "breakdown": "主干：This effort was part of...；known as ANGSA 作插入定语；which 引导非限制性定语从句，内部使用 make + 宾语 + 宾补（available for...）结构。"
+          }
+        },
+        {
+          "index": 6,
+          "translationZh": "近年来，NASA 开始通过竞争性申请机制向学术界研究人员开放这些样本。在布朗大学月球科学研究联盟 LunaSCOPE 的支持下，多廷提出利用二次离子质谱法检测硫同位素组成——1972 年阿波罗 17 号样本刚运抵地球时，科学家们尚不具备这种高灵敏度分析手段。",
+          "grammar": null
+        },
+        {
+          "index": 7,
+          "translationZh": "多廷专门挑选了看似源自月幔（月球地壳下方广阔岩层）的火山岩碎屑。“我锁定的是那些结构特征表明随岩石一同喷发、而非经由其他过程混入的硫，”他解释道。月球样本与地球硫同位素比值之间的巨大差异最初让多廷一度怀疑自己的结果，促使团队反复核查了每一个实验步骤。",
+          "grammar": {
+            "sentence": "The enormous difference between the sulfur isotope ratios in the lunar samples and those found on Earth initially left Dottin questioning his results, prompting the team to double-check every step.",
+            "breakdown": "主干：The enormous difference... initially left Dottin questioning his results（leave sb doing sth 表示“使某人处于某种状态”）；其中代词 those 指代 sulfur isotope ratios；句末现在分词短语 prompting the team to... 作结果状语。"
+          }
+        },
+        {
+          "index": 8,
+          "translationZh": "多廷为这一异常的硫特征提出了两种可能的解释。第一种涉及月球早期历史上可能发生过的化学反应：在稀薄到足以让紫外线穿透的大气层中，硫与紫外线辐射之间的相互作用可能导致硫-33 含量异常偏低。",
+          "grammar": {
+            "sentence": "Unusually low levels of sulfur-33 can result from interactions between sulfur and ultraviolet radiation in an atmosphere thin enough to allow the radiation to penetrate.",
+            "breakdown": "主干：Unusually low levels of sulfur-33 can result from interactions...；result from 意为“由……引起”；句末形容词短语 thin enough to allow... 作后置定语修饰 atmosphere。"
+          }
+        },
+        {
+          "index": 9,
+          "translationZh": "尽管今天的月球缺乏厚重的大气层，但科学家认为它在诞生早期或许曾拥有过短暂的大气。这样的环境可能促使阳光触发改变硫同位素比例的化学反应。",
+          "grammar": null
+        },
+        {
+          "index": 10,
+          "translationZh": "如果这一过程确实解释了火山样本中异常硫的来源，那么它可能指向一种此前未被认识的机制——将月球表面物质输送至深层内部。“这将成为古代月球表面与月幔之间发生物质交换的证据，”多廷说，“在地球上，板块构造完成了这项工作，但月球并没有板块构造。因此早期月球可能存在某种物质交换机制的想法令人振奋。”",
+          "grammar": {
+            "sentence": "If this process explains the unusual sulfur found in the volcanic samples, it could point to a previously unrecognized mechanism that transported material from the Moon’s surface into its deep interior.",
+            "breakdown": "主干：it could point to a previously unrecognized mechanism；If 引导条件状语从句，found in... 作后置定语修饰 sulfur；that 引导定语从句具体说明 mechanism 的功能。"
+          }
+        },
+        {
+          "index": 11,
+          "translationZh": "另一种耐人寻味的可能是，这种异常的硫可以追溯到月球诞生本身。根据关于月球形成的主流理论，一颗大小约与火星相当的行星天体——“忒伊亚”（Theia）——曾撞击年轻的地球，巨大撞击抛入太空的物质最终聚集形成了月球。",
+          "grammar": {
+            "sentence": "According to the leading theory of lunar formation, a planetary body roughly the size of Mars, known as Theia, collided with the young Earth.",
+            "breakdown": "主干：a planetary body... collided with the young Earth；roughly the size of Mars（名词短语作后置定语）和 known as Theia（过去分词短语作插入定语）紧凑交代天体特征与名称。"
+          }
+        },
+        {
+          "index": 12,
+          "translationZh": "如果忒伊亚原本就拥有与地球截然不同的硫同位素特征，那么那种原始化学成分的遗迹或许已在月幔深处保存了数十亿年。因此，阿波罗 17 号样本中可能封存着那场远古行星大碰撞遗留下来的化学线索。",
+          "grammar": null
+        },
+        {
+          "index": 13,
+          "translationZh": "目前的研究结果尚未确定这两种解释哪一种正确。多廷希望未来对火星及其他天体硫同位素的探测能够提供解开谜团的证据。归根结底，绘制不同行星天体的化学指纹图谱，不仅能帮助研究人员重建月球的起源，还能揭示塑造整个太阳系的演化历程。",
+          "grammar": {
+            "sentence": "Ultimately, mapping the chemical fingerprints of different planetary bodies could help researchers reconstruct not only the Moon’s origins but also the processes that shaped the entire solar system.",
+            "breakdown": "主干：mapping the chemical fingerprints...（动名词短语作主语）+ could help researchers reconstruct...；not only A but also B 连接两个并列宾语，层层递进升华研究的宇宙学意义。"
+          }
+        }
+      ],
+      "vocabulary": {
+        "sophisticated": {
+          "word": "sophisticated",
+          "lemma": "sophisticated",
+          "forms": [
+            "sophisticated"
+          ],
+          "phoneticUK": "/səˈfɪs.tɪ.keɪ.tɪd/",
+          "phoneticUS": "/səˈfɪs.tə.keɪ.t̬ɪd/",
+          "pos": "adj.",
+          "meaningZh": "精密的，先进的，复杂的（修饰科研仪器与技术的高频核心词）",
+          "mnemonic": "词根 soph-（智慧）+ -isticated → 凝聚高度智慧打造出来的精密技术。",
+          "synonyms": [
+            "advanced",
+            "refined",
+            "complex",
+            "cutting-edge"
+          ],
+          "collocations": [
+            "sophisticated technology",
+            "sophisticated instruments",
+            "highly sophisticated"
+          ]
+        },
+        "signature": {
+          "word": "signature",
+          "lemma": "signature",
+          "forms": [
+            "signature",
+            "signatures"
+          ],
+          "phoneticUK": "/ˈsɪɡ.nə.tʃər/",
+          "phoneticUS": "/ˈsɪɡ.nə.tʃɚ/",
+          "pos": "n.",
+          "meaningZh": "特征，标记，识别信号（科学阅读高频熟词僻义：并非“签名”，而是指独特的化学/光谱特征）",
+          "mnemonic": "sign（记号、标志）+ -ature → 像亲笔签名一样独一无二的“特征信号”。",
+          "synonyms": [
+            "fingerprint",
+            "marker",
+            "trace",
+            "indicator"
+          ],
+          "collocations": [
+            "chemical signature",
+            "isotope signature",
+            "distinctive signature"
+          ]
+        },
+        "isotopes": {
+          "word": "isotope",
+          "lemma": "isotope",
+          "forms": [
+            "isotope",
+            "isotopes"
+          ],
+          "phoneticUK": "/ˈaɪ.sə.təʊp/",
+          "phoneticUS": "/ˈaɪ.sə.toʊp/",
+          "pos": "n.",
+          "meaningZh": "同位素（物理、化学、考古测年与地质类雅思阅读高频术语）",
+          "mnemonic": "iso-（相同）+ top（位置，同 topic）→ 在元素周期表上占据“相同位置”的原子变体，即“同位素”。",
+          "synonyms": [
+            "atomic variant",
+            "nuclide"
+          ],
+          "collocations": [
+            "stable isotopes",
+            "sulfur isotope ratios",
+            "isotope composition"
+          ]
+        },
+        "abundance": {
+          "word": "abundance",
+          "lemma": "abundance",
+          "forms": [
+            "abundance"
+          ],
+          "phoneticUK": "/əˈbʌn.dəns/",
+          "phoneticUS": "/əˈbʌn.dəns/",
+          "pos": "n.",
+          "meaningZh": "丰度，丰富，大量（化学与天文学中 relative abundance 指元素或同位素的“相对丰度/含量比例”）",
+          "mnemonic": "ab-（加强）+ und（波浪涌出）+ -ance → 充沛涌出的数量，即“丰度、丰富”。",
+          "synonyms": [
+            "proportion",
+            "concentration",
+            "plenty",
+            "profusion"
+          ],
+          "collocations": [
+            "relative abundance",
+            "in abundance",
+            "natural abundance"
+          ]
+        },
+        "distinctive": {
+          "word": "distinctive",
+          "lemma": "distinctive",
+          "forms": [
+            "distinctive"
+          ],
+          "phoneticUK": "/dɪˈstɪŋk.tɪv/",
+          "phoneticUS": "/dɪˈstɪŋk.tɪv/",
+          "pos": "adj.",
+          "meaningZh": "独特的，与众不同的，有特色的",
+          "mnemonic": "distinct（截然不同的）+ -ive → 让人一眼就能区分出来的“独特”特征。",
+          "synonyms": [
+            "unique",
+            "characteristic",
+            "distinguishing",
+            "unmistakable"
+          ],
+          "collocations": [
+            "distinctive fingerprint",
+            "distinctive feature",
+            "distinctive pattern"
+          ]
+        },
+        "originated": {
+          "word": "originate",
+          "lemma": "originate",
+          "forms": [
+            "originate",
+            "originated",
+            "originates",
+            "originating"
+          ],
+          "phoneticUK": "/əˈrɪdʒ.ɪ.neɪt/",
+          "phoneticUS": "/əˈrɪdʒ.ə.neɪt/",
+          "pos": "v.",
+          "meaningZh": "起源于，发源于，来自（常与 in / from 搭配）",
+          "mnemonic": "origin（起源）+ -ate（动词后缀）→ 追溯其起源。",
+          "synonyms": [
+            "stem from",
+            "arise from",
+            "derive from",
+            "emerge from"
+          ],
+          "collocations": [
+            "originated in the mantle",
+            "originate from",
+            "where rocks originated"
+          ]
+        },
+        "compositions": {
+          "word": "composition",
+          "lemma": "composition",
+          "forms": [
+            "composition",
+            "compositions"
+          ],
+          "phoneticUK": "/ˌkɒm.pəˈzɪʃ.ən/",
+          "phoneticUS": "/ˌkɑːm.pəˈzɪʃ.ən/",
+          "pos": "n.",
+          "meaningZh": "成分，构成，组成（自然科学中指岩石、大气的“化学成分”，而非仅指“作文/乐曲”）",
+          "mnemonic": "com-（共同）+ pos（放置）+ -ition → 各种元素拼放在一起构成的“成分”。",
+          "synonyms": [
+            "makeup",
+            "structure",
+            "constitution",
+            "content"
+          ],
+          "collocations": [
+            "chemical composition",
+            "isotope composition",
+            "mineral composition"
+          ]
+        },
+        "pristine": {
+          "word": "pristine",
+          "lemma": "pristine",
+          "forms": [
+            "pristine"
+          ],
+          "phoneticUK": "/ˈprɪs.tiːn/",
+          "phoneticUS": "/ˈprɪs.tiːn/",
+          "pos": "adj.",
+          "meaningZh": "原始纯净的，未受污染的，崭新如初的（环保与航天科研高分词汇）",
+          "mnemonic": "词根 prist-（最初、原始，同 primitive）+ -ine → 保持最初纯净未受玷污状态的。",
+          "synonyms": [
+            "unspoiled",
+            "untouched",
+            "uncontaminated",
+            "immaculate"
+          ],
+          "collocations": [
+            "pristine condition",
+            "pristine environment",
+            "pristine samples"
+          ]
+        },
+        "consortium": {
+          "word": "consortium",
+          "lemma": "consortium",
+          "forms": [
+            "consortium",
+            "consortia"
+          ],
+          "phoneticUK": "/kənˈsɔː.ti.əm/",
+          "phoneticUS": "/kənˈsɔːr.t̬i.əm/",
+          "pos": "n.",
+          "meaningZh": "联盟，财团，研究联合体（多所大学、机构或企业组成的合作联盟）",
+          "mnemonic": "con-（共同）+ sort（命运、伙伴）+ -ium → 结成共同体合作的联盟。",
+          "synonyms": [
+            "alliance",
+            "coalition",
+            "syndicate",
+            "partnership"
+          ],
+          "collocations": [
+            "research consortium",
+            "international consortium",
+            "form a consortium"
+          ]
+        },
+        "analytical": {
+          "word": "analytical",
+          "lemma": "analytical",
+          "forms": [
+            "analytical"
+          ],
+          "phoneticUK": "/ˌæn.əˈlɪt.ɪ.kəl/",
+          "phoneticUS": "/ˌæn.əˈlɪt̬.ɪ.kəl/",
+          "pos": "adj.",
+          "meaningZh": "分析的，解析的，精密检测的",
+          "mnemonic": "analysis（分析）→ analytical（分析性的）。",
+          "synonyms": [
+            "diagnostic",
+            "investigative",
+            "systematic",
+            "methodical"
+          ],
+          "collocations": [
+            "analytical method",
+            "analytical skills",
+            "analytical tool"
+          ]
+        },
+        "fragments": {
+          "word": "fragment",
+          "lemma": "fragment",
+          "forms": [
+            "fragment",
+            "fragments"
+          ],
+          "phoneticUK": "/ˈfræɡ.mənt/",
+          "phoneticUS": "/ˈfræɡ.mənt/",
+          "pos": "n.",
+          "meaningZh": "碎片，碎屑，残片",
+          "mnemonic": "词根 frag-（打碎，同 fragile）+ -ment → 碎裂下来的小块。",
+          "synonyms": [
+            "piece",
+            "shard",
+            "remnant",
+            "particle"
+          ],
+          "collocations": [
+            "rock fragments",
+            "tiny fragments",
+            "bone fragments"
+          ]
+        },
+        "erupted": {
+          "word": "erupt",
+          "lemma": "erupt",
+          "forms": [
+            "erupt",
+            "erupted",
+            "erupts",
+            "erupting"
+          ],
+          "phoneticUK": "/ɪˈrʌpt/",
+          "phoneticUS": "/ɪˈrʌpt/",
+          "pos": "v.",
+          "meaningZh": "喷发，爆发（既指火山喷发，也可喻指冲突、抗议突然爆发）",
+          "mnemonic": "e-（向外）+ rupt（破裂，同 disrupt）→ 岩浆从地壳冲破向外喷出。",
+          "synonyms": [
+            "burst forth",
+            "explode",
+            "break out",
+            "discharge"
+          ],
+          "collocations": [
+            "erupted with the rock",
+            "volcano erupted",
+            "erupt into violence"
+          ]
+        },
+        "prompting": {
+          "word": "prompt",
+          "lemma": "prompt",
+          "forms": [
+            "prompt",
+            "prompted",
+            "prompts",
+            "prompting"
+          ],
+          "phoneticUK": "/prɒmpt/",
+          "phoneticUS": "/prɑːmpt/",
+          "pos": "v.",
+          "meaningZh": "促使，引发，激起（新闻与科研写作高频因果动词：prompt sb to do sth）",
+          "mnemonic": "pro-（向前）+ empt（拿、推）→ 推人往前行动，即“促使、引发”。",
+          "synonyms": [
+            "trigger",
+            "spur",
+            "induce",
+            "motivate"
+          ],
+          "collocations": [
+            "prompting the team to",
+            "prompt an investigation",
+            "prompt concerns"
+          ]
+        },
+        "penetrate": {
+          "word": "penetrate",
+          "lemma": "penetrate",
+          "forms": [
+            "penetrate",
+            "penetrated",
+            "penetrates",
+            "penetrating"
+          ],
+          "phoneticUK": "/ˈpen.ɪ.treɪt/",
+          "phoneticUS": "/ˈpen.ə.treɪt/",
+          "pos": "v.",
+          "meaningZh": "穿透，渗透，进入（文中指紫外线辐射“穿透”稀薄月球大气）",
+          "mnemonic": "词根 pen-（内部、深入）+ -etrate → 一直刺入到内部，即“穿透、渗透”。",
+          "synonyms": [
+            "pierce",
+            "permeate",
+            "pass through",
+            "infiltrate"
+          ],
+          "collocations": [
+            "allow radiation to penetrate",
+            "penetrate the atmosphere",
+            "penetrate the market"
+          ]
+        },
+        "substantial": {
+          "word": "substantial",
+          "lemma": "substantial",
+          "forms": [
+            "substantial",
+            "substantially"
+          ],
+          "phoneticUK": "/səbˈstæn.ʃəl/",
+          "phoneticUS": "/səbˈstæn.ʃəl/",
+          "pos": "adj.",
+          "meaningZh": "相当大的，厚重的，可观的（副词 substantially 表“显著地、大幅度地”）",
+          "mnemonic": "substance（实质、物质）+ -ial → 分量十足、具有实质规模的。",
+          "synonyms": [
+            "considerable",
+            "significant",
+            "sizable",
+            "major"
+          ],
+          "collocations": [
+            "substantial atmosphere",
+            "substantially different",
+            "substantial evidence"
+          ]
+        },
+        "temporary": {
+          "word": "temporary",
+          "lemma": "temporary",
+          "forms": [
+            "temporary"
+          ],
+          "phoneticUK": "/ˈtem.pər.ər.i/",
+          "phoneticUS": "/ˈtem.pə.rer.i/",
+          "pos": "adj.",
+          "meaningZh": "暂时的，短暂的，临时的（与 permanent“永久的”相对）",
+          "mnemonic": "词根 tempor-（时间，同 contemporary）+ -ary → 只持续一段时间的，即“暂时的”。",
+          "synonyms": [
+            "transient",
+            "brief",
+            "short-lived",
+            "provisional"
+          ],
+          "collocations": [
+            "temporary atmosphere",
+            "temporary measure",
+            "temporary setback"
+          ]
+        },
+        "mechanism": {
+          "word": "mechanism",
+          "lemma": "mechanism",
+          "forms": [
+            "mechanism",
+            "mechanisms"
+          ],
+          "phoneticUK": "/ˈmek.ə.nɪ.zəm/",
+          "phoneticUS": "/ˈmek.ə.nɪ.zəm/",
+          "pos": "n.",
+          "meaningZh": "机制，机理，作用方式（文中指月球表面与月幔之间的“物质交换机制”）",
+          "mnemonic": "mechan（机械装置）+ -ism → 像精密机械般运转的系统机制。",
+          "synonyms": [
+            "process",
+            "pathway",
+            "system",
+            "operation"
+          ],
+          "collocations": [
+            "exchange mechanism",
+            "unrecognized mechanism",
+            "defense mechanism"
+          ]
+        },
+        "intriguing": {
+          "word": "intriguing",
+          "lemma": "intriguing",
+          "forms": [
+            "intriguing"
+          ],
+          "phoneticUK": "/ɪnˈtriː.ɡɪŋ/",
+          "phoneticUS": "/ɪnˈtriː.ɡɪŋ/",
+          "pos": "adj.",
+          "meaningZh": "引人入胜的，耐人寻味的，激起好奇心的（雅思阅读与口语替代 interesting 的高级词）",
+          "mnemonic": "intrigue（引起极大兴趣/密谋）+ -ing → 让人忍不住一探究竟的。",
+          "synonyms": [
+            "fascinating",
+            "compelling",
+            "captivating",
+            "thought-provoking"
+          ],
+          "collocations": [
+            "intriguing possibility",
+            "intriguing clue",
+            "deeply intriguing"
+          ]
+        },
+        "collided": {
+          "word": "collide",
+          "lemma": "collide",
+          "forms": [
+            "collide",
+            "collided",
+            "collides",
+            "colliding",
+            "collision"
+          ],
+          "phoneticUK": "/kəˈlaɪd/",
+          "phoneticUS": "/kəˈlaɪd/",
+          "pos": "v.",
+          "meaningZh": "碰撞，相撞（常与 with 连用，名词为 collision）",
+          "mnemonic": "col-（共同）+ lid（撞击）+ -e → 迎头撞在一起。",
+          "synonyms": [
+            "crash into",
+            "impact",
+            "smash into",
+            "clash"
+          ],
+          "collocations": [
+            "collided with Earth",
+            "planetary collision",
+            "head-on collision"
+          ]
+        },
+        "scattered": {
+          "word": "scatter",
+          "lemma": "scatter",
+          "forms": [
+            "scatter",
+            "scattered",
+            "scatters",
+            "scattering"
+          ],
+          "phoneticUK": "/ˈskæt.ər/",
+          "phoneticUS": "/ˈskæt̬.ɚ/",
+          "pos": "v.",
+          "meaningZh": "散落，抛散，驱散（文中指撞击将大量物质“抛散”到太空中）",
+          "mnemonic": "与 shatter（粉碎）形近 → 撞碎后向四周“散落”。",
+          "synonyms": [
+            "disperse",
+            "spread",
+            "strew",
+            "eject"
+          ],
+          "collocations": [
+            "scattered into space",
+            "widely scattered",
+            "scatter seeds"
+          ]
+        },
+        "remnants": {
+          "word": "remnant",
+          "lemma": "remnant",
+          "forms": [
+            "remnant",
+            "remnants"
+          ],
+          "phoneticUK": "/ˈrem.nənt/",
+          "phoneticUS": "/ˈrem.nənt/",
+          "pos": "n.",
+          "meaningZh": "残余，遗迹，残留部分（考古、地质与天文学高频书面名词）",
+          "mnemonic": "与 remain（留下、剩余）同源 → 历经沧桑残留下来的部分。",
+          "synonyms": [
+            "remains",
+            "vestige",
+            "trace",
+            "relic"
+          ],
+          "collocations": [
+            "remnants of chemical composition",
+            "ancient remnants",
+            "tiny remnants"
+          ]
+        },
+        "celestial": {
+          "word": "celestial",
+          "lemma": "celestial",
+          "forms": [
+            "celestial"
+          ],
+          "phoneticUK": "/səˈles.ti.əl/",
+          "phoneticUS": "/səˈles.tʃəl/",
+          "pos": "adj.",
+          "meaningZh": "天体的，天空的，宇宙的（celestial bodies 为天文学标准表达“天体”）",
+          "mnemonic": "拉丁词根 cael-（天空、天堂）+ -estial → 属于广袤天空与宇宙的。",
+          "synonyms": [
+            "astronomical",
+            "cosmic",
+            "planetary",
+            "heavenly"
+          ],
+          "collocations": [
+            "celestial bodies",
+            "celestial event",
+            "celestial navigation"
+          ]
+        },
+        "reconstruct": {
+          "word": "reconstruct",
+          "lemma": "reconstruct",
+          "forms": [
+            "reconstruct",
+            "reconstructed",
+            "reconstructs",
+            "reconstructing"
+          ],
+          "phoneticUK": "/ˌriː.kənˈstrʌkt/",
+          "phoneticUS": "/ˌriː.kənˈstrʌkt/",
+          "pos": "v.",
+          "meaningZh": "重建，复原（依据科学线索还原天体或历史起源）",
+          "mnemonic": "re-（重新）+ construct（建造）→ 重新拼合还原历史真相。",
+          "synonyms": [
+            "rebuild",
+            "piece together",
+            "recreate",
+            "restore"
+          ],
+          "collocations": [
+            "reconstruct the Moon’s origins",
+            "reconstruct past climates",
+            "reconstruct events"
+          ]
+        }
+      },
+      "quizzes": [
+        {
+          "id": 1,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "Before analyzing the Apollo 17 samples, James Dottin expected the Moon’s sulfur isotope composition to closely resemble that of Earth.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 0,
+          "explanationZh": "答案为 TRUE。原文第 4–5 段（¶4–5）明确指出，由于地球与月球的氧同位素组成极其相似，科学家普遍预期硫同位素也会如此，Dottin 本人直言：“Before this, it was thought that the lunar mantle had the same sulfur isotope composition as Earth. That’s what I expected to see when analyzing these samples...” 与题干完全一致。"
+        },
+        {
+          "id": 2,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "The new study conclusively proved that the unusual sulfur-33 levels originated from chemical remnants of the planetary body Theia.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文最后一段（¶14）明确指出：“The current findings do not establish which of these two explanations is correct.”（目前的结果尚未确定这两种解释哪一种正确），因此并未“确凿证明”一定来自忒伊亚。"
+        },
+        {
+          "id": 3,
+          "type": "MULTIPLE CHOICE",
+          "question": "Why did NASA seal some Apollo 17 lunar samples inside a helium chamber rather than analyzing all of them in 1972?",
+          "options": [
+            "A. The astronauts had accidentally contaminated the samples with Earth’s atmosphere.",
+            "B. NASA anticipated that future scientists with more advanced instruments would be able to extract insights impossible in 1972.",
+            "C. Secondary ion mass spectrometry required the rocks to age for at least fifty years before testing.",
+            "D. Helium was needed to trigger chemical reactions between sulfur and ultraviolet light."
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 B。原文第 1 段与第 6–7 段（¶1, ¶6–7）明确说明，NASA 将部分样本密封保存，是为了让配备更精密技术（如 1972 年尚不存在的二次离子质谱法）的后代科学家能揭开当时无法触及的奥秘。A、C、D 均与原文不符。"
+        }
+      ]
+    },
     {
       "id": "2026-12-22-missing-nutrients-honeybees-engineered-yeast",
       "date": "2026-12-22",
