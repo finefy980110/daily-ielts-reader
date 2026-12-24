@@ -1,9 +1,695 @@
 {
   "meta": {
     "maxArticles": 60,
-    "updatedAt": "2026-12-23"
+    "updatedAt": "2026-12-24"
   },
   "articles": [
+    {
+      "id": "2026-12-24-mediterranean-diet-upgrade-cuts-diabetes-risk",
+      "date": "2026-12-24",
+      "section": "Science",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261222034052.htm",
+      "author": "Universidad de Navarra",
+      "difficulty": "Band 6.5–7.5",
+      "title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
+      "standfirst": "An enhanced Mediterranean diet combined with moderate calorie reduction, regular exercise, and professional support reduced the risk of type 2 diabetes by 31% in Europe’s largest nutrition trial.",
+      "summaryZh": "西班牙纳瓦拉大学领衔开展的欧洲最大规模营养临床试验 PREDIMED-Plus（发表于《内科学年鉴》）历时六年追踪 4,746 名中老年受试者发现，在传统地中海饮食基础上结合适度热量限制、规律运动与专业体重管理指导，可将 2 型糖尿病相对发病风险进一步降低 31%。在减肥与降糖药物备受瞩目的当下，这项研究有力证明了可持续、低成本的综合生活方式干预对遏制全球糖尿病危机的重要价值。",
+      "paragraphs": [
+        "A Mediterranean diet may offer even greater protection against type 2 diabetes when combined with a few targeted lifestyle changes. A major clinical trial in Spain found that pairing the diet with moderate calorie reduction, regular physical activity, and professional weight management support lowered the relative risk of developing the disease by 31% compared with following a traditional Mediterranean diet alone.",
+        "The findings come from PREDIMED-Plus, the largest nutrition trial conducted in Europe, involving the University of Navarra and more than 200 researchers across more than 100 primary care centers within Spain’s National Health System.",
+        "The Mediterranean diet is already widely recognized for its health benefits. Built around vegetables, fruits, legumes, whole grains, nuts, olive oil, and fish, this eating pattern has been associated with better cardiovascular and metabolic health. Researchers wanted to determine whether combining it with additional lifestyle interventions could provide even greater protection against diabetes.",
+        "Published in Annals of Internal Medicine, the study tracked 4,746 adults between the ages of 55 and 75 for six years. All participants had overweight or obesity and metabolic syndrome, a combination of health problems including elevated blood sugar, high blood pressure, excess abdominal fat, and abnormal cholesterol levels, though none had previously been diagnosed with cardiovascular disease or diabetes.",
+        "To determine whether an enhanced Mediterranean diet could offer additional protection, the researchers randomly assigned participants to two groups. The first group followed a Mediterranean diet with a planned reduction in daily energy intake of about 600 calories, a program of moderate physical activity including brisk walking and strength training, and ongoing professional guidance. The comparison group received advice on following a traditional Mediterranean diet without calorie restrictions or specific exercise recommendations.",
+        "After six years, the estimated absolute risk of developing type 2 diabetes was 9.5% among participants in the intensive lifestyle intervention group, compared with 12% in the comparison group. The statistical analysis found that the incidence of diabetes was relatively lower by 31% in the intervention group.",
+        "Participants receiving the more comprehensive intervention experienced additional benefits. They lost an average of 3.3 kg and reduced their waist circumference by 3.6 cm, compared with 0.6 kg and 0.3 cm among those following the traditional diet alone. In practical terms, the intervention prevented approximately three cases of type 2 diabetes for every 100 people who participated, a difference that could have substantial public health implications if replicated on a larger scale.",
+        "“Applied at scale in at-risk populations, these modest and sustained lifestyle changes could prevent thousands of new diagnoses every year,” said Miguel Ángel Martínez-González, Professor of Preventive Medicine and Public Health at the University of Navarra and one of the project’s principal investigators.",
+        "According to estimates from the International Diabetes Federation, more than 530 million adults worldwide live with type 2 diabetes. Several factors are contributing to the rapid rise in cases, including urbanization, sedentary lifestyles, population aging, and increasing rates of obesity. Persistently elevated blood sugar can damage organs and blood vessels, increasing the risk of heart disease, kidney disease, and other metabolic complications.",
+        "“The Mediterranean diet acts synergistically to improve insulin sensitivity and reduce inflammation. With PREDIMED-Plus, we demonstrate that combining calorie control and physical activity enhances these benefits,” explained co-first author Miguel Ruiz-Canela. “It is a tasty, sustainable and culturally accepted approach that offers a practical and effective way to prevent type 2 diabetes — a global disease that is, to a large extent, avoidable.”",
+        "Although the findings provide strong evidence for the benefits of the intervention among older adults with elevated metabolic risk, diabetes prevention was a secondary outcome of the larger clinical trial, and researchers also relied on participants to report how closely they followed their diets.",
+        "An accompanying editorial by nutrition specialists at Temple University highlighted the clinical importance of the results while noting that introducing this approach outside the Mediterranean region presents several challenges. These include unequal access to nutritious food, urban environments that may discourage physical activity, and limited availability of professional support.",
+        "The editorial advocates for stronger public policies that make healthy food and supportive environments more accessible across different communities. At a time when medications for obesity and diabetes are receiving considerable attention, the PREDIMED-Plus findings offer an important reminder that sustained, professionally supported lifestyle changes can also produce meaningful health benefits.",
+        "Researchers believe primary care providers could incorporate this approach into routine healthcare, potentially offering a sustainable and cost-effective way to prevent type 2 diabetes across large populations."
+      ],
+      "paragraphAnalyses": [
+        {
+          "index": 0,
+          "translationZh": "如果将地中海饮食与几项有针对性的生活方式调整相结合，它或许能为预防 2 型糖尿病提供更强有力的保护。西班牙开展的一项大型临床试验发现，与单纯遵循传统地中海饮食相比，将该饮食模式与适度减少热量摄入、规律体育锻炼以及专业体重管理支持相结合，可将罹患该疾病的相对风险降低 31%。",
+          "grammar": {
+            "sentence": "A major clinical trial in Spain found that pairing the diet with moderate calorie reduction, regular physical activity, and professional weight management support lowered the relative risk of developing the disease by 31% compared with following a traditional Mediterranean diet alone.",
+            "breakdown": "主干：A major clinical trial found that...；that 引导宾语从句，从句主语为动名词短语 pairing the diet with A, B, and C，谓语为 lowered；句末 compared with following... 为过去分词短语作比较状语，前后两个动名词 pairing 与 following 平行工整。"
+          }
+        },
+        {
+          "index": 1,
+          "translationZh": "这一发现源自欧洲迄今开展的最大规模营养临床试验 PREDIMED-Plus，由纳瓦拉大学牵头，汇聚了西班牙国家医疗体系内 100 多家初级保健中心的 200 余名研究人员。",
+          "grammar": null
+        },
+        {
+          "index": 2,
+          "translationZh": "地中海饮食的健康益处早已广受认可。这种以蔬菜、水果、豆类、全谷物、坚果、橄榄油和鱼类为核心的饮食模式，一直与更佳的心血管和代谢健康相关联。研究人员希望确定，将其与其他生活方式干预相结合，是否能对糖尿病提供更有力的防护。",
+          "grammar": {
+            "sentence": "Built around vegetables, fruits, legumes, whole grains, nuts, olive oil, and fish, this eating pattern has been associated with better cardiovascular and metabolic health.",
+            "breakdown": "主干：this eating pattern has been associated with...；句首过去分词短语 Built around... 作方式/特征状语，精炼概括地中海饮食的食材构成，be associated with 为科研文章高频搭配。"
+          }
+        },
+        {
+          "index": 3,
+          "translationZh": "这项发表于《内科学年鉴》的研究，在六年时间里追踪了 4,746 名年龄在 55 至 75 岁之间的成年人。所有受试者均存在超重或肥胖以及代谢综合征——即包括血糖偏高、高血压、腹部脂肪过多和胆固醇异常在内的健康问题组合，但此前均未被诊断出心血管疾病或糖尿病。",
+          "grammar": {
+            "sentence": "All participants had overweight or obesity and metabolic syndrome, a combination of health problems including elevated blood sugar, high blood pressure, excess abdominal fat, and abnormal cholesterol levels, though none had previously been diagnosed with cardiovascular disease or diabetes.",
+            "breakdown": "主干：All participants had...；a combination of health problems... 作 metabolic syndrome 的同位语，并用 including... 列举具体指标；句末 though 引导让步状语从句，交代入组筛选排除条件。"
+          }
+        },
+        {
+          "index": 4,
+          "translationZh": "为了验证强化版地中海饮食能否提供额外保护，研究人员将受试者随机分为两组。第一组遵循每日计划减少约 600 千卡能量摄入的地中海饮食，辅以快走和力量训练等中等强度体育活动，并获得持续的专业指导；对照组则仅获得遵循传统地中海饮食的建议，没有热量限制或具体运动要求。",
+          "grammar": null
+        },
+        {
+          "index": 5,
+          "translationZh": "六年之后，强化生活方式干预组罹患 2 型糖尿病的估计绝对风险为 9.5%，而对照组为 12%。统计分析显示，干预组的糖尿病发病率相对降低了 31%。",
+          "grammar": null
+        },
+        {
+          "index": 6,
+          "translationZh": "接受更全面干预的受试者还收获了额外益处：他们平均减重 3.3 公斤、腰围缩小 3.6 厘米，而单纯遵循传统饮食的对照组仅平均减重 0.6 公斤、腰围缩小 0.3 厘米。从实际效果看，该干预每 100 名参与者就能预防约 3 例 2 型糖尿病——若能在更大范围内推广，这一差异将产生深远的公共卫生意义。",
+          "grammar": {
+            "sentence": "In practical terms, the intervention prevented approximately three cases of type 2 diabetes for every 100 people who participated, a difference that could have substantial public health implications if replicated on a larger scale.",
+            "breakdown": "主干：the intervention prevented approximately three cases...；a difference that could have... 为同位语总结前句数据的现实价值，内部嵌套省略状语从句 if [it is] replicated on a larger scale。"
+          }
+        },
+        {
+          "index": 7,
+          "translationZh": "“如果在高风险人群中大规模推广，这些温和而持久的生活方式改变每年可预防数千例新发诊断，”纳瓦拉大学预防医学与公共卫生教授、项目主要负责人之一米格尔·安赫尔·马丁内斯-冈萨雷斯表示。",
+          "grammar": {
+            "sentence": "Applied at scale in at-risk populations, these modest and sustained lifestyle changes could prevent thousands of new diagnoses every year.",
+            "breakdown": "主干：these modest and sustained lifestyle changes could prevent...；句首过去分词短语 Applied at scale... 作条件状语（相当于 If they are applied at scale...），表达简洁地道。"
+          }
+        },
+        {
+          "index": 8,
+          "translationZh": "根据国际糖尿病联盟的估算，全球有超过 5.3 亿成年人患有 2 型糖尿病。促成病例迅速攀升的因素包括城市化进程、久坐不动的生活方式、人口老龄化以及不断上升的肥胖率。持续偏高的血糖会损伤器官和血管，增加心脏病、肾病及其他代谢并发症的风险。",
+          "grammar": {
+            "sentence": "Persistently elevated blood sugar can damage organs and blood vessels, increasing the risk of heart disease, kidney disease, and other metabolic complications.",
+            "breakdown": "主干：Persistently elevated blood sugar can damage organs and blood vessels；现在分词短语 increasing the risk of... 作结果状语，清晰交代病理因果链。"
+          }
+        },
+        {
+          "index": 9,
+          "translationZh": "“地中海饮食通过协同作用改善胰岛素敏感性并减轻炎症。借助 PREDIMED-Plus 研究，我们证明了将热量控制与体育活动结合能进一步放大这些益处，”论文共同第一作者米格尔·鲁伊斯-卡内拉解释道，“这是一种美味、可持续且易被文化接受的方案，为预防 2 型糖尿病——一种在很大程度上可以避免的全球性疾病——提供了切实有效的途径。”",
+          "grammar": {
+            "sentence": "It is a tasty, sustainable and culturally accepted approach that offers a practical and effective way to prevent type 2 diabetes — a global disease that is, to a large extent, avoidable.",
+            "breakdown": "主干：It is a... approach；that 引导定语从句修饰 approach；破折号后 a global disease... 作 type 2 diabetes 的同位语，其中插入语 to a large extent（在很大程度上）使学术表述严谨克制。"
+          }
+        },
+        {
+          "index": 10,
+          "translationZh": "尽管这些发现为该干预措施在代谢风险较高的老年群体中的益处提供了强有力证据，但糖尿病预防只是这项大型临床试验的次要终点指标，而且研究人员还依赖受试者自行报告饮食依从情况。",
+          "grammar": null
+        },
+        {
+          "index": 11,
+          "translationZh": "天普大学营养学专家在同期配发的社论中强调了这一结果的临床重要性，同时也指出在地中海以外的地区推广该方案面临多重挑战，包括获取营养食物的机会不均、不利于体育活动的城市环境以及专业支持的匮乏。",
+          "grammar": {
+            "sentence": "An accompanying editorial by nutrition specialists at Temple University highlighted the clinical importance of the results while noting that introducing this approach outside the Mediterranean region presents several challenges.",
+            "breakdown": "主干：An accompanying editorial... highlighted the clinical importance...；while noting that... 为“连词 + 现在分词”作伴随状语，内部嵌套动名词短语 introducing this approach... 作从句主语。"
+          }
+        },
+        {
+          "index": 12,
+          "translationZh": "这篇社论呼吁出台更有力的公共政策，使健康食品和支持性环境在不同社区都更加触手可及。在治疗肥胖和糖尿病的药物备受关注的当下，PREDIMED-Plus 的发现发出了重要提醒：在专业支持下坚持持久的生活方式改变，同样能够带来显著的健康收益。",
+          "grammar": {
+            "sentence": "At a time when medications for obesity and diabetes are receiving considerable attention, the PREDIMED-Plus findings offer an important reminder that sustained, professionally supported lifestyle changes can also produce meaningful health benefits.",
+            "breakdown": "主干：the PREDIMED-Plus findings offer an important reminder that...；句首 At a time when... 作时代背景状语（雅思写作高分引入句型）；that 引导同位语从句解释 reminder 的具体内容。"
+          }
+        },
+        {
+          "index": 13,
+          "translationZh": "研究人员认为，初级医疗保健机构可以将这种方法纳入日常医疗服务，从而为在庞大人群中预防 2 型糖尿病提供一种可持续且具成本效益的方案。",
+          "grammar": null
+        }
+      ],
+      "vocabulary": {
+        "interventions": {
+          "word": "intervention",
+          "lemma": "intervention",
+          "forms": [
+            "intervention",
+            "interventions"
+          ],
+          "phoneticUK": "/ˌɪn.təˈven.ʃən/",
+          "phoneticUS": "/ˌɪn.t̬ɚˈven.ʃən/",
+          "pos": "n.",
+          "meaningZh": "干预措施，介入，干涉（医学与公共卫生领域常用 lifestyle intervention 指“生活方式干预”）",
+          "mnemonic": "inter-（在中间）+ vent（来）+ -ion → 走到中间采取措施介入，即“干预”。",
+          "synonyms": [
+            "measure",
+            "treatment",
+            "action",
+            "program"
+          ],
+          "collocations": [
+            "lifestyle interventions",
+            "early intervention",
+            "medical intervention"
+          ]
+        },
+        "metabolic": {
+          "word": "metabolic",
+          "lemma": "metabolic",
+          "forms": [
+            "metabolic"
+          ],
+          "phoneticUK": "/ˌmet.əˈbɒl.ɪk/",
+          "phoneticUS": "/ˌmet̬.əˈbɑː.lɪk/",
+          "pos": "adj.",
+          "meaningZh": "新陈代谢的，代谢的（metabolic syndrome“代谢综合征”为健康科普高频术语）",
+          "mnemonic": "meta-（变化）+ bol（转化）+ -ic → 体内营养与能量代谢相关的。",
+          "synonyms": [
+            "physiological",
+            "biochemical",
+            "digestive"
+          ],
+          "collocations": [
+            "metabolic health",
+            "metabolic syndrome",
+            "metabolic complications"
+          ]
+        },
+        "syndrome": {
+          "word": "syndrome",
+          "lemma": "syndrome",
+          "forms": [
+            "syndrome"
+          ],
+          "phoneticUK": "/ˈsɪn.drəʊm/",
+          "phoneticUS": "/ˈsɪn.droʊm/",
+          "pos": "n.",
+          "meaningZh": "综合征，并发症状群（由多种相关症状共同构成的病症）",
+          "mnemonic": "syn-（共同）+ drome（跑、并发）→ 多种症状一起跑出来并发，即“综合征”。",
+          "synonyms": [
+            "condition",
+            "disorder",
+            "ailment",
+            "complex"
+          ],
+          "collocations": [
+            "metabolic syndrome",
+            "chronic fatigue syndrome",
+            "burnout syndrome"
+          ]
+        },
+        "abnormal": {
+          "word": "abnormal",
+          "lemma": "abnormal",
+          "forms": [
+            "abnormal"
+          ],
+          "phoneticUK": "/æbˈnɔː.məl/",
+          "phoneticUS": "/æbˈnɔːr.məl/",
+          "pos": "adj.",
+          "meaningZh": "异常的，反常的，不正常的",
+          "mnemonic": "ab-（偏离、不）+ normal（正常的）→ 偏离正常标准的。",
+          "synonyms": [
+            "irregular",
+            "atypical",
+            "unusual",
+            "anomalous"
+          ],
+          "collocations": [
+            "abnormal cholesterol levels",
+            "abnormal growth",
+            "abnormal behavior"
+          ]
+        },
+        "randomly": {
+          "word": "randomly",
+          "lemma": "randomly",
+          "forms": [
+            "randomly"
+          ],
+          "phoneticUK": "/ˈræn.dəm.li/",
+          "phoneticUS": "/ˈræn.dəm.li/",
+          "pos": "adv.",
+          "meaningZh": "随机地，任意地（randomly assigned 是随机对照临床试验的标准表达）",
+          "mnemonic": "random（随机的）+ -ly → 不按人为偏好随机地。",
+          "synonyms": [
+            "arbitrarily",
+            "by chance",
+            "unsystematically"
+          ],
+          "collocations": [
+            "randomly assigned",
+            "randomly selected",
+            "distributed randomly"
+          ]
+        },
+        "intensive": {
+          "word": "intensive",
+          "lemma": "intensive",
+          "forms": [
+            "intensive"
+          ],
+          "phoneticUK": "/ɪnˈten.sɪv/",
+          "phoneticUS": "/ɪnˈten.sɪv/",
+          "pos": "adj.",
+          "meaningZh": "强化的，密集的，高强度的（intensive lifestyle intervention 指“强化生活方式干预”）",
+          "mnemonic": "in-（加强）+ tens（拉紧）+ -ive → 强度高、密度大的。",
+          "synonyms": [
+            "rigorous",
+            "thorough",
+            "concentrated",
+            "comprehensive"
+          ],
+          "collocations": [
+            "intensive intervention",
+            "intensive care",
+            "intensive training"
+          ]
+        },
+        "incidence": {
+          "word": "incidence",
+          "lemma": "incidence",
+          "forms": [
+            "incidence"
+          ],
+          "phoneticUK": "/ˈɪn.sɪ.dəns/",
+          "phoneticUS": "/ˈɪn.sə.dəns/",
+          "pos": "n.",
+          "meaningZh": "发病率，发生率（流行病学与雅思健康类阅读核心名词，注意区分 incident“事件”）",
+          "mnemonic": "in-（落入）+ cid（发生、落下）+ -ence → 疾病落在人群中发生的比率，即“发病率”。",
+          "synonyms": [
+            "rate",
+            "occurrence",
+            "frequency",
+            "prevalence"
+          ],
+          "collocations": [
+            "incidence of diabetes",
+            "high incidence",
+            "reduce the incidence of"
+          ]
+        },
+        "comprehensive": {
+          "word": "comprehensive",
+          "lemma": "comprehensive",
+          "forms": [
+            "comprehensive"
+          ],
+          "phoneticUK": "/ˌkɒm.prɪˈhen.sɪv/",
+          "phoneticUS": "/ˌkɑːm.prəˈhen.sɪv/",
+          "pos": "adj.",
+          "meaningZh": "全面的，综合的，详尽的",
+          "mnemonic": "com-（全部）+ prehens（抓住，同 comprehend 理解）+ -ive → 把所有方面都囊括抓住的，即“全面的”。",
+          "synonyms": [
+            "thorough",
+            "all-encompassing",
+            "extensive",
+            "holistic"
+          ],
+          "collocations": [
+            "comprehensive intervention",
+            "comprehensive study",
+            "comprehensive plan"
+          ]
+        },
+        "circumference": {
+          "word": "circumference",
+          "lemma": "circumference",
+          "forms": [
+            "circumference"
+          ],
+          "phoneticUK": "/səˈkʌm.fər.əns/",
+          "phoneticUS": "/sɚˈkʌm.fɚ.əns/",
+          "pos": "n.",
+          "meaningZh": "周长，圆周，围度（waist circumference 为医学健康标准词组“腰围”）",
+          "mnemonic": "circum-（周围、一圈）+ fer（带来、绕行）+ -ence → 绕着外面量一圈的长度，即“周长、围度”。",
+          "synonyms": [
+            "perimeter",
+            "girth",
+            "measurement around"
+          ],
+          "collocations": [
+            "waist circumference",
+            "reduce circumference",
+            "earth’s circumference"
+          ]
+        },
+        "replicated": {
+          "word": "replicate",
+          "lemma": "replicate",
+          "forms": [
+            "replicate",
+            "replicated",
+            "replicates",
+            "replicating"
+          ],
+          "phoneticUK": "/ˈrep.lɪ.keɪt/",
+          "phoneticUS": "/ˈrep.lə.keɪt/",
+          "pos": "v.",
+          "meaningZh": "复制，推广重现，复刻（科研中指在更大规模或不同人群中“复现”实验成果）",
+          "mnemonic": "re-（再次）+ plic（折叠、重复）+ -ate → 照原样再做一次，即“复制、复现”。",
+          "synonyms": [
+            "reproduce",
+            "duplicate",
+            "repeat",
+            "scale up"
+          ],
+          "collocations": [
+            "replicated on a larger scale",
+            "replicate results",
+            "difficult to replicate"
+          ]
+        },
+        "preventive": {
+          "word": "preventive",
+          "lemma": "preventive",
+          "forms": [
+            "preventive"
+          ],
+          "phoneticUK": "/prɪˈven.tɪv/",
+          "phoneticUS": "/prɪˈven.t̬ɪv/",
+          "pos": "adj.",
+          "meaningZh": "预防性的，防患于未然的（亦作 preventative，医疗与公共政策高频词）",
+          "mnemonic": "prevent（预防）+ -ive（……的）→ 起预防作用的。",
+          "synonyms": [
+            "precautionary",
+            "proactive",
+            "protective",
+            "prophylactic"
+          ],
+          "collocations": [
+            "preventive medicine",
+            "preventive measures",
+            "preventive care"
+          ]
+        },
+        "urbanization": {
+          "word": "urbanization",
+          "lemma": "urbanization",
+          "forms": [
+            "urbanization"
+          ],
+          "phoneticUK": "/ˌɜː.bən.aɪˈzeɪ.ʃən/",
+          "phoneticUS": "/ˌɝː.bə.nəˈzeɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "城市化，城镇化（雅思大作文社会与健康话题最高频名词之一）",
+          "mnemonic": "urban（城市的）+ -ize + -ation → 向城市生活方式转变的过程。",
+          "synonyms": [
+            "city growth",
+            "urban expansion",
+            "metropolitanization"
+          ],
+          "collocations": [
+            "rapid urbanization",
+            "driven by urbanization",
+            "impact of urbanization"
+          ]
+        },
+        "sedentary": {
+          "word": "sedentary",
+          "lemma": "sedentary",
+          "forms": [
+            "sedentary"
+          ],
+          "phoneticUK": "/ˈsed.ən.tər.i/",
+          "phoneticUS": "/ˈsed.ən.ter.i/",
+          "pos": "adj.",
+          "meaningZh": "久坐的，缺乏运动的（sedentary lifestyle 是雅思健康类写作必背金句搭配）",
+          "mnemonic": "词根 sed-（坐，同 sediment 沉淀）+ -entary → 整天坐着不动的。",
+          "synonyms": [
+            "inactive",
+            "desk-bound",
+            "stationary",
+            "immobile"
+          ],
+          "collocations": [
+            "sedentary lifestyles",
+            "sedentary job",
+            "increasingly sedentary"
+          ]
+        },
+        "complications": {
+          "word": "complication",
+          "lemma": "complication",
+          "forms": [
+            "complication",
+            "complications"
+          ],
+          "phoneticUK": "/ˌkɒm.plɪˈkeɪ.ʃən/",
+          "phoneticUS": "/ˌkɑːm.pləˈkeɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "并发症，复杂化因素（医学语境常指基础疾病引发的心肾等“并发症”）",
+          "mnemonic": "com-（共同）+ plic（折叠）+ -ation → 病情缠绕叠加引出的新病症，即“并发症”。",
+          "synonyms": [
+            "secondary condition",
+            "side effect",
+            "difficulty",
+            "setback"
+          ],
+          "collocations": [
+            "metabolic complications",
+            "serious complications",
+            "avoid complications"
+          ]
+        },
+        "synergistically": {
+          "word": "synergistically",
+          "lemma": "synergistically",
+          "forms": [
+            "synergistically"
+          ],
+          "phoneticUK": "/ˌsɪn.əˈdʒɪs.tɪk.li/",
+          "phoneticUS": "/ˌsɪn.ɚˈdʒɪs.tɪk.li/",
+          "pos": "adv.",
+          "meaningZh": "协同地，产生增效作用地（指多种健康成分共同发力实现 1+1>2 的效果）",
+          "mnemonic": "syn-（共同）+ erg（工作、能量）+ -istically → 齐心协力产生更大效果地。",
+          "synonyms": [
+            "jointly",
+            "cooperatively",
+            "in tandem",
+            "mutually"
+          ],
+          "collocations": [
+            "act synergistically",
+            "work synergistically",
+            "combine synergistically"
+          ]
+        },
+        "inflammation": {
+          "word": "inflammation",
+          "lemma": "inflammation",
+          "forms": [
+            "inflammation"
+          ],
+          "phoneticUK": "/ˌɪn.fləˈmeɪ.ʃən/",
+          "phoneticUS": "/ˌɪn.fləˈmeɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "炎症，发炎（慢性炎症是现代医学与营养学报道的核心高频词）",
+          "mnemonic": "in-（进入）+ flam（火焰，同 flame）+ -ation → 体内像着了火一样红肿发炎。",
+          "synonyms": [
+            "swelling",
+            "irritation",
+            "inflammatory response"
+          ],
+          "collocations": [
+            "reduce inflammation",
+            "chronic inflammation",
+            "widespread inflammation"
+          ]
+        },
+        "avoidable": {
+          "word": "avoidable",
+          "lemma": "avoidable",
+          "forms": [
+            "avoidable"
+          ],
+          "phoneticUK": "/əˈvɔɪ.də.bəl/",
+          "phoneticUS": "/əˈvɔɪ.də.bəl/",
+          "pos": "adj.",
+          "meaningZh": "可避免的，可预防的",
+          "mnemonic": "avoid（避免）+ -able（能够……的）→ 可以通过努力避免的。",
+          "synonyms": [
+            "preventable",
+            "avertable",
+            "escapable",
+            "unnecessary"
+          ],
+          "collocations": [
+            "largely avoidable",
+            "avoidable disease",
+            "avoidable deaths"
+          ]
+        },
+        "accompanying": {
+          "word": "accompanying",
+          "lemma": "accompany",
+          "forms": [
+            "accompany",
+            "accompanied",
+            "accompanies",
+            "accompanying"
+          ],
+          "phoneticUK": "/əˈkʌm.pə.ni.ɪŋ/",
+          "phoneticUS": "/əˈkʌm.pə.ni.ɪŋ/",
+          "pos": "adj.",
+          "meaningZh": "随附的，同期配发的，伴随的（accompanying editorial 指医学期刊同期配发的“评论社论”）",
+          "mnemonic": "ac-（去）+ company（陪伴）+ -ing → 陪伴在旁一同刊发的。",
+          "synonyms": [
+            "associated",
+            "related",
+            "paired",
+            "attendant"
+          ],
+          "collocations": [
+            "accompanying editorial",
+            "accompanying symptoms",
+            "accompanying report"
+          ]
+        },
+        "discourage": {
+          "word": "discourage",
+          "lemma": "discourage",
+          "forms": [
+            "discourage",
+            "discouraged",
+            "discourages",
+            "discouraging"
+          ],
+          "phoneticUK": "/dɪˈskʌr.ɪdʒ/",
+          "phoneticUS": "/dɪˈskɝː.ɪdʒ/",
+          "pos": "v.",
+          "meaningZh": "阻碍，抑制，使气馁（文中指缺乏步道或公园的城市环境“不利于/抑制”体育锻炼）",
+          "mnemonic": "dis-（去掉）+ courage（勇气、动力）→ 打消积极性，即“阻碍、抑制”。",
+          "synonyms": [
+            "deter",
+            "inhibit",
+            "hinder",
+            "dissuade"
+          ],
+          "collocations": [
+            "discourage physical activity",
+            "discourage smoking",
+            "strongly discourage"
+          ]
+        },
+        "advocates": {
+          "word": "advocate",
+          "lemma": "advocate",
+          "forms": [
+            "advocate",
+            "advocated",
+            "advocates",
+            "advocating"
+          ],
+          "phoneticUK": "/ˈæd.və.keɪt/",
+          "phoneticUS": "/ˈæd.və.keɪt/",
+          "pos": "v.",
+          "meaningZh": "提倡，倡导，主张（雅思写作 Task 2 提出政策建议的高级动词）",
+          "mnemonic": "ad-（去）+ voc（声音、呼喊，同 voice）+ -ate → 大声疾呼支持某项主张，即“倡导”。",
+          "synonyms": [
+            "promote",
+            "champion",
+            "endorse",
+            "call for"
+          ],
+          "collocations": [
+            "advocate for stronger policies",
+            "strongly advocate",
+            "advocate reform"
+          ]
+        },
+        "cost-effective": {
+          "word": "cost-effective",
+          "lemma": "cost-effective",
+          "forms": [
+            "cost-effective"
+          ],
+          "phoneticUK": "/ˌkɒst.ɪˈfek.tɪv/",
+          "phoneticUS": "/ˌkɑːst.əˈfek.tɪv/",
+          "pos": "adj.",
+          "meaningZh": "具成本效益的，划算的，性价比高的（公共政策与医疗经济学核心评价词）",
+          "mnemonic": "cost（成本）+ effective（有效的）→ 花费成本少而收效显著的。",
+          "synonyms": [
+            "economical",
+            "efficient",
+            "affordable",
+            "value-for-money"
+          ],
+          "collocations": [
+            "cost-effective way",
+            "highly cost-effective",
+            "cost-effective solution"
+          ]
+        },
+        "incorporate": {
+          "word": "incorporate",
+          "lemma": "incorporate",
+          "forms": [
+            "incorporate",
+            "incorporated",
+            "incorporates",
+            "incorporating"
+          ],
+          "phoneticUK": "/ɪnˈkɔː.pər.eɪt/",
+          "phoneticUS": "/ɪnˈkɔːr.pə.reɪt/",
+          "pos": "v.",
+          "meaningZh": "纳入，将……融入（incorporate into routine healthcare 指“纳入常规医疗体系”）",
+          "mnemonic": "in-（进入）+ corpor（团体、体系）+ -ate → 吸收融入进现有体系里。",
+          "synonyms": [
+            "integrate",
+            "adopt",
+            "embed",
+            "include"
+          ],
+          "collocations": [
+            "incorporate into routine healthcare",
+            "incorporate changes",
+            "widely incorporated"
+          ]
+        }
+      },
+      "quizzes": [
+        {
+          "id": 1,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "Participants in the comparison group were instructed to avoid the Mediterranean diet altogether and eat their usual meals.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 5 段（¶5）明确指出：“The comparison group received advice on following a traditional Mediterranean diet without calorie restrictions or specific exercise recommendations.”（对照组同样接受了遵循传统地中海饮食的建议，只是没有热量限制或具体运动要求），与题干中的“avoid the Mediterranean diet altogether”完全相反。"
+        },
+        {
+          "id": 2,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "In the PREDIMED-Plus trial, participants were required to have their daily food intake weighed and recorded by researchers in a hospital laboratory.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 11 段（¶11）明确提到研究的局限性之一是“researchers also relied on participants to report how closely they followed their diets”（研究人员依赖受试者自行报告饮食依从情况），并非在医院实验室由研究人员称重记录。"
+        },
+        {
+          "id": 3,
+          "type": "MULTIPLE CHOICE",
+          "question": "According to the Temple University editorial, what is a key barrier to adopting the PREDIMED-Plus approach outside the Mediterranean region?",
+          "options": [
+            "A. The Mediterranean diet has no effect on insulin sensitivity in non-European populations.",
+            "B. Unequal access to nutritious food, urban environments that discourage exercise, and limited professional support.",
+            "C. Most adults outside Spain are already taking diabetes medications that conflict with olive oil.",
+            "D. Primary care centers outside Europe are legally prohibited from offering dietary advice."
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 B。原文第 12 段（¶12）明确列举了在地中海以外地区推广该方案的挑战：“unequal access to nutritious food, urban environments that may discourage physical activity, and limited availability of professional support.” A、C、D 均无原文依据。"
+        }
+      ]
+    },
     {
       "id": "2026-12-23-apollo-17-moon-rocks-sulfur-signature",
       "date": "2026-12-23",
