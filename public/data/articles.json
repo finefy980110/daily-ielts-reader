@@ -1,9 +1,668 @@
 {
   "meta": {
     "maxArticles": 60,
-    "updatedAt": "2026-12-24"
+    "updatedAt": "2026-12-25"
   },
   "articles": [
+    {
+      "id": "2026-12-25-baboons-curiosity-learning-reward",
+      "date": "2026-12-25",
+      "section": "Science",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261222065115.htm",
+      "author": "PLOS / Paris Sciences et Lettres University",
+      "difficulty": "Band 6.5–7.0",
+      "title": "Scientists discover a surprisingly human trait in baboons",
+      "standfirst": "Two baboons repeatedly gave up easy food rewards in favor of more challenging touchscreen tasks, suggesting some monkeys may find learning inherently rewarding.",
+      "summaryZh": "法国巴黎文理研究大学（PSL）等机构发表于《公共科学图书馆：综合》（PLOS One）的一项动物认知实验发现，在可自由参与的触屏测试中，尽管多数几内亚狒狒倾向选择稳拿食物的简单任务，但仍有两只狒狒反复放弃唾手可得的食物奖励、主动挑选更具挑战性的难题。这一发现暗示“为了学习本身的乐趣而探索”的内在好奇心或许并非人类独有，但研究者也谨慎提醒，尚需更多实验确认它们是否真正追踪自身的学习进步。",
+      "paragraphs": [
+        "For some monkeys, the satisfaction of learning something new may be a reward in itself. An intriguing experiment has revealed that certain baboons voluntarily choose challenging tasks over easier ones, even when doing so means passing up guaranteed food rewards.",
+        "The findings, published in the open-access journal PLOS One, come from a study conducted by Noëmon Baudouin of Paris Sciences et Lettres University in France and colleagues.",
+        "Researchers have long known that many primates are curious about their surroundings and actively seek out new information. However, a more complex form of curiosity, the motivation to learn simply for the pleasure of learning, had previously been documented only in humans. Baudouin and colleagues designed a series of experiments to investigate whether baboons might also be driven by a desire to develop and improve their abilities.",
+        "The study involved 22 baboons living at the CNRS Primatology Station in France. Using a touchscreen, the monkeys could select from several tasks that offered food rewards for correctly identifying a symbol. The challenges differed in difficulty, with anywhere from zero to three incorrect symbols appearing alongside the correct answer.",
+        "The baboons participated entirely of their own accord and were free to enter or leave the testing area whenever they wanted. Once each animal had completed 1,500 trials, the researchers used mathematical models to investigate what motivated their choices.",
+        "As might be expected, the monkeys generally favored the easiest challenge, selecting it approximately two-thirds of the time. However, two baboons, named Mako and Lome, displayed a different pattern. Both showed a preference for more demanding tasks, despite having access to easier alternatives.",
+        "The behavior of Mako and Lome suggests that some baboons are willing to sacrifice immediate benefits in exchange for a more challenging experience. This is consistent with a form of curiosity in which the opportunity to learn and improve may itself provide satisfaction.",
+        "The researchers caution, however, that their experiment involved a relatively small group of captive baboons with extensive training. Further studies could investigate whether similar behavior occurs when animals encounter challenges resembling those they might face in the wild. Such experiments could also make it easier to compare learning motivations across different species.",
+        "“Most of our baboons did the sensible thing and picked the task that gave a reward every time,” Baudouin said. “But two of them kept choosing harder tasks, giving up easy food for a challenge they could get better at. That’s what we’d expect if some monkeys find learning itself rewarding.”",
+        "“Our study suggests that some baboons enjoy learning for the sake of it, while others don’t seem to care, and just try to maximize short-term rewards. Analogies with humans are tempting but premature,” Baudouin added.",
+        "An important feature of the experiment was that the baboons could decide for themselves whether to participate, allowing researchers to explore their natural preferences without requiring them to complete particular tasks. “The baboons come to our testing booths whenever they like and leave whenever they want. Nobody forces them to perform experiments, which is exactly what makes their choices meaningful,” said co-author Nicolas Claidière.",
+        "Although the findings offer tantalizing evidence that the desire to learn may not be exclusively human, scientists have yet to establish whether baboons can recognize their own improvements and actively seek opportunities to make further progress. “We can’t yet say these baboons are tracking their own progress. Task difficulty is an indirect measure. The next step is to design experiments that measure learning progress directly,” said co-author Hugo Mercier."
+      ],
+      "paragraphAnalyses": [
+        {
+          "index": 0,
+          "translationZh": "对某些猴子而言，学会新事物带来的满足感本身或许就是一种奖赏。一项耐人寻味的实验揭示，部分狒狒会自愿选择更具挑战性的任务而非简单任务，即便这意味着放弃稳稳到手的食物奖励。",
+          "grammar": {
+            "sentence": "An intriguing experiment has revealed that certain baboons voluntarily choose challenging tasks over easier ones, even when doing so means passing up guaranteed food rewards.",
+            "breakdown": "主干：An intriguing experiment has revealed that...；choose A over B 意为“宁愿选择 A 而不选 B”；even when 引导让步状语从句，动名词 doing so 指代前文“选择更难任务”的行为，pass up 为地道短语“放弃、错失”。"
+          }
+        },
+        {
+          "index": 1,
+          "translationZh": "这项发表于开放获取期刊《公共科学图书馆：综合》（PLOS One）的研究成果，由法国巴黎文理研究大学的诺埃蒙·博杜安及其同事共同完成。",
+          "grammar": null
+        },
+        {
+          "index": 2,
+          "translationZh": "研究人员早就知道，许多灵长类动物对周围环境充满好奇，并会主动搜寻新信息。然而，一种更为复杂的好奇心——单纯为了学习的乐趣而学习的动机——此前仅在人类身上有过记录。博杜安及其同事设计了一系列实验，以探究狒狒是否也会受到发展与提升自身能力的渴望所驱动。",
+          "grammar": {
+            "sentence": "However, a more complex form of curiosity, the motivation to learn simply for the pleasure of learning, had previously been documented only in humans.",
+            "breakdown": "主干：a more complex form of curiosity... had previously been documented only in humans；两个逗号之间的名词短语 the motivation to learn... 作 curiosity 的同位语，精准界定“内在学习动机”的概念。"
+          }
+        },
+        {
+          "index": 3,
+          "translationZh": "这项研究涵盖了生活在法国国家科学研究中心（CNRS）灵长类动物研究站的 22 只狒狒。借助触摸屏，猴子们可以从多项任务中进行选择，只要正确识别出目标符号就能获得食物奖励。这些挑战难度各异，正确答案旁边会出现零到三个干扰错误符号。",
+          "grammar": {
+            "sentence": "The challenges differed in difficulty, with anywhere from zero to three incorrect symbols appearing alongside the correct answer.",
+            "breakdown": "主干：The challenges differed in difficulty；句末为经典的 with 复合结构（with + 名词短语 + 现在分词 appearing...）作伴随状语，生动具体地描述实验难度梯度的设置方式。"
+          }
+        },
+        {
+          "index": 4,
+          "translationZh": "狒狒们完全出于自愿参与测试，随时可以自由进出测试区域。在每只动物完成 1,500 次试验后，研究人员运用数学模型分析究竟是什么动机驱动了它们的选择。",
+          "grammar": {
+            "sentence": "Once each animal had completed 1,500 trials, the researchers used mathematical models to investigate what motivated their choices.",
+            "breakdown": "主干：the researchers used mathematical models to investigate...；Once 引导时间状语从句，过去完成时 had completed 强调先完成数据采集再建模；what 引导宾语从句作 investigate 的宾语。"
+          }
+        },
+        {
+          "index": 5,
+          "translationZh": "正如预料的那样，猴子们总体上偏爱最简单的挑战，大约三分之二的时间都选择了这一项。然而，两只名为马科（Mako）和洛梅（Lome）的狒狒却展现出截然不同的模式：尽管面前有更轻松的选项，它们俩却都偏爱更具挑战性的任务。",
+          "grammar": {
+            "sentence": "Both showed a preference for more demanding tasks, despite having access to easier alternatives.",
+            "breakdown": "主干：Both showed a preference for more demanding tasks；despite 后接动名词短语 having access to... 作让步状语，show a preference for 和 have access to 均为雅思读写核心搭配。"
+          }
+        },
+        {
+          "index": 6,
+          "translationZh": "马科和洛梅的行为表明，某些狒狒愿意牺牲眼前的直接利益，以换取更具挑战性的体验。这与一种特殊形式的好奇心相吻合——在这种好奇心中，学习与进步的机会本身就能带来满足感。",
+          "grammar": {
+            "sentence": "This is consistent with a form of curiosity in which the opportunity to learn and improve may itself provide satisfaction.",
+            "breakdown": "主干：This is consistent with a form of curiosity；in which 引导定语从句修饰 curiosity，其中反身代词 itself 用于强调主语 the opportunity（“机会本身就能带来满足感”）。"
+          }
+        },
+        {
+          "index": 7,
+          "translationZh": "不过研究人员谨慎提醒，他们的实验只涉及一小群受过广泛训练的圈养狒狒。未来研究可以探索当动物面对更接近野外环境的挑战时，是否也会出现类似行为；此类实验也有助于跨物种比较学习动机。",
+          "grammar": {
+            "sentence": "Further studies could investigate whether similar behavior occurs when animals encounter challenges resembling those they might face in the wild.",
+            "breakdown": "主干：Further studies could investigate whether...；whether 引导宾语从句，内部嵌套 when 引导的时间状语从句；现在分词短语 resembling those... 作后置定语修饰 challenges，those 指代 challenges。"
+          }
+        },
+        {
+          "index": 8,
+          "translationZh": "“我们大多数狒狒都做了明智的选择，挑选了每次都能拿到奖励的任务，”博杜安说，“但其中两只却不断选择更难的任务，为了能让自己变得更擅长的挑战而放弃轻松到手的食物。如果某些猴子觉得学习本身就充满回报，这正是我们会预期看到的表现。”",
+          "grammar": null
+        },
+        {
+          "index": 9,
+          "translationZh": "“我们的研究表明，有些狒狒纯粹为了学习本身而享受学习，而另一些则似乎并不在意，只想最大化短期回报。将其直接类比于人类虽然很有诱惑力，但目前还为时过早，”博杜安补充道。",
+          "grammar": null
+        },
+        {
+          "index": 10,
+          "translationZh": "该实验的一大重要特点在于狒狒可以自主决定是否参与，这使得研究人员能够在不强迫它们完成特定任务的情况下，探索其自然偏好。“狒狒们想来测试隔间就来，想走就走。没人强迫它们做实验，而这恰恰让它们的选择充满意义，”合著者尼古拉·克莱迪埃尔说道。",
+          "grammar": {
+            "sentence": "Nobody forces them to perform experiments, which is exactly what makes their choices meaningful.",
+            "breakdown": "主干：Nobody forces them to perform experiments；which 引导非限制性定语从句指代前面整个主句事实；从句中 what 引导表语从句，make + 宾语 + 宾补（meaningful）简洁有力。"
+          }
+        },
+        {
+          "index": 11,
+          "translationZh": "尽管这些发现提供了诱人的证据，表明求知欲或许并非人类所独有，但科学家尚未证实狒狒是否能够意识到自身的进步并主动寻找机会进一步提升。“我们还不能断定这些狒狒正在追踪自己的进步。任务难度只是间接衡量指标，下一步是设计能够直接测量学习进步的实验，”合著者雨果·梅西耶说道。",
+          "grammar": {
+            "sentence": "Although the findings offer tantalizing evidence that the desire to learn may not be exclusively human, scientists have yet to establish whether baboons can recognize their own improvements and actively seek opportunities to make further progress.",
+            "breakdown": "主干：scientists have yet to establish whether...；句首 Although 引导让步状语从句，内部含 that 引导的同位语从句修饰 evidence；have yet to do sth 为雅思阅读高频结构，意为“尚未做到……”。"
+          }
+        }
+      ],
+      "vocabulary": {
+        "intriguing": {
+          "word": "intriguing",
+          "lemma": "intriguing",
+          "forms": [
+            "intriguing"
+          ],
+          "phoneticUK": "/ɪnˈtriː.ɡɪŋ/",
+          "phoneticUS": "/ɪnˈtriː.ɡɪŋ/",
+          "pos": "adj.",
+          "meaningZh": "引人入胜的，耐人寻味的，激起好奇心的",
+          "mnemonic": "intrigue（引起浓厚兴趣）+ -ing → 让人忍不住想一探究竟的。",
+          "synonyms": [
+            "fascinating",
+            "compelling",
+            "captivating",
+            "curious"
+          ],
+          "collocations": [
+            "intriguing experiment",
+            "intriguing possibility",
+            "deeply intriguing"
+          ]
+        },
+        "voluntarily": {
+          "word": "voluntarily",
+          "lemma": "voluntarily",
+          "forms": [
+            "voluntarily"
+          ],
+          "phoneticUK": "/ˈvɒl.ən.tər.əl.i/",
+          "phoneticUS": "/ˌvɑː.lənˈter.əl.i/",
+          "pos": "adv.",
+          "meaningZh": "自愿地，主动地，非被迫地",
+          "mnemonic": "词根 vol-（意愿，同 volunteer 志愿者）+ -untarily → 出于自身意愿地。",
+          "synonyms": [
+            "willingly",
+            "freely",
+            "spontaneously",
+            "of one's own accord"
+          ],
+          "collocations": [
+            "voluntarily choose",
+            "participate voluntarily",
+            "act voluntarily"
+          ]
+        },
+        "guaranteed": {
+          "word": "guaranteed",
+          "lemma": "guarantee",
+          "forms": [
+            "guarantee",
+            "guaranteed",
+            "guarantees",
+            "guaranteeing"
+          ],
+          "phoneticUK": "/ˌɡær.ənˈtiːd/",
+          "phoneticUS": "/ˌɡer.ənˈtiːd/",
+          "pos": "adj.",
+          "meaningZh": "有保障的，稳拿的，必然得到的",
+          "mnemonic": "guarantee（保证、担保）+ -d → 肯定能到手的。",
+          "synonyms": [
+            "assured",
+            "certain",
+            "secure",
+            "reliable"
+          ],
+          "collocations": [
+            "guaranteed food rewards",
+            "guaranteed income",
+            "virtually guaranteed"
+          ]
+        },
+        "primates": {
+          "word": "primate",
+          "lemma": "primate",
+          "forms": [
+            "primate",
+            "primates"
+          ],
+          "phoneticUK": "/ˈpraɪ.meɪt/",
+          "phoneticUS": "/ˈpraɪ.meɪt/",
+          "pos": "n.",
+          "meaningZh": "灵长类动物（包括人类、猿类、猴子和狒狒，雅思动物行为类阅读必背词）",
+          "mnemonic": "词根 prim-（第一、最高级，同 primary）+ -ate → 动物界最高等的一目，即“灵长类”。",
+          "synonyms": [
+            "apes and monkeys",
+            "simians",
+            "anthropoids"
+          ],
+          "collocations": [
+            "non-human primates",
+            "primate behavior",
+            "primate cognition"
+          ]
+        },
+        "motivation": {
+          "word": "motivation",
+          "lemma": "motivation",
+          "forms": [
+            "motivation",
+            "motivations",
+            "motivated"
+          ],
+          "phoneticUK": "/ˌməʊ.tɪˈveɪ.ʃən/",
+          "phoneticUS": "/ˌmoʊ.t̬əˈveɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "动机，动力，积极性（心理学与教育类雅思阅读核心词）",
+          "mnemonic": "mot（移动、推动，同 motion）+ -ivation → 内心推动人去行动的力量，即“动机”。",
+          "synonyms": [
+            "drive",
+            "incentive",
+            "motive",
+            "impetus"
+          ],
+          "collocations": [
+            "learning motivations",
+            "intrinsic motivation",
+            "motivation to learn"
+          ]
+        },
+        "documented": {
+          "word": "document",
+          "lemma": "document",
+          "forms": [
+            "document",
+            "documented",
+            "documents",
+            "documenting"
+          ],
+          "phoneticUK": "/ˈdɒk.jə.ment/",
+          "phoneticUS": "/ˈdɑː.kjə.ment/",
+          "pos": "v.",
+          "meaningZh": "记录，证实，文献记载（科研写作中替代 record 的高级动词）",
+          "mnemonic": "名词是“文献、文件”，作动词即“用文献正式记录证实”。",
+          "synonyms": [
+            "record",
+            "chronicle",
+            "register",
+            "report"
+          ],
+          "collocations": [
+            "documented only in humans",
+            "well documented",
+            "extensively documented"
+          ]
+        },
+        "accord": {
+          "word": "accord",
+          "lemma": "accord",
+          "forms": [
+            "accord"
+          ],
+          "phoneticUK": "/əˈkɔːd/",
+          "phoneticUS": "/əˈkɔːrd/",
+          "pos": "n.",
+          "meaningZh": "意愿，一致，协议（固定短语 of one's own accord 意为“完全出于自愿”）",
+          "mnemonic": "ac-（去）+ cord（心，同 cordial 诚挚的）→ 随自己心意一致，即“自愿”。",
+          "synonyms": [
+            "volition",
+            "will",
+            "agreement",
+            "harmony"
+          ],
+          "collocations": [
+            "of their own accord",
+            "in accord with",
+            "reach an accord"
+          ]
+        },
+        "preference": {
+          "word": "preference",
+          "lemma": "preference",
+          "forms": [
+            "preference",
+            "preferences"
+          ],
+          "phoneticUK": "/ˈpref.ər.əns/",
+          "phoneticUS": "/ˈpref.ɚ.əns/",
+          "pos": "n.",
+          "meaningZh": "偏爱，偏好，优先选择（常用 show a preference for）",
+          "mnemonic": "pre-（在前面）+ fer（拿、带）+ -ence → 优先拿在前面的选项，即“偏好”。",
+          "synonyms": [
+            "inclination",
+            "liking",
+            "predilection",
+            "bias"
+          ],
+          "collocations": [
+            "show a preference for",
+            "natural preferences",
+            "personal preference"
+          ]
+        },
+        "demanding": {
+          "word": "demanding",
+          "lemma": "demanding",
+          "forms": [
+            "demanding"
+          ],
+          "phoneticUK": "/dɪˈmɑːn.dɪŋ/",
+          "phoneticUS": "/dɪˈmæn.dɪŋ/",
+          "pos": "adj.",
+          "meaningZh": "要求高的，费力的，极具挑战性的（比 hard/difficult 更地道的雅思高分词）",
+          "mnemonic": "demand（要求）+ -ing → 对能力要求很高的，即“有挑战性的”。",
+          "synonyms": [
+            "challenging",
+            "taxing",
+            "rigorous",
+            "arduous"
+          ],
+          "collocations": [
+            "demanding tasks",
+            "intellectually demanding",
+            "physically demanding"
+          ]
+        },
+        "alternatives": {
+          "word": "alternative",
+          "lemma": "alternative",
+          "forms": [
+            "alternative",
+            "alternatives"
+          ],
+          "phoneticUK": "/ɔːlˈtɜː.nə.tɪv/",
+          "phoneticUS": "/ɑːlˈtɝː.nə.t̬ɪv/",
+          "pos": "n.",
+          "meaningZh": "替代选项，可供选择的事物",
+          "mnemonic": "alter（另一个）+ -native → 除此之外的另一种选择。",
+          "synonyms": [
+            "option",
+            "choice",
+            "substitute",
+            "possibility"
+          ],
+          "collocations": [
+            "easier alternatives",
+            "viable alternative",
+            "have no alternative"
+          ]
+        },
+        "sacrifice": {
+          "word": "sacrifice",
+          "lemma": "sacrifice",
+          "forms": [
+            "sacrifice",
+            "sacrificed",
+            "sacrifices",
+            "sacrificing"
+          ],
+          "phoneticUK": "/ˈsæk.rɪ.faɪs/",
+          "phoneticUS": "/ˈsæk.rə.faɪs/",
+          "pos": "v.",
+          "meaningZh": "牺牲，放弃（为了更大目标或体验而放弃眼前利益）",
+          "mnemonic": "词根 sacr-（神圣的，同 sacred）+ fic（做）→ 古代献祭给神灵，引申为“牺牲、放弃”。",
+          "synonyms": [
+            "forgo",
+            "give up",
+            "surrender",
+            "relinquish"
+          ],
+          "collocations": [
+            "sacrifice immediate benefits",
+            "make a sacrifice",
+            "sacrifice quality"
+          ]
+        },
+        "consistent": {
+          "word": "consistent",
+          "lemma": "consistent",
+          "forms": [
+            "consistent"
+          ],
+          "phoneticUK": "/kənˈsɪs.tənt/",
+          "phoneticUS": "/kənˈsɪs.tənt/",
+          "pos": "adj.",
+          "meaningZh": "一致的，吻合的，相符的（be consistent with 是科研论文论证假设吻合的黄金句型）",
+          "mnemonic": "con-（共同）+ sist（站立）+ -ent → 站在同一条线上没有矛盾，即“一致的”。",
+          "synonyms": [
+            "aligned",
+            "compatible",
+            "in keeping with",
+            "coherent"
+          ],
+          "collocations": [
+            "consistent with",
+            "remain consistent",
+            "consistent pattern"
+          ]
+        },
+        "captive": {
+          "word": "captive",
+          "lemma": "captive",
+          "forms": [
+            "captive"
+          ],
+          "phoneticUK": "/ˈkæp.tɪv/",
+          "phoneticUS": "/ˈkæp.tɪv/",
+          "pos": "adj.",
+          "meaningZh": "圈养的，被关押的（动物学与野生动物保护话题高频词，与 wild 相对）",
+          "mnemonic": "词根 capt-（抓住，同 capture）+ -ive → 被捕获圈养起来的。",
+          "synonyms": [
+            "caged",
+            "confined",
+            "domesticated",
+            "held in captivity"
+          ],
+          "collocations": [
+            "captive baboons",
+            "captive breeding",
+            "in captivity"
+          ]
+        },
+        "extensive": {
+          "word": "extensive",
+          "lemma": "extensive",
+          "forms": [
+            "extensive"
+          ],
+          "phoneticUK": "/ɪkˈsten.sɪv/",
+          "phoneticUS": "/ɪkˈsten.sɪv/",
+          "pos": "adj.",
+          "meaningZh": "广泛的，大量的，深入全面的",
+          "mnemonic": "ex-（向外）+ tens（伸展，同 extend）+ -ive → 延伸覆盖范围很广的。",
+          "synonyms": [
+            "broad",
+            "thorough",
+            "wide-ranging",
+            "substantial"
+          ],
+          "collocations": [
+            "extensive training",
+            "extensive research",
+            "extensive experience"
+          ]
+        },
+        "resembling": {
+          "word": "resemble",
+          "lemma": "resemble",
+          "forms": [
+            "resemble",
+            "resembled",
+            "resembles",
+            "resembling"
+          ],
+          "phoneticUK": "/rɪˈzem.bəl/",
+          "phoneticUS": "/rɪˈzem.bəl/",
+          "pos": "v.",
+          "meaningZh": "类似于，像（及物动词，直接接宾语，不加 to 或 with）",
+          "mnemonic": "re-（再）+ sembl（相似，同 similar）+ -e → 看上去十分相像。",
+          "synonyms": [
+            "mirror",
+            "echo",
+            "parallel",
+            "look like"
+          ],
+          "collocations": [
+            "resembling wild challenges",
+            "closely resemble",
+            "strikingly resemble"
+          ]
+        },
+        "sensible": {
+          "word": "sensible",
+          "lemma": "sensible",
+          "forms": [
+            "sensible"
+          ],
+          "phoneticUK": "/ˈsen.sə.bəl/",
+          "phoneticUS": "/ˈsen.sə.bəl/",
+          "pos": "adj.",
+          "meaningZh": "明智的，理智的，合乎情理的（注意区分 sensitive“敏感的”）",
+          "mnemonic": "sense（理智、常识）+ -ible → 具备良好判断力与常识的，即“明智的”。",
+          "synonyms": [
+            "practical",
+            "rational",
+            "prudent",
+            "wise"
+          ],
+          "collocations": [
+            "the sensible thing",
+            "sensible decision",
+            "sensible approach"
+          ]
+        },
+        "maximize": {
+          "word": "maximize",
+          "lemma": "maximize",
+          "forms": [
+            "maximize",
+            "maximized",
+            "maximizes",
+            "maximizing"
+          ],
+          "phoneticUK": "/ˈmæk.sɪ.maɪz/",
+          "phoneticUS": "/ˈmæk.sə.maɪz/",
+          "pos": "v.",
+          "meaningZh": "使最大化，充分利用",
+          "mnemonic": "maxim（最大，同 maximum）+ -ize（使……）→ 使收益或效率达到最大。",
+          "synonyms": [
+            "optimize",
+            "boost",
+            "amplify",
+            "increase to the utmost"
+          ],
+          "collocations": [
+            "maximize short-term rewards",
+            "maximize efficiency",
+            "maximize profits"
+          ]
+        },
+        "analogies": {
+          "word": "analogy",
+          "lemma": "analogy",
+          "forms": [
+            "analogy",
+            "analogies"
+          ],
+          "phoneticUK": "/əˈnæl.ə.dʒi/",
+          "phoneticUS": "/əˈnæl.ə.dʒi/",
+          "pos": "n.",
+          "meaningZh": "类比，比拟（学术论证中将动物行为与人类心理进行“类比”）",
+          "mnemonic": "ana-（按照、向上）+ log（比例、逻辑）+ -y → 按相似逻辑做对比，即“类比”。",
+          "synonyms": [
+            "comparison",
+            "parallel",
+            "likeness",
+            "correspondence"
+          ],
+          "collocations": [
+            "analogies with humans",
+            "draw an analogy",
+            "by analogy"
+          ]
+        },
+        "premature": {
+          "word": "premature",
+          "lemma": "premature",
+          "forms": [
+            "premature"
+          ],
+          "phoneticUK": "/ˈprem.ə.tʃər/",
+          "phoneticUS": "/ˌpriː.məˈtʊr/",
+          "pos": "adj.",
+          "meaningZh": "为时过早的，过早下结论的，不成熟的",
+          "mnemonic": "pre-（提前）+ mature（成熟）→ 时机尚未成熟就急于下结论的。",
+          "synonyms": [
+            "hasty",
+            "untimely",
+            "too early",
+            "precipitate"
+          ],
+          "collocations": [
+            "tempting but premature",
+            "premature conclusion",
+            "premature judgment"
+          ]
+        },
+        "tantalizing": {
+          "word": "tantalizing",
+          "lemma": "tantalizing",
+          "forms": [
+            "tantalizing"
+          ],
+          "phoneticUK": "/ˈtæn.təl.aɪ.zɪŋ/",
+          "phoneticUS": "/ˈtæn.t̬əl.aɪ.zɪŋ/",
+          "pos": "adj.",
+          "meaningZh": "诱人的，吊人胃口的，令人神往却尚未完全触及的（Band 8+ 亮眼形容词）",
+          "mnemonic": "源自希腊神话受罚的坦塔罗斯（Tantalus）：水果近在眼前却抓不到 → 引申为“诱人但尚未彻底证实的”。",
+          "synonyms": [
+            "enticing",
+            "tempting",
+            "intriguing",
+            "alluring"
+          ],
+          "collocations": [
+            "tantalizing evidence",
+            "tantalizing glimpse",
+            "tantalizing clue"
+          ]
+        },
+        "exclusively": {
+          "word": "exclusively",
+          "lemma": "exclusively",
+          "forms": [
+            "exclusively"
+          ],
+          "phoneticUK": "/ɪkˈskluː.sɪv.li/",
+          "phoneticUS": "/ɪkˈskluː.sɪv.li/",
+          "pos": "adv.",
+          "meaningZh": "排他地，独有地，仅仅（not exclusively human 意为“并非人类独有”）",
+          "mnemonic": "ex-（向外）+ clus（关闭）+ -ively → 把其他物种关在门外，即“独有地、仅仅”。",
+          "synonyms": [
+            "solely",
+            "uniquely",
+            "only",
+            "strictly"
+          ],
+          "collocations": [
+            "exclusively human",
+            "exclusively for",
+            "rely exclusively on"
+          ]
+        }
+      },
+      "quizzes": [
+        {
+          "id": 1,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "In the CNRS experiment, the majority of the 22 baboons preferred the hardest touchscreen tasks over the easiest ones.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 6 段（¶6）明确指出：“As might be expected, the monkeys generally favored the easiest challenge, selecting it approximately two-thirds of the time. However, two baboons, named Mako and Lome, displayed a different pattern.”（大多数猴子偏爱最简单的任务，只有 Mako 和 Lome 两只偏好更难的任务），与题干中的“the majority”相反。"
+        },
+        {
+          "id": 2,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "The baboons were forced to enter the testing booths and complete a fixed schedule of touchscreen tasks each day.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 5 段（¶5）与第 11 段（¶11）明确说明，狒狒完全出于自愿参与（participated entirely of their own accord），想来就来、想走就走，“Nobody forces them to perform experiments”，与题干直接矛盾。"
+        },
+        {
+          "id": 3,
+          "type": "MULTIPLE CHOICE",
+          "question": "Why does co-author Hugo Mercier say further experiments are still needed?",
+          "options": [
+            "A. The touchscreen equipment failed to record food rewards accurately for Mako and Lome.",
+            "B. Choosing harder tasks is only an indirect measure and does not yet prove that baboons actively track their own learning progress.",
+            "C. Captive baboons are incapable of distinguishing between correct and incorrect visual symbols.",
+            "D. Previous studies already proved that wild baboons never experience curiosity."
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 B。原文最后一段（¶12）引用了 Hugo Mercier 的原话：“We can’t yet say these baboons are tracking their own progress. Task difficulty is an indirect measure. The next step is to design experiments that measure learning progress directly.” A、C、D 均与原文不符。"
+        }
+      ]
+    },
     {
       "id": "2026-12-24-mediterranean-diet-upgrade-cuts-diabetes-risk",
       "date": "2026-12-24",
