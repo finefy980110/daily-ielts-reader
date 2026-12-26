@@ -1,9 +1,733 @@
 {
   "meta": {
     "maxArticles": 60,
-    "updatedAt": "2026-12-25"
+    "updatedAt": "2026-12-26"
   },
   "articles": [
+    {
+      "id": "2026-12-26-arctic-whales-feeding-paradise",
+      "date": "2026-12-26",
+      "section": "Environment",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+      "author": "Frontiers",
+      "difficulty": "Band 7.0–7.5",
+      "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+      "standfirst": "Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales, potentially reshaping the Arctic food web.",
+      "summaryZh": "发表于《海洋科学前沿》的一项最新研究表明，海水升温与海冰消退使东格陵兰海域成为约 1.6 万头须鲸的新晋夏季觅食天堂。然而，这些温带鲸类的大量涌入正在挤压独角鲸等依赖海冰的原生物种，预示着北极海洋生态系统正经历深远的格局重组。",
+      "paragraphs": [
+        "Climate change is putting countless species under pressure, but some animals are finding unexpected opportunities in a warming world. Researchers have discovered that thousands of baleen whales are taking advantage of abundant new feeding opportunities in the Greenland Sea, which lies east of Greenland and extends north of the Arctic Circle.",
+        "\"Here we show that rising ocean temperatures and declining sea-ice cover have facilitated the widespread occurrence of baleen whales along the East Greenland coast, as far north as 70°N,\" said Prof Mads Peter Heide-Jørgensen from the Greenland Institute of Natural Resources. \"This has led to regular mixed 'feeding frenzies' of fin whales, humpback whales, and common minke whales - species which historically were only rarely observed in coastal East Greenland.\"",
+        "Heide-Jørgensen and fellow researchers from Greenland, Denmark, and Iceland described this remarkable ecological transformation in a study published in Frontiers in Marine Science. The team warned that the growing presence of these whales could have significant consequences throughout the local marine food web.",
+        "The Arctic and North Atlantic rank among the most rapidly warming regions on the planet, with the notable exception of a mysterious \"cold blob\" south of Greenland. Since the 1990s, sea surface temperatures east of Greenland have increased by approximately 2°C. Beginning in the mid-2000s, the northern boundary of open water during summer expanded considerably as the sea ice retreated, leaving much less pack ice along Greenland's eastern coastline.",
+        "In August 2015 and again in 2024, researchers carried out the first systematic aerial surveys of baleen whales in waters extending up to 50 kilometers from the East Greenland coast. They supplemented these findings with additional aerial observations from the summer of 2022, accounts from Inuit hunters collected between 2023 and 2025, and records from vessels participating in North Atlantic Sighting Surveys dating back to 1987.",
+        "The team also examined the movements of 15 baleen whales fitted with satellite tracking devices at various times between 2019 and 2025. To understand what might be driving changes in whale distribution, the researchers developed a mathematical model incorporating historical data on sea surface temperatures, salinity, and sea ice concentration.",
+        "Combined, these sources provided an unusually comprehensive picture of how baleen whale populations in the Greenland Sea have changed over approximately three decades.",
+        "The findings revealed a consistent pattern. Between 1987 and 2024, baleen whales became considerably more common along Greenland's eastern coast north of 60°N and west of 29°W.",
+        "Humpback whales were particularly striking examples of this shift. Vessel surveys recorded no humpback whale sightings until 2006. Seven sightings were documented in 2007, followed by 26 in 2015 and more than 150 in 2024.",
+        "Minke whales followed a similar trend. Survey vessels rarely encountered them before 1995, but annual encounters rose to between 10 and 20 after 2001. Observations of fin whales from ships also increased substantially over the period beginning in 1987.",
+        "In August 2025, a ship crew encountered unusually large gatherings of baleen whales, with as many as 50 individuals present at once near 69°N along Greenland's eastern coastline, well north of the Arctic Circle. Aerial surveys conducted in 2015 and 2024 similarly revealed that all three whale species were present simultaneously across an almost continuous stretch of coastal waters between 60°N and 70°N.",
+        "The researchers estimate that at least 4,000 humpback whales, 6,000 fin whales, and 6,000 minke whales visited the Greenland Sea during the summer of 2024, bringing the combined total to approximately 16,000 whales.",
+        "\"There is little doubt that the three baleen whale species summering in East Greenland coastal waters do so primarily to feed,\" observed the authors.",
+        "What is attracting so many enormous marine mammals to these waters? The answer appears to be capelin, a small fish that thrives in cold water and has long been an important food source for all three whale species farther south.",
+        "Previous research has shown that since the mid-2000s, capelin have gradually relocated their feeding grounds from the comparatively warmer waters north of Iceland to the Greenland Sea. The whales appear to have followed their prey, taking advantage of a rich food supply in waters that were previously less accessible to them.",
+        "There is currently little reason to expect competition with humans for this food source, as commercial capelin fishing has never taken place in this region.",
+        "Although the changing conditions appear to benefit these baleen whales, their growing presence could have profound implications for marine animals that depend on the Arctic's icy environment.",
+        "\"East Greenland is undergoing a major ecological regime shift. Ice-associated species such as narwhals are increasingly sharing their habitat with, or being displaced by, temperate baleen whales that generally avoid ice-covered waters,\" concluded Heide-Jørgensen. \"This marked change in species composition demonstrates how climate-driven changes are reorganizing the East Greenland marine ecosystem, potentially with long-lasting consequences.\""
+      ],
+      "paragraphAnalyses": [
+        {
+          "translationZh": "气候变化正给无数物种带来生存压力，但也有一些动物在变暖的世界中发现了意想不到的机遇。研究人员发现，成千上万头须鲸正在格陵兰海充分利用丰富的新觅食机会——这片海域位于格陵兰岛以东，并向北延伸至北极圈以北。",
+          "grammar": {
+            "sentence": "Researchers have discovered that thousands of baleen whales are taking advantage of abundant new feeding opportunities in the Greenland Sea, which lies east of Greenland and extends north of the Arctic Circle.",
+            "breakdown": "主干：Researchers have discovered that...（研究人员发现……）。that 引导宾语从句，主语为 thousands of baleen whales，谓语为 are taking advantage of（正在充分利用）；句尾 which lies... and extends... 为非限制性定语从句，修饰先行词 the Greenland Sea，用并列谓语准确交代其地理位置。"
+          }
+        },
+        {
+          "translationZh": "格陵兰自然资源研究所的马兹·彼得·海德-约根森教授表示：“我们的研究表明，海水升温与海冰覆盖率下降促使须鲸在东格陵兰沿岸广泛出现，分布范围最北可达北纬 70 度。这导致长须鲸、座头鲸和普通小须鲸频繁出现混合‘狂热捕食’现象——而历史上，这些物种在东格陵兰沿岸极为罕见。”",
+          "grammar": {
+            "sentence": "This has led to regular mixed 'feeding frenzies' of fin whales, humpback whales, and common minke whales - species which historically were only rarely observed in coastal East Greenland.",
+            "breakdown": "主干：This has led to regular mixed 'feeding frenzies'...（这导致了频繁的混合“狂热捕食”）。破折号后的 species 作为同位语概括前面列举的三种鲸类，后接 which 引导的定语从句，以被动语态 were only rarely observed 突出其历史上的罕见性。"
+          }
+        },
+        {
+          "translationZh": "海德-约根森与来自格陵兰、丹麦和冰岛的同事在发表于《海洋科学前沿》的一项研究中描述了这一显著的生态转变。研究团队警告称，这些鲸类数量的不断增加可能会对当地整个海洋食物网产生重大影响。",
+          "grammar": null
+        },
+        {
+          "translationZh": "北极和北大西洋位列地球上变暖最快的地区之列，唯一的显著例外是格陵兰岛以南一处神秘的“冷水团”。自 20 世纪 90 年代以来，格陵兰岛以东的海面温度上升了约 2°C。从 21 世纪初叶中期开始，随着海冰消退，夏季无冰开阔水域的北界大幅北扩，使格陵兰东海岸沿线的浮冰大为减少。",
+          "grammar": {
+            "sentence": "Beginning in the mid-2000s, the northern boundary of open water during summer expanded considerably as the sea ice retreated, leaving much less pack ice along Greenland's eastern coastline.",
+            "breakdown": "句首 Beginning in the mid-2000s 为现在分词短语作时间状语；主干为 the northern boundary... expanded considerably（北界大幅扩展）；as 引导时间/原因状语从句（随着海冰退缩）；句尾 leaving much less pack ice... 为现在分词短语作结果状语，清晰呈现气候变暖的连锁效应。"
+          }
+        },
+        {
+          "translationZh": "2015 年 8 月和 2024 年 8 月，研究人员在距东格陵兰海岸最远 50 公里的海域开展了首批针对须鲸的系统性航空调查。他们还补充了 2022 年夏季的额外航空观测数据、2023 至 2025 年间收集的因纽特猎人口述记录，以及可追溯至 1987 年的北大西洋目击调查船只档案。",
+          "grammar": {
+            "sentence": "They supplemented these findings with additional aerial observations from the summer of 2022, accounts from Inuit hunters collected between 2023 and 2025, and records from vessels participating in North Atlantic Sighting Surveys dating back to 1987.",
+            "breakdown": "主干：They supplemented these findings with A, B, and C（他们用三类数据源补充了这些发现）。其中 collected between 2023 and 2025 为过去分词短语修饰 accounts；participating in... 与 dating back to 1987 为现在分词短语分别修饰 vessels 和 Surveys，多层后置定语紧凑凝练。"
+          }
+        },
+        {
+          "translationZh": "研究团队还追踪分析了 2019 至 2025 年间不同时段佩戴卫星追踪装置的 15 头须鲸的活动轨迹。为了弄清鲸类分布变化的驱动因素，研究人员构建了一个数学模型，整合了海面温度、盐度和海冰密度的历史数据。",
+          "grammar": {
+            "sentence": "To understand what might be driving changes in whale distribution, the researchers developed a mathematical model incorporating historical data on sea surface temperatures, salinity, and sea ice concentration.",
+            "breakdown": "句首不定式短语 To understand what... 作目的状语（包含 what 引导的宾语从句）；主干为 the researchers developed a mathematical model；现在分词短语 incorporating historical data on... 作后置定语修饰 model，是学术论文中介绍建模方法的典型句式。"
+          }
+        },
+        {
+          "translationZh": "综合来看，这些多源数据以前所未有的全面视角，勾勒出近三十年来格陵兰海须鲸种群的演变图景。",
+          "grammar": null
+        },
+        {
+          "translationZh": "研究结果揭示了一个高度一致的规律：1987 年至 2024 年间，须鲸在格陵兰东海岸北纬 60 度以北、西经 29 度以西海域的出现频率显著上升。",
+          "grammar": null
+        },
+        {
+          "translationZh": "座头鲸是这一转变中尤为引人注目的例证。船只调查在 2006 年之前从未记录过座头鲸的目击事件；2007 年记录到 7 次目击，随后在 2015 年增至 26 次，到 2024 年更是突破了 150 次。",
+          "grammar": null
+        },
+        {
+          "translationZh": "小须鲸也呈现出相似的趋势。1995 年之前，调查船只极少遇到它们，但 2001 年之后每年的目击次数升至 10 到 20 次。自 1987 年起，船只对长须鲸的观测记录同样大幅增加。",
+          "grammar": null
+        },
+        {
+          "translationZh": "2025 年 8 月，一艘船的船员在格陵兰东海岸北纬 69 度附近——远在北极圈以北——目睹了规模罕见的须鲸聚集，单次同时现身的个体多达 50 头。2015 年和 2024 年进行的航空调查同样显示，这三种鲸类同时活跃在北纬 60 度至 70 度之间几乎连绵不绝的沿岸水域。",
+          "grammar": {
+            "sentence": "Aerial surveys conducted in 2015 and 2024 similarly revealed that all three whale species were present simultaneously across an almost continuous stretch of coastal waters between 60°N and 70°N.",
+            "breakdown": "主干：Aerial surveys... revealed that...；conducted in 2015 and 2024 为过去分词短语作后置定语修饰 Aerial surveys；that 宾语从句中 simultaneously（同时）与 across an almost continuous stretch of coastal waters（跨越几乎连续的沿岸水域）共同凸显分布范围之广。"
+          }
+        },
+        {
+          "translationZh": "研究人员估计，2024 年夏季至少有 4,000 头座头鲸、6,000 头长须鲸和 6,000 头小须鲸造访了格陵兰海，总数合计约达 16,000 头。",
+          "grammar": null
+        },
+        {
+          "translationZh": "论文作者指出：“毫无疑问，在东格陵兰沿岸海域度夏的这三种须鲸，其主要目的就是觅食。”",
+          "grammar": null
+        },
+        {
+          "translationZh": "究竟是什么吸引了如此多的巨型海洋哺乳动物来到这片海域？答案似乎是毛鳞鱼——一种喜冷水的小型鱼类，长期以来一直是这三种鲸类在更偏南海域的重要食物来源。",
+          "grammar": null
+        },
+        {
+          "translationZh": "此前的研究表明，自 21 世纪初叶中期以来，毛鳞鱼已逐渐将其觅食地从冰岛以北相对温暖的水域迁移至格陵兰海。鲸群似乎追随猎物而来，在过去较难进入的海域享用到了丰沛的食物补给。",
+          "grammar": {
+            "sentence": "The whales appear to have followed their prey, taking advantage of a rich food supply in waters that were previously less accessible to them.",
+            "breakdown": "主干：The whales appear to have followed their prey，使用不定式完成式 to have followed 表示“似乎已经追随（在说话之前发生）”；taking advantage of... 为现在分词短语作伴随状语；句尾 that were previously less accessible to them 为定语从句修饰 waters。"
+          }
+        },
+        {
+          "translationZh": "目前几乎没有理由担心鲸类会与人类争夺这一食物来源，因为该海域从未开展过商业毛鳞鱼捕捞。",
+          "grammar": null
+        },
+        {
+          "translationZh": "尽管环境变化看似令这些须鲸受益，但它们不断扩大的种群规模可能会对依赖北极冰雪环境的海洋动物产生深远影响。",
+          "grammar": {
+            "sentence": "Although the changing conditions appear to benefit these baleen whales, their growing presence could have profound implications for marine animals that depend on the Arctic's icy environment.",
+            "breakdown": "Although 引导让步状语从句形成对比转折；主句主干为 their growing presence could have profound implications for marine animals（它们日益增多的存在可能对海洋动物产生深远影响），搭配高频学术词组 have profound implications for；末尾 that depend on... 为定语从句限定受影响的动物类别。"
+          }
+        },
+        {
+          "translationZh": "海德-约根森总结道：“东格陵兰正在经历一场重大的生态格局转变。独角鲸等依赖海冰的物种，正越来越多地与通常避开覆冰水域的温带须鲸共享栖息地，甚至被其取代。物种构成的这一显著变化表明，气候驱动的改变正在重塑东格陵兰海洋生态系统，并可能带来长期后果。”",
+          "grammar": {
+            "sentence": "Ice-associated species such as narwhals are increasingly sharing their habitat with, or being displaced by, temperate baleen whales that generally avoid ice-covered waters.",
+            "breakdown": "主干：Ice-associated species... are increasingly sharing their habitat with, or being displaced by, temperate baleen whales。此处运用“双动词共享宾语”结构（sharing... with 与 being displaced by 并列，共同指向 temperate baleen whales），句式凝练且精准传达生态竞争与替代的双重过程。"
+          }
+        }
+      ],
+      "vocabulary": {
+        "abundant": {
+          "word": "abundant",
+          "lemma": "abundant",
+          "forms": [
+            "abundant"
+          ],
+          "phoneticUK": "/əˈbʌn.dənt/",
+          "phoneticUS": "/əˈbʌn.dənt/",
+          "pos": "adj.",
+          "meaningZh": "丰富的，充裕的，大量的",
+          "mnemonic": "ab-（加强）+ und（波浪，水）+ -ant → 像波浪一样源源不断涌来的 → 丰富的。",
+          "synonyms": [
+            "plentiful",
+            "ample",
+            "copious",
+            "profuse"
+          ],
+          "collocations": [
+            "abundant opportunities",
+            "abundant natural resources",
+            "in abundant supply"
+          ]
+        },
+        "facilitated": {
+          "word": "facilitated",
+          "lemma": "facilitate",
+          "forms": [
+            "facilitated"
+          ],
+          "phoneticUK": "/fəˈsɪl.ɪ.teɪt/",
+          "phoneticUS": "/fəˈsɪl.ə.teɪt/",
+          "pos": "v.",
+          "meaningZh": "促进，促使，使便利",
+          "mnemonic": "facil（容易的，同 facile）+ -itate（使……）→ 使变得容易 → 促进，推动。",
+          "synonyms": [
+            "enable",
+            "promote",
+            "accelerate",
+            "foster"
+          ],
+          "collocations": [
+            "facilitate the occurrence of",
+            "facilitate communication",
+            "facilitate economic growth"
+          ]
+        },
+        "widespread": {
+          "word": "widespread",
+          "lemma": "widespread",
+          "forms": [
+            "widespread"
+          ],
+          "phoneticUK": "/ˌwaɪdˈspred/",
+          "phoneticUS": "/ˌwaɪdˈspred/",
+          "pos": "adj.",
+          "meaningZh": "广泛的，普遍的，分布广的",
+          "mnemonic": "wide（宽广的）+ spread（传播，展开）→ 广泛传播的，普遍存在的。",
+          "synonyms": [
+            "extensive",
+            "prevalent",
+            "pervasive",
+            "broad"
+          ],
+          "collocations": [
+            "widespread occurrence",
+            "widespread adoption",
+            "widespread concern"
+          ]
+        },
+        "occurrence": {
+          "word": "occurrence",
+          "lemma": "occurrence",
+          "forms": [
+            "occurrence"
+          ],
+          "phoneticUK": "/əˈkʌr.əns/",
+          "phoneticUS": "/əˈkɝː.əns/",
+          "pos": "n.",
+          "meaningZh": "发生，出现；事件",
+          "mnemonic": "oc-（朝向）+ cur（跑，同 current）+ -ence → 跑过来碰上的事 → 发生，出现。",
+          "synonyms": [
+            "incidence",
+            "appearance",
+            "presence",
+            "phenomenon"
+          ],
+          "collocations": [
+            "widespread occurrence",
+            "common occurrence",
+            "frequency of occurrence"
+          ]
+        },
+        "ecological": {
+          "word": "ecological",
+          "lemma": "ecological",
+          "forms": [
+            "ecological"
+          ],
+          "phoneticUK": "/ˌiː.kəˈlɒdʒ.ɪ.kəl/",
+          "phoneticUS": "/ˌiː.kəˈlɑː.dʒɪ.kəl/",
+          "pos": "adj.",
+          "meaningZh": "生态的，生态学的",
+          "mnemonic": "eco-（家，环境）+ log（学科）+ -ical → 关于生物家园的 → 生态学的。",
+          "synonyms": [
+            "environmental",
+            "biological",
+            "ecosystemic"
+          ],
+          "collocations": [
+            "ecological transformation",
+            "ecological regime shift",
+            "ecological balance"
+          ]
+        },
+        "transformation": {
+          "word": "transformation",
+          "lemma": "transformation",
+          "forms": [
+            "transformation"
+          ],
+          "phoneticUK": "/ˌtræns.fəˈmeɪ.ʃən/",
+          "phoneticUS": "/ˌtræns.fɚˈmeɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "彻底改变，转型，转变",
+          "mnemonic": "trans-（跨越，改变）+ form（形态）+ -ation → 形态彻底改变 → 转型，巨变。",
+          "synonyms": [
+            "shift",
+            "overhaul",
+            "metamorphosis",
+            "conversion"
+          ],
+          "collocations": [
+            "remarkable transformation",
+            "undergo a transformation",
+            "structural transformation"
+          ]
+        },
+        "notable": {
+          "word": "notable",
+          "lemma": "notable",
+          "forms": [
+            "notable"
+          ],
+          "phoneticUK": "/ˈnəʊ.tə.bəl/",
+          "phoneticUS": "/ˈnoʊ.t̬ə.bəl/",
+          "pos": "adj.",
+          "meaningZh": "值得注意的，显著的，著名的",
+          "mnemonic": "note（注意，记录）+ -able（能够……的）→ 值得记下来注意的 → 显著的。",
+          "synonyms": [
+            "remarkable",
+            "noteworthy",
+            "prominent",
+            "conspicuous"
+          ],
+          "collocations": [
+            "with the notable exception of",
+            "notable achievement",
+            "notable increase"
+          ]
+        },
+        "considerably": {
+          "word": "considerably",
+          "lemma": "considerably",
+          "forms": [
+            "considerably"
+          ],
+          "phoneticUK": "/kənˈsɪd.ər.ə.bli/",
+          "phoneticUS": "/kənˈsɪd.ɚ.ə.bli/",
+          "pos": "adv.",
+          "meaningZh": "相当大地，显著地，非常",
+          "mnemonic": "consider（考虑）+ -able + -ly → 大到必须认真考虑的程度 → 相当大地。",
+          "synonyms": [
+            "significantly",
+            "substantially",
+            "markedly",
+            "dramatically"
+          ],
+          "collocations": [
+            "expand considerably",
+            "vary considerably",
+            "increase considerably"
+          ]
+        },
+        "retreated": {
+          "word": "retreated",
+          "lemma": "retreat",
+          "forms": [
+            "retreated"
+          ],
+          "phoneticUK": "/rɪˈtriːt/",
+          "phoneticUS": "/rɪˈtriːt/",
+          "pos": "v.",
+          "meaningZh": "退缩，消退，撤退",
+          "mnemonic": "re-（向后）+ treat（拉，同 tract）→ 向后拉回去 → 撤退，（海冰/冰川）消退。",
+          "synonyms": [
+            "recede",
+            "withdraw",
+            "shrink",
+            "diminish"
+          ],
+          "collocations": [
+            "sea ice retreated",
+            "glaciers retreat",
+            "beat a retreat"
+          ]
+        },
+        "systematic": {
+          "word": "systematic",
+          "lemma": "systematic",
+          "forms": [
+            "systematic"
+          ],
+          "phoneticUK": "/ˌsɪs.təˈmæt.ɪk/",
+          "phoneticUS": "/ˌsɪs.təˈmæt̬.ɪk/",
+          "pos": "adj.",
+          "meaningZh": "系统的，有条理的，有计划的",
+          "mnemonic": "system（体系）+ -atic → 按照完整体系进行的 → 系统性的。",
+          "synonyms": [
+            "methodical",
+            "structured",
+            "organized",
+            "orderly"
+          ],
+          "collocations": [
+            "systematic aerial surveys",
+            "systematic approach",
+            "systematic review"
+          ]
+        },
+        "supplemented": {
+          "word": "supplemented",
+          "lemma": "supplement",
+          "forms": [
+            "supplemented"
+          ],
+          "phoneticUK": "/ˈsʌp.lɪ.ment/",
+          "phoneticUS": "/ˈsʌp.lə.ment/",
+          "pos": "v.",
+          "meaningZh": "补充，增补",
+          "mnemonic": "sup-（从下方）+ ple（装满，同 complete）+ -ment → 把空缺填满 → 补充。",
+          "synonyms": [
+            "augment",
+            "complement",
+            "bolster",
+            "reinforce"
+          ],
+          "collocations": [
+            "supplement findings with",
+            "supplement income",
+            "dietary supplement"
+          ]
+        },
+        "incorporating": {
+          "word": "incorporating",
+          "lemma": "incorporate",
+          "forms": [
+            "incorporating"
+          ],
+          "phoneticUK": "/ɪnˈkɔː.pər.eɪt/",
+          "phoneticUS": "/ɪnˈkɔːr.pɚ.eɪt/",
+          "pos": "v.",
+          "meaningZh": "纳入，整合，包含",
+          "mnemonic": "in-（进入）+ corpor（身体，同 corps）+ -ate → 融入同一个躯体 → 纳入，整合。",
+          "synonyms": [
+            "integrate",
+            "include",
+            "embody",
+            "assimilate"
+          ],
+          "collocations": [
+            "incorporate historical data",
+            "incorporate into a model",
+            "incorporate feedback"
+          ]
+        },
+        "concentration": {
+          "word": "concentration",
+          "lemma": "concentration",
+          "forms": [
+            "concentration"
+          ],
+          "phoneticUK": "/ˌkɒn.sənˈtreɪ.ʃən/",
+          "phoneticUS": "/ˌkɑːn.sənˈtreɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "浓度，密度；集中",
+          "mnemonic": "con-（共同）+ centr（中心）+ -ation → 全部聚到中心 → 密度，浓度。",
+          "synonyms": [
+            "density",
+            "level",
+            "clustering",
+            "intensity"
+          ],
+          "collocations": [
+            "sea ice concentration",
+            "high concentration of",
+            "carbon concentration"
+          ]
+        },
+        "comprehensive": {
+          "word": "comprehensive",
+          "lemma": "comprehensive",
+          "forms": [
+            "comprehensive"
+          ],
+          "phoneticUK": "/ˌkɒm.prɪˈhen.sɪv/",
+          "phoneticUS": "/ˌkɑːm.prəˈhen.sɪv/",
+          "pos": "adj.",
+          "meaningZh": "全面的，详尽的，综合性的",
+          "mnemonic": "com-（全部）+ prehend（抓住）+ -ive → 把所有方面都抓住的 → 全面的。",
+          "synonyms": [
+            "thorough",
+            "exhaustive",
+            "all-encompassing",
+            "extensive"
+          ],
+          "collocations": [
+            "comprehensive picture",
+            "comprehensive analysis",
+            "comprehensive strategy"
+          ]
+        },
+        "consistent": {
+          "word": "consistent",
+          "lemma": "consistent",
+          "forms": [
+            "consistent"
+          ],
+          "phoneticUK": "/kənˈsɪs.tənt/",
+          "phoneticUS": "/kənˈsɪs.tənt/",
+          "pos": "adj.",
+          "meaningZh": "一致的，连贯的，持续稳定的",
+          "mnemonic": "con-（共同）+ sist（站立）+ -ent → 始终站在一起不跑偏 → 一致的，稳定的。",
+          "synonyms": [
+            "uniform",
+            "steady",
+            "coherent",
+            "regular"
+          ],
+          "collocations": [
+            "consistent pattern",
+            "consistent with",
+            "consistent growth"
+          ]
+        },
+        "striking": {
+          "word": "striking",
+          "lemma": "striking",
+          "forms": [
+            "striking"
+          ],
+          "phoneticUK": "/ˈstraɪ.kɪŋ/",
+          "phoneticUS": "/ˈstraɪ.kɪŋ/",
+          "pos": "adj.",
+          "meaningZh": "引人注目的，显著的，惊人的",
+          "mnemonic": "strike（敲击，打动）+ -ing → 一下子击中眼球的 → 引人注目的，显著的。",
+          "synonyms": [
+            "remarkable",
+            "pronounced",
+            "conspicuous",
+            "dramatic"
+          ],
+          "collocations": [
+            "striking example",
+            "striking contrast",
+            "striking similarity"
+          ]
+        },
+        "substantially": {
+          "word": "substantially",
+          "lemma": "substantially",
+          "forms": [
+            "substantially"
+          ],
+          "phoneticUK": "/səbˈstæn.ʃəl.i/",
+          "phoneticUS": "/səbˈstæn.ʃəl.i/",
+          "pos": "adv.",
+          "meaningZh": "大幅度地，实质性地，可观地",
+          "mnemonic": "substance（实质，大量）+ -ial + -ly → 具有实质性规模地 → 大幅地。",
+          "synonyms": [
+            "significantly",
+            "markedly",
+            "considerably",
+            "greatly"
+          ],
+          "collocations": [
+            "increase substantially",
+            "reduce substantially",
+            "differ substantially"
+          ]
+        },
+        "simultaneously": {
+          "word": "simultaneously",
+          "lemma": "simultaneously",
+          "forms": [
+            "simultaneously"
+          ],
+          "phoneticUK": "/ˌsɪm.əlˈteɪ.ni.əs.li/",
+          "phoneticUS": "/ˌsaɪ.məlˈteɪ.ni.əs.li/",
+          "pos": "adv.",
+          "meaningZh": "同时地，同步地",
+          "mnemonic": "simul（相同，同 similar）+ -taneous + -ly → 在同一时间发生地 → 同时地。",
+          "synonyms": [
+            "concurrently",
+            "at the same time",
+            "in tandem",
+            "jointly"
+          ],
+          "collocations": [
+            "present simultaneously",
+            "occur simultaneously",
+            "operate simultaneously"
+          ]
+        },
+        "relocated": {
+          "word": "relocated",
+          "lemma": "relocate",
+          "forms": [
+            "relocated"
+          ],
+          "phoneticUK": "/ˌriː.ləʊˈkeɪt/",
+          "phoneticUS": "/ˌriːˈloʊ.keɪt/",
+          "pos": "v.",
+          "meaningZh": "迁移，搬迁，重新安置",
+          "mnemonic": "re-（重新）+ locate（定位，放置）→ 重新选址安家 → 迁移。",
+          "synonyms": [
+            "migrate",
+            "shift",
+            "move",
+            "transfer"
+          ],
+          "collocations": [
+            "relocate feeding grounds",
+            "relocate to a new region",
+            "be forced to relocate"
+          ]
+        },
+        "comparatively": {
+          "word": "comparatively",
+          "lemma": "comparatively",
+          "forms": [
+            "comparatively"
+          ],
+          "phoneticUK": "/kəmˈpær.ə.tɪv.li/",
+          "phoneticUS": "/kəmˈper.ə.t̬ɪv.li/",
+          "pos": "adv.",
+          "meaningZh": "相对地，比较而言",
+          "mnemonic": "compare（比较）+ -ative + -ly → 拿来比较之下 → 相对地。",
+          "synonyms": [
+            "relatively",
+            "proportionally",
+            "by comparison"
+          ],
+          "collocations": [
+            "comparatively warmer waters",
+            "comparatively rare",
+            "comparatively inexpensive"
+          ]
+        },
+        "accessible": {
+          "word": "accessible",
+          "lemma": "accessible",
+          "forms": [
+            "accessible"
+          ],
+          "phoneticUK": "/əkˈses.ə.bəl/",
+          "phoneticUS": "/əkˈses.ə.bəl/",
+          "pos": "adj.",
+          "meaningZh": "可进入的，可到达的，易获取的",
+          "mnemonic": "access（通道，进入）+ -ible（能够）→ 能够进入或获取的。",
+          "synonyms": [
+            "reachable",
+            "approachable",
+            "available",
+            "obtainable"
+          ],
+          "collocations": [
+            "less accessible to",
+            "readily accessible",
+            "accessible to the public"
+          ]
+        },
+        "profound": {
+          "word": "profound",
+          "lemma": "profound",
+          "forms": [
+            "profound"
+          ],
+          "phoneticUK": "/prəˈfaʊnd/",
+          "phoneticUS": "/prəˈfaʊnd/",
+          "pos": "adj.",
+          "meaningZh": "深远的，深刻的，重大的",
+          "mnemonic": "pro-（向前）+ found（底部，同 foundation）→ 一直触及最深底部的 → 深远的，深刻的。",
+          "synonyms": [
+            "far-reaching",
+            "deep",
+            "significant",
+            "intense"
+          ],
+          "collocations": [
+            "profound implications",
+            "profound impact",
+            "profound shift"
+          ]
+        },
+        "implications": {
+          "word": "implications",
+          "lemma": "implication",
+          "forms": [
+            "implications"
+          ],
+          "phoneticUK": "/ˌɪm.plɪˈkeɪ.ʃən/",
+          "phoneticUS": "/ˌɪm.pləˈkeɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "潜在影响，后果；含义",
+          "mnemonic": "im-（向内）+ plic（折叠，同 complicate）+ -ation → 折在里面的东西 → 潜在含义/深远影响。",
+          "synonyms": [
+            "consequences",
+            "ramifications",
+            "repercussions",
+            "effects"
+          ],
+          "collocations": [
+            "profound implications for",
+            "broader implications",
+            "policy implications"
+          ]
+        },
+        "displaced": {
+          "word": "displaced",
+          "lemma": "displace",
+          "forms": [
+            "displaced"
+          ],
+          "phoneticUK": "/dɪˈspleɪs/",
+          "phoneticUS": "/dɪˈspleɪs/",
+          "pos": "v.",
+          "meaningZh": "取代，排挤，迫使……离开原栖息地",
+          "mnemonic": "dis-（离开）+ place（位置）→ 把别人挤出原来的位置 → 取代，使流离失所。",
+          "synonyms": [
+            "supplant",
+            "replace",
+            "oust",
+            "crowd out"
+          ],
+          "collocations": [
+            "be displaced by",
+            "displace native species",
+            "displaced populations"
+          ]
+        }
+      },
+      "quizzes": [
+        {
+          "id": 1,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "Every region of the Arctic and North Atlantic has warmed at a similarly rapid pace since the 1990s.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 4 段（¶4）明确指出：“The Arctic and North Atlantic rank among the most rapidly warming regions on the planet, with the notable exception of a mysterious 'cold blob' south of Greenland.”（北极和北大西洋位列变暖最快的地区，但格陵兰岛以南存在一个神秘的“冷水团”这一显著例外），因此题干中“Every region... has warmed at a similarly rapid pace”与原文矛盾。"
+        },
+        {
+          "id": 2,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "Commercial fishing fleets in East Greenland are currently competing with baleen whales for capelin stocks.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 16 段（¶16）直接否定这一说法：“There is currently little reason to expect competition with humans for this food source, as commercial capelin fishing has never taken place in this region.”（该地区从未开展过商业毛鳞鱼捕捞，目前几乎没有理由担心与人类发生食物竞争）。"
+        },
+        {
+          "id": 3,
+          "type": "MULTIPLE CHOICE",
+          "question": "According to Prof Mads Peter Heide-Jørgensen, what is the main ecological concern regarding the arrival of temperate baleen whales in East Greenland?",
+          "options": [
+            "They may deplete capelin populations south of Iceland within a few years.",
+            "They are increasingly sharing habitats with or displacing ice-dependent species like narwhals.",
+            "Their large numbers could disrupt North Atlantic Sighting Surveys and Inuit hunting routes.",
+            "They may accelerate the retreat of summer pack ice along Greenland's eastern coastline."
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 B。原文第 17–18 段（¶17–18）指出，东格陵兰正经历重大生态格局转变，海德-约根森教授强调：“Ice-associated species such as narwhals are increasingly sharing their habitat with, or being displaced by, temperate baleen whales that generally avoid ice-covered waters.”（依赖海冰的独角鲸等物种正越来越多地与温带须鲸共享栖息地或被其取代）。A、C、D 均未在原文提及。"
+        }
+      ]
+    },
     {
       "id": "2026-12-25-baboons-curiosity-learning-reward",
       "date": "2026-12-25",
