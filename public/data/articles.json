@@ -1,9 +1,765 @@
 {
   "meta": {
     "maxArticles": 60,
-    "updatedAt": "2026-12-26"
+    "updatedAt": "2026-12-27"
   },
   "articles": [
+    {
+      "id": "2026-12-27-ai-riemann-hypothesis-proof",
+      "date": "2026-12-27",
+      "section": "Technology",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261220235615.htm",
+      "author": "Melissa Lee (The Conversation)",
+      "difficulty": "Band 7.5–8.0",
+      "title": "AI may have solved one of math's greatest mysteries, but no human understands the proof",
+      "standfirst": "Mathematician Levent Alpöge has used AI to produce a claimed proof of the generalized Riemann hypothesis spanning more than 17 million lines of code—likely correct, yet still beyond human comprehension.",
+      "summaryZh": "土耳其裔美国数学家莱文特·阿尔珀格借助人工智能公布了广义黎曼猜想的证明，该证明以逾 1,700 万行 Lean 形式化代码呈现，且已获专家界高度认可。尽管目前尚无人类能够完全理解这一庞大证明，此举仍可能开启人工智能辅助数学发现并尊重学术共同体的新范式。",
+      "paragraphs": [
+        "On November 20, Turkish-American mathematician and Anthropic employee Levent Alpöge announced he had produced a proof of the Riemann hypothesis, one of the most important and famous open problems in mathematics, with the aid of an artificial intelligence (AI) model.",
+        "Alpöge – a prominent figure in AI-assisted mathematics – announced the result via a four-page statement on his website. In it, he describes the Riemann hypothesis as \"the sacred object in mathematics for me since my childhood.\"",
+        "He also notes that he wanted to publish earlier, but delayed because there was \"a constraint to respect\" – presumably commercial rules around Anthropic's share market listing last week, which raised over US$100 billion.",
+        "The claimed proof is the latest in a deluge of significant AI-assisted mathematical discoveries announced over the past six months, as AI companies turn their vast resources on one of humanity's great intellectual activities as a testing ground.",
+        "First posed by German mathematician Bernhard Riemann in 1859, the hypothesis is about a mathematical object called the Riemann zeta function (often written ζ(s)).",
+        "This function is important in number theory because it is related to how prime numbers are distributed. It can be used to estimate how many prime numbers exist that are smaller than any given number.",
+        "In essence, the Riemann hypothesis says that all \"non-trivial\" solutions of the equation ζ(s) = 0 – the \"zeros\" of the zeta function – must be on a particular vertical straight line.",
+        "Alpöge's proof actually claims to prove the broader claim known as the generalized Riemann hypothesis, likely first posed around 1884, which extends the idea to a bigger family of functions that are connected to many parts of number theory.",
+        "Over the past century and a half, there have been many attempts to prove the Riemann hypothesis and its generalizations.",
+        "In 1900, German mathematician David Hilbert listed it in his influential collection of 23 problems for the 20th century. In 2000, the Clay Mathematics Institute offered million-dollar prizes for solving seven key problems for the 21st century, and again a proof of the Riemann hypothesis was on the list.",
+        "The hypothesis has been formulated in more than 100 equivalent ways. More than 12 trillion zeros of the function have been checked and found to be on the critical line. But still, a proof that all the zeros must be on that line has been elusive.",
+        "Over the past year, mathematicians have grown accustomed to AI companies releasing significant results in unceremonious dumps.",
+        "Many high-profile discoveries have been announced with much fanfare. But behind the splashes have been seemingly unvetted and unedited AI-produced manuscripts. This offloads responsibility for actually checking the results onto the mathematical community, which has caused a great deal of discontent.",
+        "Alpöge's claimed proof of the Riemann hypothesis has felt a little different. Instead, he has described part of his process working with a large language model as a collaborator. He outlines some of the ideas that make the proof work, and gives a timeline of how the key parts of the proof developed.",
+        "The proof itself was published as more than 17 million lines of code in the mathematical formalization software Lean, rather than in a human-readable form. Lean allows a proof to be written in a way that lets a computer check each step of the argument and verify it as correct.",
+        "Alpöge's justification for the Lean-only release was that \"[t]he argument is incredibly long.\" He said his attempts at an AI-produced explanation in English \"hit 250,000+ pages,\" and it was \"obviously inappropriate to attempt to post some massive unreadable travesty of 'slop'.\"",
+        "Does this mean the hypothesis has definitively been proven? Not quite. There may be problems with how a proof is formalized, and mathematicians generally agree that a Lean formalization alone is not enough to confirm a proof.",
+        "That said, Alpöge's proof is looking good. The Lean Focused Research Organization and the MathLib community that develops and maintains Lean and its mathematical libraries released a joint statement stating their belief in the correctness of the proof.",
+        "Canadian mathematician Daniel Litt described the odd situation in this way: \"(1) The Lean-formalized proof of the Riemann hypothesis is exceedingly likely to be correct. (2) No human understands it yet.\"",
+        "Hot on the heels of Alpöge's claim was a hurried announcement by Ravi Vakil, president of the American Mathematical Society. He released another proposed proof of the generalized Riemann hypothesis – this one by Stanford mathematician Alessandro Maria Masullo.",
+        "Vakil characterized Masullo's proof, presented in a 940-page manuscript entitled The Music of the Primes, as \"all human, with no AI.\" The proof was still being checked when it was released, and potential problems had been found within hours of publication. It remains to see whether these can be corrected.",
+        "In Alpöge's announcement, he was careful to give praise and credit to a variety of mathematicians and colleagues. This goes against a noticeable trend in which AI-written papers do little to cite earlier work.",
+        "Alpöge also indicates he will endeavor \"to understand and impart understanding of this argument and its certain simplifications, to speak about it, to write it properly.\"",
+        "In the coming years, this remarkable mathematical achievement will no doubt be discussed and dissected, and the proof made comprehensible to humans. This discovery may also provide one of the first good examples of how AI-assisted breakthroughs can be announced and shared in a way that respects the mathematical community."
+      ],
+      "paragraphAnalyses": [
+        {
+          "translationZh": "11 月 20 日，土耳其裔美国数学家、Anthropic 员工莱文特·阿尔珀格宣布，他借助人工智能（AI）模型完成了黎曼猜想的证明——这是数学界最重要、最著名的未解难题之一。",
+          "grammar": {
+            "sentence": "On November 20, Turkish-American mathematician and Anthropic employee Levent Alpöge announced he had produced a proof of the Riemann hypothesis, one of the most important and famous open problems in mathematics, with the aid of an artificial intelligence (AI) model.",
+            "breakdown": "主干：Levent Alpöge announced [that] he had produced a proof...（阿尔珀格宣布他已完成一项证明）。宾语从句中使用过去完成时 had produced 表示在宣布之前已完成；one of the most important... 为 the Riemann hypothesis 的同位语；句尾 with the aid of... 为方式状语。"
+          }
+        },
+        {
+          "translationZh": "作为人工智能辅助数学领域的领军人物，阿尔珀格通过其个人网站上的一份四页声明公布了这一成果。他在声明中将黎曼猜想形容为“自童年时代起对我而言数学界最神圣的目标”。",
+          "grammar": null
+        },
+        {
+          "translationZh": "他还提到，自己原本希望更早发表，但因存在“必须遵守的限制”而推迟——这大概是指与 Anthropic 上周上市筹资逾 1,000 亿美元相关的商业规定。",
+          "grammar": {
+            "sentence": "He also notes that he wanted to publish earlier, but delayed because there was \"a constraint to respect\" – presumably commercial rules around Anthropic's share market listing last week, which raised over US$100 billion.",
+            "breakdown": "主干：He also notes that he wanted to publish..., but delayed...（他指出原本想早发，但推迟了）。because 引导原因状语从句，其中 to respect 为不定式作后置定语修饰 constraint；破折号后补充说明该限制的具体内容，末尾 which 引导非限制性定语从句修饰 share market listing。"
+          }
+        },
+        {
+          "translationZh": "过去六个月里，重大人工智能辅助数学发现如潮水般涌现，这项自称完成的证明正是其中最新的一例——各大 AI 公司正将庞大资源投入到这项人类伟大的智力活动中，将其作为试验场。",
+          "grammar": {
+            "sentence": "The claimed proof is the latest in a deluge of significant AI-assisted mathematical discoveries announced over the past six months, as AI companies turn their vast resources on one of humanity's great intellectual activities as a testing ground.",
+            "breakdown": "主干：The claimed proof is the latest in a deluge of... discoveries（这项证明是近期涌现的大量发现中的最新一例）。announced over the past six months 为过去分词短语作后置定语修饰 discoveries；as 引导原因/背景状语从句，turn A on B as C 意为“将资源投入到某领域作为试验场”。"
+          }
+        },
+        {
+          "translationZh": "该猜想由德国数学家伯恩哈德·黎曼于 1859 年首次提出，涉及一个被称为黎曼 ζ 函数（通常写作 ζ(s)）的数学对象。",
+          "grammar": null
+        },
+        {
+          "translationZh": "这一函数在数论中至关重要，因为它与质数的分布规律息息相关，可用于估算小于任意给定数值的质数究竟有多少个。",
+          "grammar": null
+        },
+        {
+          "translationZh": "从本质上讲，黎曼猜想断定方程 ζ(s) = 0 的所有“非平凡”解——即 ζ 函数的“零点”——都必然位于一条特定的垂直直线上。",
+          "grammar": null
+        },
+        {
+          "translationZh": "事实上，阿尔珀格宣称证明的是一个更为宽泛的命题，即大约在 1884 年首次提出的广义黎曼猜想，它将这一思想推广到了与数论诸多分支紧密相连的更庞大函数族中。",
+          "grammar": {
+            "sentence": "Alpöge's proof actually claims to prove the broader claim known as the generalized Riemann hypothesis, likely first posed around 1884, which extends the idea to a bigger family of functions that are connected to many parts of number theory.",
+            "breakdown": "主干：Alpöge's proof actually claims to prove the broader claim...。known as... 与 likely first posed around 1884 为两层过去分词短语作定语修饰 broader claim；which 引导非限制性定语从句说明其推广范围，内部再嵌套 that 引导的定语从句修饰 functions。"
+          }
+        },
+        {
+          "translationZh": "过去一个半世纪以来，学界曾无数次尝试证明黎曼猜想及其推广形式。",
+          "grammar": null
+        },
+        {
+          "translationZh": "1900 年，德国数学家大卫·希尔伯特将其列入极具影响力的“20 世纪 23 个数学问题”之中。2000 年，克雷数学研究所为 21 世纪七大关键数学难题悬赏百万美元奖金，黎曼猜想的证明再次榜上有名。",
+          "grammar": null
+        },
+        {
+          "translationZh": "该猜想已被表述为 100 多种等价形式，超过 12 万亿个函数零点经过验算，均被证实位于临界线上。然而，要证明所有零点必然落在这条线上，始终遥不可及。",
+          "grammar": null
+        },
+        {
+          "translationZh": "过去一年里，数学家们已经习惯了人工智能公司以毫不客气、一股脑倾倒的方式发布重大成果。",
+          "grammar": null
+        },
+        {
+          "translationZh": "许多备受瞩目的发现都在大张旗鼓的宣传中公布，但在喧嚣背后往往是看似未经严格审查和编辑的 AI 生成手稿。这种做法将实际核查结果的责任转嫁给了数学界，从而引发了广泛的不满。",
+          "grammar": {
+            "sentence": "This offloads responsibility for actually checking the results onto the mathematical community, which has caused a great deal of discontent.",
+            "breakdown": "主干：This offloads responsibility... onto the mathematical community（这将责任转嫁给了数学界），offload A onto B 是极为地道的高分动词搭配；句尾 which 引导非限制性定语从句，指代前面整件事，点明其引发的负面后果。"
+          }
+        },
+        {
+          "translationZh": "阿尔珀格此次宣称完成的黎曼猜想证明则显得略有不同。他没有简单甩出结果，而是描述了自己将大语言模型作为合作者的部分工作流程，概述了支撑证明成立的部分核心思路，并给出了证明关键环节的演进时间线。",
+          "grammar": null
+        },
+        {
+          "translationZh": "该证明本身并非以人类可读的文本形式发表，而是以超过 1,700 万行代码的形式发布在数学形式化软件 Lean 中。Lean 允许人们以特定方式编写证明，从而让计算机逐一检查论证的每一步并验证其正确性。",
+          "grammar": {
+            "sentence": "Lean allows a proof to be written in a way that lets a computer check each step of the argument and verify it as correct.",
+            "breakdown": "主干：Lean allows a proof to be written in a way...（Lean 允许证明以某种方式编写）。in a way 后接 that 引导的定语从句，其中 lets a computer check... and verify... 使用并列不带 to 的不定式，清晰解释形式化验证机制。"
+          }
+        },
+        {
+          "translationZh": "阿尔珀格为仅发布 Lean 代码所作的辩护是：“整个论证极其冗长。”他表示，自己尝试用 AI 生成英文解释时“篇幅超过了 25 万页”，因此“试图发表一堆庞大且无法阅读的劣质‘垃圾文本’显然是不妥的”。",
+          "grammar": null
+        },
+        {
+          "translationZh": "这是否意味着黎曼猜想已被彻底证明？还不能完全确定。证明的形式化过程本身可能存在隐患，而且数学家们普遍认为，仅靠 Lean 形式化代码并不足以最终确认一项证明。",
+          "grammar": null
+        },
+        {
+          "translationZh": "话虽如此，阿尔珀格的证明前景颇为乐观。负责开发和维护 Lean 及其数学库的“Lean 专注研究组织”与 MathLib 社区发表联合声明，表示他们相信该证明是正确的。",
+          "grammar": {
+            "sentence": "The Lean Focused Research Organization and the MathLib community that develops and maintains Lean and its mathematical libraries released a joint statement stating their belief in the correctness of the proof.",
+            "breakdown": "主干：The Lean Focused Research Organization and the MathLib community... released a joint statement（两个机构发表了联合声明）。that develops and maintains... 为定语从句修饰 MathLib community；句尾 stating their belief... 为现在分词短语作后置定语修饰 statement。"
+          }
+        },
+        {
+          "translationZh": "加拿大数学家丹尼尔·利特如此概括这一奇特的局面：“（1）经 Lean 形式化的黎曼猜想证明极有可能是正确的；（2）目前尚无任何人类能够理解它。”",
+          "grammar": null
+        },
+        {
+          "translationZh": "紧随阿尔珀格的声明之后，美国数学学会主席拉维·瓦基尔匆忙发布了一则公告，公布了另一份针对广义黎曼猜想的拟议证明——由斯坦福大学数学家亚历山德罗·玛丽亚·马苏洛独立完成。",
+          "grammar": {
+            "sentence": "Hot on the heels of Alpöge's claim was a hurried announcement by Ravi Vakil, president of the American Mathematical Society.",
+            "breakdown": "这是一个典型的表语前置完全倒装句！正常语序为 A hurried announcement by Ravi Vakil... was hot on the heels of Alpöge's claim。将短语 Hot on the heels of...（紧随其后）置于句首形成倒装，既承接上文又凸显时间上的紧迫感。"
+          }
+        },
+        {
+          "translationZh": "瓦基尔将马苏洛提交的这份题为《质数之乐》、长达 940 页的手稿定性为“纯人类成果，不含任何 AI”。然而该证明发布时尚在核查之中，且发表仅数小时内便被发现存在潜在问题；这些问题能否得到修正，目前仍有待观察。",
+          "grammar": null
+        },
+        {
+          "translationZh": "在阿尔珀格的声明中，他细致地向众多数学家与同事致谢并归功。这逆转了一股值得注意的不良趋势——即由人工智能撰写的论文往往鲜少引用前人的研究成果。",
+          "grammar": null
+        },
+        {
+          "translationZh": "阿尔珀格还表示，他将竭力“理解并向外界传授这一论证及其若干简化版本，开展学术报告，并将其妥善撰写成文”。",
+          "grammar": null
+        },
+        {
+          "translationZh": "在未来数年里，这项非凡的数学成就无疑将被反复探讨和剖析，其证明过程也将逐步变得为人类所理解。这一发现或许还将成为首批典范之一，展示如何以尊重数学共同体的方式发布与分享人工智能辅助的突破性成果。",
+          "grammar": {
+            "sentence": "This discovery may also provide one of the first good examples of how AI-assisted breakthroughs can be announced and shared in a way that respects the mathematical community.",
+            "breakdown": "主干：This discovery may also provide one of the first good examples of...。of 后接 how 引导的宾语从句（含情态动词被动语态 can be announced and shared）；末尾 in a way that respects... 用定语从句明确“以尊重数学共同体的方式”。"
+          }
+        }
+      ],
+      "vocabulary": {
+        "prominent": {
+          "word": "prominent",
+          "lemma": "prominent",
+          "forms": [
+            "prominent"
+          ],
+          "phoneticUK": "/ˈprɒm.ɪ.nənt/",
+          "phoneticUS": "/ˈprɑː.mə.nənt/",
+          "pos": "adj.",
+          "meaningZh": "杰出的，著名的，显眼的",
+          "mnemonic": "pro-（向前）+ min（突出，同 eminent）+ -ent → 向前突出于众人之中的 → 杰出的，显眼的。",
+          "synonyms": [
+            "renowned",
+            "distinguished",
+            "leading",
+            "notable"
+          ],
+          "collocations": [
+            "prominent figure",
+            "play a prominent role",
+            "prominent feature"
+          ]
+        },
+        "constraint": {
+          "word": "constraint",
+          "lemma": "constraint",
+          "forms": [
+            "constraint"
+          ],
+          "phoneticUK": "/kənˈstreɪnt/",
+          "phoneticUS": "/kənˈstreɪnt/",
+          "pos": "n.",
+          "meaningZh": "限制，约束，制约因素",
+          "mnemonic": "con-（共同）+ strain（拉紧，勒紧）+ -t → 把行动勒紧的东西 → 限制，约束。",
+          "synonyms": [
+            "restriction",
+            "limitation",
+            "restraint",
+            "curb"
+          ],
+          "collocations": [
+            "respect a constraint",
+            "financial constraints",
+            "impose constraints on"
+          ]
+        },
+        "presumably": {
+          "word": "presumably",
+          "lemma": "presumably",
+          "forms": [
+            "presumably"
+          ],
+          "phoneticUK": "/prɪˈzjuː.mə.bli/",
+          "phoneticUS": "/prɪˈzuː.mə.bli/",
+          "pos": "adv.",
+          "meaningZh": "大概，据推测，很可能",
+          "mnemonic": "pre-（预先）+ sume（拿，假定，同 assume）+ -ably → 预先推测起来 → 大概，很可能。",
+          "synonyms": [
+            "probably",
+            "likely",
+            "supposedly",
+            "in all likelihood"
+          ],
+          "collocations": [
+            "presumably because",
+            "presumably commercial rules",
+            "presumably due to"
+          ]
+        },
+        "deluge": {
+          "word": "deluge",
+          "lemma": "deluge",
+          "forms": [
+            "deluge"
+          ],
+          "phoneticUK": "/ˈdel.juːdʒ/",
+          "phoneticUS": "/ˈdel.juːdʒ/",
+          "pos": "n.",
+          "meaningZh": "大量涌现，洪流，暴雨",
+          "mnemonic": "de-（向下）+ luge（冲刷，洗）→ 洪水般倾泻而下 → 洪流，铺天盖地的大量事物。",
+          "synonyms": [
+            "flood",
+            "torrent",
+            "wave",
+            "onslaught"
+          ],
+          "collocations": [
+            "a deluge of discoveries",
+            "a deluge of complaints",
+            "a deluge of information"
+          ]
+        },
+        "intellectual": {
+          "word": "intellectual",
+          "lemma": "intellectual",
+          "forms": [
+            "intellectual"
+          ],
+          "phoneticUK": "/ˌɪn.təlˈek.tʃu.əl/",
+          "phoneticUS": "/ˌɪn.t̬əlˈek.tʃu.əl/",
+          "pos": "adj.",
+          "meaningZh": "智力的，理智的，学术的",
+          "mnemonic": "intellect（智力，思维能力）+ -ual → 与高阶思维和智力相关的。",
+          "synonyms": [
+            "cerebral",
+            "academic",
+            "scholarly",
+            "cognitive"
+          ],
+          "collocations": [
+            "intellectual activities",
+            "intellectual property",
+            "intellectual curiosity"
+          ]
+        },
+        "generalizations": {
+          "word": "generalizations",
+          "lemma": "generalization",
+          "forms": [
+            "generalizations"
+          ],
+          "phoneticUK": "/ˌdʒen.ər.əl.aɪˈzeɪ.ʃən/",
+          "phoneticUS": "/ˌdʒen.ɚ.əl.əˈzeɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "推广，概括，泛化",
+          "mnemonic": "general（普遍的）+ -ize（使普遍化）+ -ation → 推而广之的命题 → 推广，概括。",
+          "synonyms": [
+            "extension",
+            "abstraction",
+            "broadening",
+            "sweeping statement"
+          ],
+          "collocations": [
+            "broad generalization",
+            "avoid hasty generalizations",
+            "mathematical generalizations"
+          ]
+        },
+        "influential": {
+          "word": "influential",
+          "lemma": "influential",
+          "forms": [
+            "influential"
+          ],
+          "phoneticUK": "/ˌɪn.fluˈen.ʃəl/",
+          "phoneticUS": "/ˌɪn.fluˈen.ʃəl/",
+          "pos": "adj.",
+          "meaningZh": "有影响力的，举足轻重的",
+          "mnemonic": "influence（影响）+ -tial → 具有深远影响力的。",
+          "synonyms": [
+            "impactful",
+            "pivotal",
+            "seminal",
+            "powerful"
+          ],
+          "collocations": [
+            "influential collection",
+            "highly influential",
+            "influential thinker"
+          ]
+        },
+        "formulated": {
+          "word": "formulated",
+          "lemma": "formulate",
+          "forms": [
+            "formulated"
+          ],
+          "phoneticUK": "/ˈfɔː.mjə.leɪt/",
+          "phoneticUS": "/ˈfɔːr.mjə.leɪt/",
+          "pos": "v.",
+          "meaningZh": "精确表述，系统阐述，制定",
+          "mnemonic": "formula（公式，准则）+ -ate → 写成严密公式般的表述 → 系统阐述，制定。",
+          "synonyms": [
+            "articulate",
+            "frame",
+            "devise",
+            "express"
+          ],
+          "collocations": [
+            "formulate a hypothesis",
+            "formulate a policy",
+            "formulate in equivalent ways"
+          ]
+        },
+        "equivalent": {
+          "word": "equivalent",
+          "lemma": "equivalent",
+          "forms": [
+            "equivalent"
+          ],
+          "phoneticUK": "/ɪˈkwɪv.əl.ənt/",
+          "phoneticUS": "/ɪˈkwɪv.əl.ənt/",
+          "pos": "adj.",
+          "meaningZh": "等价的，等同的，相当的",
+          "mnemonic": "equi-（相等）+ val（价值，同 value）+ -ent → 价值或逻辑完全相等的 → 等价的。",
+          "synonyms": [
+            "comparable",
+            "corresponding",
+            "tantamount",
+            "identical"
+          ],
+          "collocations": [
+            "equivalent ways",
+            "be equivalent to",
+            "rough equivalent"
+          ]
+        },
+        "elusive": {
+          "word": "elusive",
+          "lemma": "elusive",
+          "forms": [
+            "elusive"
+          ],
+          "phoneticUK": "/iˈluː.sɪv/",
+          "phoneticUS": "/iˈluː.sɪv/",
+          "pos": "adj.",
+          "meaningZh": "难以捉摸的，难以实现的，遥不可及的",
+          "mnemonic": "e-（出）+ lus（玩耍，逃避，同 elude）+ -ive → 总是溜走抓不住的 → 难以实现的。",
+          "synonyms": [
+            "evasive",
+            "unattainable",
+            "hard to pin down",
+            "intangible"
+          ],
+          "collocations": [
+            "remain elusive",
+            "elusive goal",
+            "elusive proof"
+          ]
+        },
+        "accustomed": {
+          "word": "accustomed",
+          "lemma": "accustomed",
+          "forms": [
+            "accustomed"
+          ],
+          "phoneticUK": "/əˈkʌs.təmd/",
+          "phoneticUS": "/əˈkʌs.təmd/",
+          "pos": "adj.",
+          "meaningZh": "习惯于……的，习以为常的",
+          "mnemonic": "ac-（去）+ custom（习惯）+ -ed → 形成习惯的 → 习以为常的。",
+          "synonyms": [
+            "used to",
+            "habituated",
+            "familiar with",
+            "inured"
+          ],
+          "collocations": [
+            "grow accustomed to",
+            "become accustomed to",
+            "accustomed routine"
+          ]
+        },
+        "unvetted": {
+          "word": "unvetted",
+          "lemma": "unvetted",
+          "forms": [
+            "unvetted"
+          ],
+          "phoneticUK": "/ʌnˈvet.ɪd/",
+          "phoneticUS": "/ʌnˈvet̬.ɪd/",
+          "pos": "adj.",
+          "meaningZh": "未经审查的，未经核实的",
+          "mnemonic": "un-（未）+ vet（严格审查，原指兽医检查马匹健康）+ -ed → 未经把关审查的。",
+          "synonyms": [
+            "unverified",
+            "unchecked",
+            "unscreened",
+            "unexamined"
+          ],
+          "collocations": [
+            "unvetted manuscripts",
+            "unvetted claims",
+            "unvetted sources"
+          ]
+        },
+        "offloads": {
+          "word": "offloads",
+          "lemma": "offload",
+          "forms": [
+            "offloads"
+          ],
+          "phoneticUK": "/ˌɒfˈləʊd/",
+          "phoneticUS": "/ˌɑːfˈloʊd/",
+          "pos": "v.",
+          "meaningZh": "转嫁（责任/负担），卸下",
+          "mnemonic": "off（离开）+ load（负荷，重担）→ 把重担卸给别人 → 转嫁责任。",
+          "synonyms": [
+            "shift",
+            "transfer",
+            "pass on",
+            "delegate"
+          ],
+          "collocations": [
+            "offload responsibility onto",
+            "offload costs",
+            "offload tasks"
+          ]
+        },
+        "discontent": {
+          "word": "discontent",
+          "lemma": "discontent",
+          "forms": [
+            "discontent"
+          ],
+          "phoneticUK": "/ˌdɪs.kənˈtent/",
+          "phoneticUS": "/ˌdɪs.kənˈtent/",
+          "pos": "n.",
+          "meaningZh": "不满，怨言，不平",
+          "mnemonic": "dis-（不）+ content（满足的）→ 不满足的情绪 → 不满。",
+          "synonyms": [
+            "dissatisfaction",
+            "frustration",
+            "resentment",
+            "grievance"
+          ],
+          "collocations": [
+            "cause a great deal of discontent",
+            "widespread discontent",
+            "growing discontent"
+          ]
+        },
+        "collaborator": {
+          "word": "collaborator",
+          "lemma": "collaborator",
+          "forms": [
+            "collaborator"
+          ],
+          "phoneticUK": "/kəˈlæb.ə.reɪ.tər/",
+          "phoneticUS": "/kəˈlæb.ə.reɪ.t̬ɚ/",
+          "pos": "n.",
+          "meaningZh": "合作者，协作者",
+          "mnemonic": "col-（共同）+ labor（劳动）+ -ator（人）→ 共同劳动的人 → 合作者。",
+          "synonyms": [
+            "partner",
+            "co-worker",
+            "associate",
+            "co-author"
+          ],
+          "collocations": [
+            "work as a collaborator",
+            "close collaborator",
+            "research collaborator"
+          ]
+        },
+        "verify": {
+          "word": "verify",
+          "lemma": "verify",
+          "forms": [
+            "verify"
+          ],
+          "phoneticUK": "/ˈver.ɪ.faɪ/",
+          "phoneticUS": "/ˈver.ə.faɪ/",
+          "pos": "v.",
+          "meaningZh": "验证，核实，证明……为真",
+          "mnemonic": "ver（真实，同 very）+ -ify（使……）→ 证实其为真 → 验证，核实。",
+          "synonyms": [
+            "validate",
+            "confirm",
+            "authenticate",
+            "corroborate"
+          ],
+          "collocations": [
+            "verify as correct",
+            "independently verify",
+            "verify data"
+          ]
+        },
+        "justification": {
+          "word": "justification",
+          "lemma": "justification",
+          "forms": [
+            "justification"
+          ],
+          "phoneticUK": "/ˌdʒʌs.tɪ.fɪˈkeɪ.ʃən/",
+          "phoneticUS": "/ˌdʒʌs.tə.fəˈkeɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "正当理由，辩护，依据",
+          "mnemonic": "just（正当的）+ -ify + -cation → 证明某事合情合理的理由 → 正当理由。",
+          "synonyms": [
+            "rationale",
+            "grounds",
+            "defense",
+            "explanation"
+          ],
+          "collocations": [
+            "justification for",
+            "without justification",
+            "provide justification"
+          ]
+        },
+        "definitively": {
+          "word": "definitively",
+          "lemma": "definitively",
+          "forms": [
+            "definitively"
+          ],
+          "phoneticUK": "/dɪˈfɪn.ɪ.tɪv.li/",
+          "phoneticUS": "/dɪˈfɪn.ə.t̬ɪv.li/",
+          "pos": "adv.",
+          "meaningZh": "决定性地，最终地，确凿地",
+          "mnemonic": "de-（加强）+ fin（界限，结束）+ -itive + -ly → 划下最终定论地 → 确凿地，决定性地。",
+          "synonyms": [
+            "conclusively",
+            "decisively",
+            "irrefutably",
+            "beyond doubt"
+          ],
+          "collocations": [
+            "definitively proven",
+            "definitively settle",
+            "definitively answer"
+          ]
+        },
+        "exceedingly": {
+          "word": "exceedingly",
+          "lemma": "exceedingly",
+          "forms": [
+            "exceedingly"
+          ],
+          "phoneticUK": "/ɪkˈsiː.dɪŋ.li/",
+          "phoneticUS": "/ɪkˈsiː.dɪŋ.li/",
+          "pos": "adv.",
+          "meaningZh": "极其，非常，格外",
+          "mnemonic": "exceed（超过）+ -ing + -ly → 超出寻常程度地 → 极其，非常。",
+          "synonyms": [
+            "extremely",
+            "exceptionally",
+            "remarkably",
+            "immensely"
+          ],
+          "collocations": [
+            "exceedingly likely",
+            "exceedingly rare",
+            "exceedingly difficult"
+          ]
+        },
+        "characterized": {
+          "word": "characterized",
+          "lemma": "characterize",
+          "forms": [
+            "characterized"
+          ],
+          "phoneticUK": "/ˈkær.ək.tə.raɪz/",
+          "phoneticUS": "/ˈker.ək.tə.raɪz/",
+          "pos": "v.",
+          "meaningZh": "将……定性为，描绘……的特征",
+          "mnemonic": "character（特征，性格）+ -ize → 概括出本质特征 → 定性为，刻画。",
+          "synonyms": [
+            "describe",
+            "define",
+            "portray",
+            "classify"
+          ],
+          "collocations": [
+            "characterize A as B",
+            "be characterized by",
+            "widely characterized"
+          ]
+        },
+        "endeavor": {
+          "word": "endeavor",
+          "lemma": "endeavor",
+          "forms": [
+            "endeavor"
+          ],
+          "phoneticUK": "/ɪnˈdev.ər/",
+          "phoneticUS": "/ɪnˈdev.ɚ/",
+          "pos": "v.",
+          "meaningZh": "努力，竭力，力图",
+          "mnemonic": "en-（使）+ deavor（源自法语 devoir，职责）→ 把某事当作职责去拼命做 → 竭力，努力。",
+          "synonyms": [
+            "strive",
+            "attempt",
+            "seek",
+            "make every effort"
+          ],
+          "collocations": [
+            "endeavor to understand",
+            "scientific endeavor",
+            "collective endeavor"
+          ]
+        },
+        "impart": {
+          "word": "impart",
+          "lemma": "impart",
+          "forms": [
+            "impart"
+          ],
+          "phoneticUK": "/ɪmˈpɑːt/",
+          "phoneticUS": "/ɪmˈpɑːrt/",
+          "pos": "v.",
+          "meaningZh": "传授，传达，赋予",
+          "mnemonic": "im-（使进入）+ part（部分，分享）→ 把自己掌握的知识分给他人 → 传授，传达。",
+          "synonyms": [
+            "convey",
+            "transmit",
+            "pass on",
+            "communicate"
+          ],
+          "collocations": [
+            "impart understanding",
+            "impart knowledge",
+            "impart wisdom"
+          ]
+        },
+        "dissected": {
+          "word": "dissected",
+          "lemma": "dissect",
+          "forms": [
+            "dissected"
+          ],
+          "phoneticUK": "/daɪˈsekt/",
+          "phoneticUS": "/daɪˈsekt/",
+          "pos": "v.",
+          "meaningZh": "深入剖析，细究；解剖",
+          "mnemonic": "dis-（分开）+ sect（切，同 section）→ 切开细看内部结构 → 剖析，解剖。",
+          "synonyms": [
+            "analyze",
+            "scrutinize",
+            "examine",
+            "break down"
+          ],
+          "collocations": [
+            "discuss and dissect",
+            "dissect an argument",
+            "closely dissected"
+          ]
+        },
+        "comprehensible": {
+          "word": "comprehensible",
+          "lemma": "comprehensible",
+          "forms": [
+            "comprehensible"
+          ],
+          "phoneticUK": "/ˌkɒm.prɪˈhen.sə.bəl/",
+          "phoneticUS": "/ˌkɑːm.prəˈhen.sə.bəl/",
+          "pos": "adj.",
+          "meaningZh": "可理解的，明白易懂的",
+          "mnemonic": "com-（全部）+ prehend（抓住，理解）+ -ible（能够）→ 能够被头脑抓住理解的。",
+          "synonyms": [
+            "intelligible",
+            "understandable",
+            "accessible",
+            "clear"
+          ],
+          "collocations": [
+            "make comprehensible to",
+            "readily comprehensible",
+            "mutually comprehensible"
+          ]
+        }
+      },
+      "quizzes": [
+        {
+          "id": 1,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "Alpöge chose to publish his proof exclusively in Lean code because an AI-generated English version would have been excessively long and unreadable.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 0,
+          "explanationZh": "答案为 TRUE。原文第 16 段（¶16）明确说明：“Alpöge's justification for the Lean-only release was that '[t]he argument is incredibly long.' He said his attempts at an AI-produced explanation in English 'hit 250,000+ pages,' and it was 'obviously inappropriate to attempt to post some massive unreadable travesty of \"slop\".'”（因为论证极长，AI 生成的英文解释超过 25 万页且不堪阅读，因此他仅发布了 Lean 代码）。"
+        },
+        {
+          "id": 2,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "The Clay Mathematics Institute has already awarded Alpöge its million-dollar prize following the joint statement from the Lean community.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 2,
+          "explanationZh": "答案为 NOT GIVEN。原文第 10 段提及克雷数学研究所曾为黎曼猜想等七大难题悬赏百万美元，第 17–18 段指出仅靠 Lean 形式化还不足以最终确认证明，Lean 社区发表了认可声明，但全文从未提及克雷数学研究所是否已经或计划向 Alpöge 颁发奖金。"
+        },
+        {
+          "id": 3,
+          "type": "MULTIPLE CHOICE",
+          "question": "How did Alpöge's announcement differ from many other recent AI-assisted mathematical releases criticized by mathematicians?",
+          "options": [
+            "It was submitted as a concise 940-page human-written manuscript without using software verification.",
+            "It documented his collaborative process, outlined key ideas, and properly credited earlier mathematicians.",
+            "It was published immediately after the proof was completed without any commercial delay.",
+            "It avoided using large language models and relied solely on traditional proof-checking algorithms."
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 B。原文第 13–14 段与第 22 段对比指出，以往 AI 公司常大张旗鼓甩出未经核查的手稿且很少引用前人成果，而 Alpöge 描述了与大语言模型协作的过程、概述了核心思路与时间线，并细心向其他数学家与同事致谢归功。A 项对应的是马苏洛的手稿；C 项与第 3 段“推迟发表”相反；D 项与第 14 段“working with a large language model”相反。"
+        }
+      ]
+    },
     {
       "id": "2026-12-26-arctic-whales-feeding-paradise",
       "date": "2026-12-26",
