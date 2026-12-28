@@ -1,9 +1,711 @@
 {
   "meta": {
     "maxArticles": 60,
-    "updatedAt": "2026-12-27"
+    "updatedAt": "2026-12-28"
   },
   "articles": [
+    {
+      "id": "2026-12-28-mummys-curse-biohazards",
+      "date": "2026-12-28",
+      "section": "Science",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261215075915.htm",
+      "author": "Staffordshire University",
+      "difficulty": "Band 7.0–7.5",
+      "title": "The mummy's curse may be real, but it's not supernatural",
+      "standfirst": "Scientists warn that mummified human and animal remains sold online could harbor dangerous fungal spores and toxic embalming chemicals, exposing buyers, postal workers, and the public to hidden health hazards.",
+      "summaryZh": "英国斯塔福德郡大学主导的一项生物考古学研究指出，网络平台与社交媒体上缺乏监管的木乃伊残骸交易正带来真实的健康与生物安全隐患——这些残骸可能携带休眠的致命真菌孢子及砷、汞、铅等有毒防腐物质。研究团队呼吁线上交易平台、邮政快递及海关机构加强监管并制定更明确的安全指引，以保障公众健康并保护文化遗产。",
+      "paragraphs": [
+        "The largely unregulated international trade in mummified remains could be exposing unsuspecting people to serious health hazards, researchers warn.",
+        "A new study led by the University of Staffordshire identified signs of potentially dangerous microbial growth on mummified human and animal remains offered for sale online, raising concerns about the safety of both buyers and sellers.",
+        "After examining 128 social media posts and online auction listings, the researchers also identified instances of noncompliance with postal regulations. These practices could extend the health risks beyond those directly involved in the trade to delivery workers, customs officials, and other members of the public.",
+        "Individual human body parts, such as hands and feet, were among the most commonly advertised items. More than half of the listings examined involved human heads in various states of completeness and preservation.",
+        "Sellers rarely provided adequate instructions for handling the remains safely. Some online posts even showed individuals touching mummified human remains with bare hands.",
+        "While some specimens showed apparent fungal growth or significant deterioration, others appeared to be in relatively good condition. However, the researchers caution that microorganisms can grow without leaving obvious visual traces, potentially making even well-preserved specimens hazardous.",
+        "The investigation was led by Dr. Kirsty Squires, Professor of Human Bioarchaeology at the University of Staffordshire, in collaboration with researchers from Vilnius University, the University of Salento, the University of Messina, and Adelaide University.",
+        "\"The rise of the internet, especially social media, has amplified international trafficking and driven demand for unique cultural heritage, including mummified humans and animals,\" she explained.",
+        "\"However, these preserved remains pose health and biosecurity risks, due to the toxicity of embalming methods and/or suboptimal storage that can promote microbial growth. Our research revealed that mummified remains sold online exhibit signs of biodeterioration, yet sellers provide no safety guidance, suggesting limited awareness or deliberate disregard of hazards.\"",
+        "\"There is also evidence to show that mummified remains are being mailed to buyers, both nationally and internationally, with little (if any) consideration of the health and safety implications of these actions. Clearer, more prominent guidelines are needed to ensure buyers and sellers are unable to misinterpret or find loopholes in shipping policies.\"",
+        "Concerns about the dangers of preserved human remains date back decades. One possible historical example involves the opening of the tomb of King Casimir IV Jagiellon in Kraków, Poland, during the 1970s. Exposure to and inhalation of spores from the fungus Aspergillus have been suggested as a possible explanation for the deaths of 10 of the 12 conservation scientists involved.",
+        "Fungal exposure has also been proposed as a possible explanation for one of the most famous deaths associated with the legendary mummy's curse. Some have speculated that Lord Carnarvon developed a severe form of aspergillosis, a fungal infection, after inhaling Aspergillus spores in Tutankhamun's tomb, although this explanation has not been definitively established.",
+        "In such scenarios, fungal spores that have remained dormant for centuries can potentially become airborne when tombs or their contents are disturbed, creating a health hazard for anyone who inhales them.",
+        "Poor storage conditions and inadequate packaging can speed up the biological deterioration of mummified remains and create an environment that encourages fungal growth. Handling or disturbing contaminated specimens may then release potentially harmful spores into the surrounding air.",
+        "Microorganisms are not the only concern. Mummified remains may also contain toxic substances historically used to preserve and embalm bodies, including arsenic, mercury, and lead.",
+        "The research team is calling for greater oversight and more explicit safety guidance across online marketplaces, postal and courier services, customs agencies, and other relevant authorities.",
+        "Professor Squires added: \"Despite the notable health and safety risks associated with handling mummified remains, they are typically overlooked by sellers in this unregulated market. This may stem from limited awareness of biohazards posed by preserved soft tissues and/or from profit-driven motives that disregard human health and safety.\"",
+        "\"Until more effective measures are implemented, the public should remain vigilant and report sales of mummified remains to relevant authorities and professional bodies. Improved oversight and education are therefore essential to safeguard public health and preserve archaeological remains.\""
+      ],
+      "paragraphAnalyses": [
+        {
+          "translationZh": "研究人员警告称，基本处于无监管状态的国际木乃伊残骸贸易，可能正在让毫无防备的人们暴露于严重的健康危害之中。",
+          "grammar": null
+        },
+        {
+          "translationZh": "由斯塔福德郡大学主导的一项新研究发现，在网上挂牌出售的人类和动物木乃伊残骸上存在潜在危险的微生物滋生迹象，这引发了人们对买卖双方安全状况的担忧。",
+          "grammar": {
+            "sentence": "A new study led by the University of Staffordshire identified signs of potentially dangerous microbial growth on mummified human and animal remains offered for sale online, raising concerns about the safety of both buyers and sellers.",
+            "breakdown": "主干：A new study... identified signs of... microbial growth（一项新研究发现了微生物滋生的迹象）。led by... 与 offered for sale online 均为过去分词短语作后置定语，分别修饰 study 和 remains；句尾 raising concerns about... 为现在分词短语作结果状语。"
+          }
+        },
+        {
+          "translationZh": "在审查了 128 条社交媒体帖子和线上拍卖信息后，研究人员还发现了违反邮政法规的情况。这些做法可能会将健康风险从直接参与交易的人员扩散至快递员、海关官员以及其他普通公众。",
+          "grammar": {
+            "sentence": "These practices could extend the health risks beyond those directly involved in the trade to delivery workers, customs officials, and other members of the public.",
+            "breakdown": "主干：These practices could extend the health risks beyond A to B（这些做法可能将健康风险从 A 群体之外扩散至 B 群体）。beyond those... to... 构成精准的范围延伸结构，其中 directly involved in the trade 为过去分词短语作后置定语修饰代词 those。"
+          }
+        },
+        {
+          "translationZh": "人体的单个部位（如手和脚）是广告中最常见的售卖品。在受审查的挂牌信息中，超过一半涉及完整度和保存状况各异的人类头颅。",
+          "grammar": null
+        },
+        {
+          "translationZh": "卖家极少提供安全处理这些残骸的充分说明。部分网络帖文甚至展示了人们徒手触摸木乃伊人体残骸的画面。",
+          "grammar": null
+        },
+        {
+          "translationZh": "尽管部分标本呈现出明显的真菌滋生或严重腐坏迹象，但另一些看起来保存状况相对良好。然而，研究人员提醒道，微生物可以在不留下明显肉眼痕迹的情况下生长，这可能使看似保存完好的标本同样充满危险。",
+          "grammar": {
+            "sentence": "However, the researchers caution that microorganisms can grow without leaving obvious visual traces, potentially making even well-preserved specimens hazardous.",
+            "breakdown": "主干：the researchers caution that...（研究人员警示……）。that 引导宾语从句，without leaving... 作方式状语；末尾 potentially making even well-preserved specimens hazardous 为现在分词短语作结果状语（make + 宾语 + 形容词宾补）。"
+          }
+        },
+        {
+          "translationZh": "这项调查由斯塔福德郡大学人类生物考古学教授柯斯蒂·斯夸尔斯博士牵头，合作机构包括维尔纽斯大学、萨兰托大学、墨西拿大学和阿德莱德大学的研究人员。",
+          "grammar": null
+        },
+        {
+          "translationZh": "她解释说：“互联网——尤其是社交媒体——的兴起助长了跨国非法贩运，并推高了人们对独特文化遗产的需求，其中包括木乃伊化的人类和动物残骸。”",
+          "grammar": null
+        },
+        {
+          "translationZh": "“然而，由于防腐工艺的毒性以及可能助长微生物滋生的欠佳储存条件，这些经防腐保存的残骸带来了健康与生物安全风险。我们的研究表明，网上出售的木乃伊残骸表现出生物降解迹象，但卖家却不提供任何安全指引，这反映出他们要么安全意识匮乏，要么蓄意漠视风险。”",
+          "grammar": {
+            "sentence": "Our research revealed that mummified remains sold online exhibit signs of biodeterioration, yet sellers provide no safety guidance, suggesting limited awareness or deliberate disregard of hazards.",
+            "breakdown": "主干：Our research revealed that A, yet B（研究揭示了 A 现象，然而 B 情况却并存）。sold online 为过去分词短语修饰 remains；并列连词 yet 构成强对比；句尾 suggesting... 为现在分词短语对前文现象作出合理推断。"
+          }
+        },
+        {
+          "translationZh": "“此外还有证据表明，木乃伊残骸正通过国内和国际邮件寄送给买家，而寄件方几乎没有（甚至完全没有）考虑此举的健康与安全后果。我们需要更清晰、更醒目的指导规范，以确保买卖双方无法曲解寄递政策或钻其漏洞。”",
+          "grammar": {
+            "sentence": "Clearer, more prominent guidelines are needed to ensure buyers and sellers are unable to misinterpret or find loopholes in shipping policies.",
+            "breakdown": "主干：Clearer, more prominent guidelines are needed（需要更清晰、更醒目的指导规范）。to ensure... 为不定式作目的状语，后接省略 that 的宾语从句，其中 misinterpret or find loopholes in 并列共享宾语 shipping policies。"
+          }
+        },
+        {
+          "translationZh": "人们对经防腐保存的人体残骸所带来危险的担忧由来已久。一个可能的历史例证是 20 世纪 70 年代波兰克拉科夫国王卡齐米日四世·雅盖隆陵墓的开启事件。当时参与工作的 12 名文物保护科学家中有 10 人相继去世，接触并吸入曲霉菌孢子被认为可能是致死原因之一。",
+          "grammar": {
+            "sentence": "Exposure to and inhalation of spores from the fungus Aspergillus have been suggested as a possible explanation for the deaths of 10 of the 12 conservation scientists involved.",
+            "breakdown": "主干：Exposure to and inhalation of spores... have been suggested as a possible explanation...（接触并吸入孢子被提出作为可能解释）。Exposure to 与 inhalation of 共享宾语 spores；句尾 involved 为过去分词作后置定语修饰 conservation scientists，意为“参与其中的”。"
+          }
+        },
+        {
+          "translationZh": "真菌暴露也被视作与传说中的“木乃伊诅咒”相关的最著名死亡事件之一的可能解释。有人推测，卡纳冯勋爵是在图坦卡蒙陵墓中吸入曲霉菌孢子后患上了严重的真菌感染——曲霉病，不过这一解释尚未得到确凿证实。",
+          "grammar": {
+            "sentence": "Some have speculated that Lord Carnarvon developed a severe form of aspergillosis, a fungal infection, after inhaling Aspergillus spores in Tutankhamun's tomb, although this explanation has not been definitively established.",
+            "breakdown": "主干：Some have speculated that...（有人推测……）。a fungal infection 为 aspergillosis 的同位语解释专有名词；after inhaling... 作时间状语；句尾 although 引导让步状语从句，体现学术写作的严谨克制。"
+          }
+        },
+        {
+          "translationZh": "在这类情形下，休眠了数个世纪的真菌孢子一旦在陵墓或其内部物品遭到扰动时，便可能悬浮到空气中，对任何吸入它们的人构成健康威胁。",
+          "grammar": {
+            "sentence": "In such scenarios, fungal spores that have remained dormant for centuries can potentially become airborne when tombs or their contents are disturbed, creating a health hazard for anyone who inhales them.",
+            "breakdown": "主干：fungal spores... can potentially become airborne（真菌孢子可能飘散到空气中）。that have remained dormant for centuries 为定语从句修饰 spores；when 引导时间状语从句；creating a health hazard... 为现在分词短语作结果状语，内嵌 who inhales them 定语从句。"
+          }
+        },
+        {
+          "translationZh": "恶劣的储存条件和简陋的包装会加速木乃伊残骸的生物降解，并营造出利于真菌繁殖的环境。随后，搬运或翻动受污染的标本便可能将潜在有害孢子释放到周围空气中。",
+          "grammar": null
+        },
+        {
+          "translationZh": "微生物并非唯一的隐患。木乃伊残骸中还可能含有历史上用于防腐和保存尸体的有毒物质，包括砷、汞和铅。",
+          "grammar": null
+        },
+        {
+          "translationZh": "研究团队呼吁在线交易市场、邮政和快递服务机构、海关部门以及其他相关监管当局加强监督，并出台更加明确的安全性指导规范。",
+          "grammar": null
+        },
+        {
+          "translationZh": "斯夸尔斯教授补充道：“尽管接触木乃伊残骸伴随着显著的健康与安全风险，但在这个缺乏监管的市场中，卖家通常对此视而不见。这既可能源于对经保存软组织所带来生物危害的认知不足，也可能出于唯利是图、罔顾人类健康与安全的逐利动机。”",
+          "grammar": {
+            "sentence": "This may stem from limited awareness of biohazards posed by preserved soft tissues and/or from profit-driven motives that disregard human health and safety.",
+            "breakdown": "主干：This may stem from A and/or from B（这可能源于 A 和/或 B），stem from 是雅思写作与阅读高频因果动词短语。A 中 posed by preserved soft tissues 为过去分词短语作后置定语修饰 biohazards；B 中 that disregard... 为定语从句修饰 profit-driven motives。"
+          }
+        },
+        {
+          "translationZh": "“在更有效的管控措施落实之前，公众应保持警惕，并向有关部门及专业机构举报木乃伊残骸的售卖行为。因此，加强监管与公众教育对于维护公共卫生以及保护考古遗存至关重要。”",
+          "grammar": null
+        }
+      ],
+      "vocabulary": {
+        "unregulated": {
+          "word": "unregulated",
+          "lemma": "unregulated",
+          "forms": [
+            "unregulated"
+          ],
+          "phoneticUK": "/ʌnˈreɡ.jə.leɪ.tɪd/",
+          "phoneticUS": "/ʌnˈreɡ.jə.leɪ.t̬ɪd/",
+          "pos": "adj.",
+          "meaningZh": "不受监管的，未加规范的",
+          "mnemonic": "un-（未）+ regulate（监管，规定）+ -ed → 没有受到法规约束的。",
+          "synonyms": [
+            "uncontrolled",
+            "unrestricted",
+            "unmonitored",
+            "unsupervised"
+          ],
+          "collocations": [
+            "unregulated international trade",
+            "unregulated market",
+            "largely unregulated"
+          ]
+        },
+        "unsuspecting": {
+          "word": "unsuspecting",
+          "lemma": "unsuspecting",
+          "forms": [
+            "unsuspecting"
+          ],
+          "phoneticUK": "/ˌʌn.səˈspek.tɪŋ/",
+          "phoneticUS": "/ˌʌn.səˈspek.tɪŋ/",
+          "pos": "adj.",
+          "meaningZh": "毫无防备的，不知情的，无怀疑的",
+          "mnemonic": "un-（不）+ suspect（怀疑）+ -ing → 丝毫不怀疑有危险的 → 不知情的，毫无防备的。",
+          "synonyms": [
+            "unwitting",
+            "unaware",
+            "naive",
+            "unguarded"
+          ],
+          "collocations": [
+            "unsuspecting people",
+            "unsuspecting public",
+            "unsuspecting victims"
+          ]
+        },
+        "hazards": {
+          "word": "hazards",
+          "lemma": "hazard",
+          "forms": [
+            "hazards",
+            "hazard"
+          ],
+          "phoneticUK": "/ˈhæz.əd/",
+          "phoneticUS": "/ˈhæz.ɚd/",
+          "pos": "n.",
+          "meaningZh": "危险，隐患，危害",
+          "mnemonic": "源自阿拉伯语 al-zahr（骰子）→ 掷骰子般不可预测的风险 → 危险，隐患。",
+          "synonyms": [
+            "risk",
+            "danger",
+            "peril",
+            "threat"
+          ],
+          "collocations": [
+            "health hazards",
+            "create a health hazard",
+            "disregard of hazards"
+          ]
+        },
+        "noncompliance": {
+          "word": "noncompliance",
+          "lemma": "noncompliance",
+          "forms": [
+            "noncompliance"
+          ],
+          "phoneticUK": "/ˌnɒn.kəmˈplaɪ.əns/",
+          "phoneticUS": "/ˌnɑːn.kəmˈplaɪ.əns/",
+          "pos": "n.",
+          "meaningZh": "不遵守，违规，不服从",
+          "mnemonic": "non-（不）+ comply（遵守）+ -ance → 不遵守法规的行为 → 违规。",
+          "synonyms": [
+            "violation",
+            "breach",
+            "infringement",
+            "defiance"
+          ],
+          "collocations": [
+            "noncompliance with regulations",
+            "instances of noncompliance",
+            "penalties for noncompliance"
+          ]
+        },
+        "preservation": {
+          "word": "preservation",
+          "lemma": "preservation",
+          "forms": [
+            "preservation"
+          ],
+          "phoneticUK": "/ˌprez.əˈveɪ.ʃən/",
+          "phoneticUS": "/ˌprez.ɚˈveɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "保存，保护，防腐状况",
+          "mnemonic": "pre-（预先）+ serv（保持，同 conserve）+ -ation → 预先保护使之完好留存 → 保存。",
+          "synonyms": [
+            "conservation",
+            "protection",
+            "maintenance",
+            "safeguarding"
+          ],
+          "collocations": [
+            "states of preservation",
+            "heritage preservation",
+            "food preservation"
+          ]
+        },
+        "adequate": {
+          "word": "adequate",
+          "lemma": "adequate",
+          "forms": [
+            "adequate"
+          ],
+          "phoneticUK": "/ˈæd.ə.kwət/",
+          "phoneticUS": "/ˈæd.ə.kwət/",
+          "pos": "adj.",
+          "meaningZh": "充分的，足够的，适当的",
+          "mnemonic": "ad-（使）+ equ（相等，同 equal）+ -ate → 与需求恰好相等的 → 充分的，足够的。",
+          "synonyms": [
+            "sufficient",
+            "satisfactory",
+            "appropriate",
+            "ample"
+          ],
+          "collocations": [
+            "adequate instructions",
+            "adequate protection",
+            "adequate funding"
+          ]
+        },
+        "deterioration": {
+          "word": "deterioration",
+          "lemma": "deterioration",
+          "forms": [
+            "deterioration"
+          ],
+          "phoneticUK": "/dɪˌtɪə.ri.əˈreɪ.ʃən/",
+          "phoneticUS": "/dɪˌtɪr.i.əˈreɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "恶化，变质，退化，腐坏",
+          "mnemonic": "deterior（更差的，拉丁词根）+ -ation → 变得越来越差 → 恶化，变质。",
+          "synonyms": [
+            "degradation",
+            "decay",
+            "decline",
+            "erosion"
+          ],
+          "collocations": [
+            "biological deterioration",
+            "significant deterioration",
+            "environmental deterioration"
+          ]
+        },
+        "caution": {
+          "word": "caution",
+          "lemma": "caution",
+          "forms": [
+            "caution"
+          ],
+          "phoneticUK": "/ˈkɔː.ʃən/",
+          "phoneticUS": "/ˈkɑː.ʃən/",
+          "pos": "v.",
+          "meaningZh": "警告，告诫，提醒注意",
+          "mnemonic": "caut（小心，同 cautious）+ -ion → 提醒他人小心谨慎 → 告诫，警告。",
+          "synonyms": [
+            "warn",
+            "advise",
+            "alert",
+            "admonish"
+          ],
+          "collocations": [
+            "researchers caution that",
+            "caution against",
+            "exercise caution"
+          ]
+        },
+        "amplified": {
+          "word": "amplified",
+          "lemma": "amplify",
+          "forms": [
+            "amplified"
+          ],
+          "phoneticUK": "/ˈæm.plɪ.faɪ/",
+          "phoneticUS": "/ˈæm.plə.faɪ/",
+          "pos": "v.",
+          "meaningZh": "放大，加剧，扩大",
+          "mnemonic": "ampl（宽大的，同 ample）+ -ify（使……）→ 使规模扩大 → 放大，加剧。",
+          "synonyms": [
+            "intensify",
+            "magnify",
+            "escalate",
+            "boost"
+          ],
+          "collocations": [
+            "amplify international trafficking",
+            "amplify the effect",
+            "amplify concerns"
+          ]
+        },
+        "trafficking": {
+          "word": "trafficking",
+          "lemma": "trafficking",
+          "forms": [
+            "trafficking"
+          ],
+          "phoneticUK": "/ˈtræf.ɪk.ɪŋ/",
+          "phoneticUS": "/ˈtræf.ɪk.ɪŋ/",
+          "pos": "n.",
+          "meaningZh": "非法贩运，走私交易",
+          "mnemonic": "traffic（交通，交易）+ -ing → 暗中流通违禁品 → 非法贩运。",
+          "synonyms": [
+            "smuggling",
+            "illicit trade",
+            "illegal dealing"
+          ],
+          "collocations": [
+            "international trafficking",
+            "wildlife trafficking",
+            "combat trafficking"
+          ]
+        },
+        "suboptimal": {
+          "word": "suboptimal",
+          "lemma": "suboptimal",
+          "forms": [
+            "suboptimal"
+          ],
+          "phoneticUK": "/ˌsʌbˈɒp.tɪ.məl/",
+          "phoneticUS": "/ˌsʌbˈɑːp.tə.məl/",
+          "pos": "adj.",
+          "meaningZh": "次优的，欠佳的，不理想的",
+          "mnemonic": "sub-（低于）+ optimal（最佳的）→ 低于最佳标准的 → 欠佳的，不理想的。",
+          "synonyms": [
+            "inferior",
+            "inadequate",
+            "unsatisfactory",
+            "less than ideal"
+          ],
+          "collocations": [
+            "suboptimal storage",
+            "suboptimal conditions",
+            "suboptimal performance"
+          ]
+        },
+        "deliberate": {
+          "word": "deliberate",
+          "lemma": "deliberate",
+          "forms": [
+            "deliberate"
+          ],
+          "phoneticUK": "/dɪˈlɪb.ər.ət/",
+          "phoneticUS": "/dɪˈlɪb.ɚ.ət/",
+          "pos": "adj.",
+          "meaningZh": "故意的，蓄意的，深思熟虑的",
+          "mnemonic": "de-（完全）+ liber（权衡，天平）+ -ate → 经过权衡有意为之的 → 蓄意的，故意的。",
+          "synonyms": [
+            "intentional",
+            "willful",
+            "calculated",
+            "premeditated"
+          ],
+          "collocations": [
+            "deliberate disregard",
+            "deliberate attempt",
+            "deliberate policy"
+          ]
+        },
+        "disregard": {
+          "word": "disregard",
+          "lemma": "disregard",
+          "forms": [
+            "disregard"
+          ],
+          "phoneticUK": "/ˌdɪs.rɪˈɡɑːd/",
+          "phoneticUS": "/ˌdɪs.rɪˈɡɑːrd/",
+          "pos": "n./v.",
+          "meaningZh": "漠视，无视，不顾",
+          "mnemonic": "dis-（不）+ regard（关注，尊重）→ 毫不关注 → 漠视，无视。",
+          "synonyms": [
+            "neglect",
+            "indifference",
+            "ignore",
+            "overlook"
+          ],
+          "collocations": [
+            "deliberate disregard of",
+            "disregard human safety",
+            "blatant disregard"
+          ]
+        },
+        "misinterpret": {
+          "word": "misinterpret",
+          "lemma": "misinterpret",
+          "forms": [
+            "misinterpret"
+          ],
+          "phoneticUK": "/ˌmɪs.ɪnˈtɜː.prɪt/",
+          "phoneticUS": "/ˌmɪs.ɪnˈtɝː.prɪt/",
+          "pos": "v.",
+          "meaningZh": "曲解，误解，错误解读",
+          "mnemonic": "mis-（错误地）+ interpret（解释，理解）→ 错误地理解 → 曲解，误解。",
+          "synonyms": [
+            "misconstrue",
+            "misread",
+            "misunderstand",
+            "distort"
+          ],
+          "collocations": [
+            "misinterpret policies",
+            "misinterpret data",
+            "easily misinterpreted"
+          ]
+        },
+        "loopholes": {
+          "word": "loopholes",
+          "lemma": "loophole",
+          "forms": [
+            "loopholes"
+          ],
+          "phoneticUK": "/ˈluːp.həʊl/",
+          "phoneticUS": "/ˈluːp.hoʊl/",
+          "pos": "n.",
+          "meaningZh": "漏洞，空子（尤指法律或规章中的）",
+          "mnemonic": "loop（小孔，城堡射击孔）+ hole（洞）→ 可以钻出去的小孔 → 规章漏洞。",
+          "synonyms": [
+            "gap",
+            "flaw",
+            "oversight",
+            "escape clause"
+          ],
+          "collocations": [
+            "find loopholes in",
+            "close a loophole",
+            "exploit legal loopholes"
+          ]
+        },
+        "inhalation": {
+          "word": "inhalation",
+          "lemma": "inhalation",
+          "forms": [
+            "inhalation"
+          ],
+          "phoneticUK": "/ˌɪn.həˈleɪ.ʃən/",
+          "phoneticUS": "/ˌɪn.həˈleɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "吸入，吸气",
+          "mnemonic": "in-（向内）+ hal（呼吸，同 exhale 呼气）+ -ation → 把气体或颗粒吸进体内 → 吸入。",
+          "synonyms": [
+            "breathing in",
+            "inspiration",
+            "intake"
+          ],
+          "collocations": [
+            "inhalation of spores",
+            "smoke inhalation",
+            "risk of inhalation"
+          ]
+        },
+        "speculated": {
+          "word": "speculated",
+          "lemma": "speculate",
+          "forms": [
+            "speculated"
+          ],
+          "phoneticUK": "/ˈspek.jə.leɪt/",
+          "phoneticUS": "/ˈspek.jə.leɪt/",
+          "pos": "v.",
+          "meaningZh": "推测，猜测，推断",
+          "mnemonic": "specul（看，观察，同 spectacle）+ -ate → 凭观察去猜测推想 → 推测。",
+          "synonyms": [
+            "hypothesize",
+            "conjecture",
+            "theorize",
+            "surmise"
+          ],
+          "collocations": [
+            "speculate that",
+            "widely speculated",
+            "speculate about the cause"
+          ]
+        },
+        "dormant": {
+          "word": "dormant",
+          "lemma": "dormant",
+          "forms": [
+            "dormant"
+          ],
+          "phoneticUK": "/ˈdɔː.mənt/",
+          "phoneticUS": "/ˈdɔːr.mənt/",
+          "pos": "adj.",
+          "meaningZh": "休眠的，蛰伏的，暂不活动的",
+          "mnemonic": "dorm（睡眠，同 dormitory 宿舍）+ -ant → 处于沉睡状态的 → 休眠的。",
+          "synonyms": [
+            "inactive",
+            "latent",
+            "quiescent",
+            "sleeping"
+          ],
+          "collocations": [
+            "remain dormant for centuries",
+            "dormant spores",
+            "dormant volcano"
+          ]
+        },
+        "contaminated": {
+          "word": "contaminated",
+          "lemma": "contaminate",
+          "forms": [
+            "contaminated"
+          ],
+          "phoneticUK": "/kənˈtæm.ɪ.neɪ.tɪd/",
+          "phoneticUS": "/kənˈtæm.ə.neɪ.t̬ɪd/",
+          "pos": "adj.",
+          "meaningZh": "受污染的，被感染的",
+          "mnemonic": "con-（共同）+ tamin（接触，弄脏）+ -ated → 接触脏东西而被污染的。",
+          "synonyms": [
+            "polluted",
+            "tainted",
+            "infected",
+            "impure"
+          ],
+          "collocations": [
+            "contaminated specimens",
+            "contaminated water",
+            "heavily contaminated"
+          ]
+        },
+        "oversight": {
+          "word": "oversight",
+          "lemma": "oversight",
+          "forms": [
+            "oversight"
+          ],
+          "phoneticUK": "/ˈəʊ.və.saɪt/",
+          "phoneticUS": "/ˈoʊ.vɚ.saɪt/",
+          "pos": "n.",
+          "meaningZh": "监督，监管（另义：疏忽）",
+          "mnemonic": "over-（在上方）+ sight（看）→ 从上往下看管 → 监管，监督（注意熟词僻义）。",
+          "synonyms": [
+            "supervision",
+            "regulation",
+            "monitoring",
+            "governance"
+          ],
+          "collocations": [
+            "greater oversight",
+            "improved oversight",
+            "regulatory oversight"
+          ]
+        },
+        "explicit": {
+          "word": "explicit",
+          "lemma": "explicit",
+          "forms": [
+            "explicit"
+          ],
+          "phoneticUK": "/ɪkˈsplɪs.ɪt/",
+          "phoneticUS": "/ɪkˈsplɪs.ɪt/",
+          "pos": "adj.",
+          "meaningZh": "明确的，清楚明白的，直截了当的",
+          "mnemonic": "ex-（向外）+ plic（折叠）+ -it → 全部展开摊开来说的 → 明确的，清晰的（反义 implicit）。",
+          "synonyms": [
+            "clear",
+            "unambiguous",
+            "specific",
+            "definite"
+          ],
+          "collocations": [
+            "explicit safety guidance",
+            "explicit instructions",
+            "explicit consent"
+          ]
+        },
+        "vigilant": {
+          "word": "vigilant",
+          "lemma": "vigilant",
+          "forms": [
+            "vigilant"
+          ],
+          "phoneticUK": "/ˈvɪdʒ.əl.ənt/",
+          "phoneticUS": "/ˈvɪdʒ.əl.ənt/",
+          "pos": "adj.",
+          "meaningZh": "警惕的，警觉的，留神的",
+          "mnemonic": "vigil（守夜，清醒）+ -ant → 像守夜人一样保持警醒的 → 警惕的。",
+          "synonyms": [
+            "alert",
+            "watchful",
+            "attentive",
+            "cautious"
+          ],
+          "collocations": [
+            "remain vigilant",
+            "vigilant monitoring",
+            "ever vigilant"
+          ]
+        },
+        "safeguard": {
+          "word": "safeguard",
+          "lemma": "safeguard",
+          "forms": [
+            "safeguard"
+          ],
+          "phoneticUK": "/ˈseɪf.ɡɑːd/",
+          "phoneticUS": "/ˈseɪf.ɡɑːrd/",
+          "pos": "v.",
+          "meaningZh": "保护，维护，捍卫",
+          "mnemonic": "safe（安全）+ guard（守卫）→ 守卫使之安全 → 保护，维护。",
+          "synonyms": [
+            "protect",
+            "preserve",
+            "shield",
+            "defend"
+          ],
+          "collocations": [
+            "safeguard public health",
+            "safeguard interests",
+            "legal safeguards"
+          ]
+        }
+      },
+      "quizzes": [
+        {
+          "id": 1,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "Mummified specimens that appear visually well-preserved can be assumed to be free from hazardous microorganisms.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 6 段（¶6）明确反驳这一观点：“However, the researchers caution that microorganisms can grow without leaving obvious visual traces, potentially making even well-preserved specimens hazardous.”（微生物可能在没有明显肉眼痕迹的情况下滋生，即使看起来保存完好的标本也同样危险）。"
+        },
+        {
+          "id": 2,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "Scientists have conclusively proved that Lord Carnarvon died as a result of inhaling Aspergillus spores inside Tutankhamun's tomb.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 12 段（¶12）指出：“Some have speculated that Lord Carnarvon developed a severe form of aspergillosis... after inhaling Aspergillus spores in Tutankhamun's tomb, although this explanation has not been definitively established.”（这一解释仅属推测，尚未得到确凿证实），与题干中的“conclusively proved”相反。"
+        },
+        {
+          "id": 3,
+          "type": "MULTIPLE CHOICE",
+          "question": "According to the study, why do the health risks of the online trade in mummified remains extend beyond buyers and sellers?",
+          "options": [
+            "Because sellers frequently display mummified heads in crowded public auction houses.",
+            "Because noncompliance with postal rules exposes delivery staff, customs officers, and the wider public during shipping.",
+            "Because online marketplaces deliberately ship chemical preservatives separately from human remains.",
+            "Because conservation scientists from multiple European universities handle the specimens without protective gear."
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 B。原文第 3 段（¶3）明确说明：“the researchers also identified instances of noncompliance with postal regulations. These practices could extend the health risks beyond those directly involved in the trade to delivery workers, customs officials, and other members of the public.”（违反邮政法规的邮寄行为会将健康风险扩散至快递员、海关官员及普通公众）。A、C、D 均与原文不符。"
+        }
+      ]
+    },
     {
       "id": "2026-12-27-ai-riemann-hypothesis-proof",
       "date": "2026-12-27",
