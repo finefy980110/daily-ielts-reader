@@ -1,9 +1,690 @@
 {
   "meta": {
     "maxArticles": 60,
-    "updatedAt": "2026-12-28"
+    "updatedAt": "2026-12-29"
   },
   "articles": [
+    {
+      "id": "2026-12-29-cosmic-light-dark-matter",
+      "date": "2026-12-29",
+      "section": "Science",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm",
+      "author": "The University of Hong Kong",
+      "difficulty": "Band 7.0–7.5",
+      "title": "Strange distortions in cosmic light could unmask dark matter",
+      "standfirst": "Astrophysicists from HKU and Beijing Normal University have developed 3D wave simulations showing how ultralight dark matter could leave detectable signatures in gravitationally lensed images of distant quasars.",
+      "summaryZh": "香港大学与北京师范大学天体物理团队合作，首次利用三维直接计算机模拟预测了超轻“模糊”暗物质波动对引力透镜成像造成的扭曲效应，其结果比传统模型更精准地吻合遥远类星体的观测位置。尽管尚不足以盖棺定论，这项发表于《天体物理学杂志快报》的研究为借助引力透镜检验暗物质本质开辟了全新路径。",
+      "paragraphs": [
+        "Astrophysicists from The University of Hong Kong (HKU), in collaboration with a team led by Beijing Normal University (BNU), have developed a more realistic way to investigate whether dark matter behaves like waves. Their approach explores how ultralight dark matter, also known as \"fuzzy\" dark matter, might distort images of distant cosmic objects.",
+        "For the first time, researchers have used direct simulations of fuzzy dark matter waves in three spatial dimensions to predict the effects of gravitational lensing. The simulations predicted the positions of multiple images of a well-studied quasar more accurately than conventional modeling methods. The findings suggest that detailed observations of gravitational lensing could offer a powerful new way to investigate the true nature of dark matter.",
+        "The research was published in The Astrophysical Journal Letters.",
+        "For nearly a century, the identity of dark matter has remained one of the biggest unanswered questions in physics. Although it is estimated to account for 85% of all matter in the universe, dark matter cannot be seen directly because it neither emits nor absorbs nor reflects light. Instead, scientists infer its presence from the gravitational influence it exerts on visible matter and light.",
+        "Dark matter also has no established place in the Standard Model of particle physics. This widely accepted framework describes fundamental particles and three of the universe's four fundamental forces. It forms the scientific foundation for much of modern technology.",
+        "Over the past decade, mounting astronomical evidence has raised the intriguing possibility that dark matter consists of particles with extraordinarily small masses. If these ultralight particles exist, they could collectively behave like waves, generating complex interference patterns much like those created when ocean waves overlap.",
+        "These patterns could leave detectable signatures in images produced by gravitational lensing. Predicted by Einstein's theory of gravity, this phenomenon occurs when a massive object bends light traveling from a more distant source. Under the right conditions, gravity acts like a cosmic lens, producing multiple distorted images of a single distant galaxy or quasar.",
+        "The research team, which includes Professor Jeremy Lim and Dr. Amruth Alfred from HKU's Department of Physics and The Hong Kong Institute of Astronomy and Astrophysics (HKIAA), investigated how gravitationally lensed images would appear if galaxies contained ultralight dark matter.",
+        "Their study marks the first time researchers have generated such predictions using direct computer simulations that realistically capture the intricate patterns of mass produced by interacting dark matter waves.",
+        "The resulting predictions more closely matched the observed positions of lensed quasar images than the alternative models examined in the study. While the results do not establish that dark matter consists of ultralight particles, they demonstrate how gravitational lensing could be used to put this theory to the test.",
+        "The researchers are now exploring whether fuzzy dark matter could produce other observable signatures, including changes in the brightness of gravitationally lensed images.",
+        "The project originated during research visits by HKU scientists to BNU. During these visits, they worked closely with members of Professor Zong-Hong Zhu's research group, including Dr. Zhengxiang Li and PhD student Jiajun Zhou, the study's lead author.",
+        "\"We were very excited to see what the simulations predicted as we did not know beforehand what observable signatures to expect. Jiajun worked very hard to rapidly get out these remarkable results, and we believe this has opened entirely new avenues for future research on the nature of Dark Matter using lensing.\"",
+        "Multiple research grants and awards supported the visits, helping establish the collaboration. The recent inauguration of HKIAA at HKU is expected to strengthen scientific partnerships with researchers in mainland China and create further opportunities for pioneering astrophysics research."
+      ],
+      "paragraphAnalyses": [
+        {
+          "translationZh": "香港大学（HKU）的天体物理学家与北京师范大学（BNU）牵头的研究团队合作，开发出一种更贴近现实的方法，用以探究暗物质是否呈现波动特性。他们的方法探索了超轻暗物质（又称“模糊”暗物质）如何扭曲遥远宇宙天体的成像。",
+          "grammar": {
+            "sentence": "Astrophysicists from The University of Hong Kong (HKU), in collaboration with a team led by Beijing Normal University (BNU), have developed a more realistic way to investigate whether dark matter behaves like waves.",
+            "breakdown": "主干：Astrophysicists... have developed a more realistic way（天体物理学家开发出一种更逼真的方法）。in collaboration with... 作插入语说明合作方（其中 led by... 为过去分词短语修饰 team）；to investigate whether... 为不定式作后置定语修饰 way，内嵌 whether 引导的宾语从句。"
+          }
+        },
+        {
+          "translationZh": "研究人员首次采用三维空间中模糊暗物质波的直接模拟，来预测引力透镜效应。与传统建模方法相比，该模拟更准确地预测了一颗已被深入研究的类星体多重成像的位置。这些发现表明，对引力透镜进行精细观测有望为探明暗物质的真实本质提供一种强有力的新途径。",
+          "grammar": {
+            "sentence": "For the first time, researchers have used direct simulations of fuzzy dark matter waves in three spatial dimensions to predict the effects of gravitational lensing.",
+            "breakdown": "主干：researchers have used direct simulations... to predict the effects...。句首 For the first time 强调开创性；介词短语 of fuzzy dark matter waves 与 in three spatial dimensions 层层限定 simulations；不定式 to predict... 作目的状语。"
+          }
+        },
+        {
+          "translationZh": "该研究成果已发表在《天体物理学杂志快报》上。",
+          "grammar": null
+        },
+        {
+          "translationZh": "近一个世纪以来，暗物质的真实身份一直是物理学界最大的未解之谜之一。尽管据估计暗物质占宇宙所有物质的 85%，但它既不发光、也不吸光、更不反光，因此无法被直接观测到。相反，科学家通过它对可见物质与光线施加的引力影响来推断其存在。",
+          "grammar": {
+            "sentence": "Although it is estimated to account for 85% of all matter in the universe, dark matter cannot be seen directly because it neither emits nor absorbs nor reflects light.",
+            "breakdown": "主干：dark matter cannot be seen directly（暗物质无法被直接看到）。句首 Although 引导让步状语从句（含学术高频短语 account for 占……比例）；句尾 because 引导原因状语从句，运用三重否定结构 neither... nor... nor... 精准概括其光学不可见性。"
+          }
+        },
+        {
+          "translationZh": "暗物质在粒子物理学的“标准模型”中也尚未占据既定位置。这一广受认可的理论框架描述了基本粒子以及宇宙四种基本作用力中的三种，构成了众多现代科技的科学基石。",
+          "grammar": null
+        },
+        {
+          "translationZh": "过去十年间，不断累积的天文学证据提出了一种耐人寻味的可能性：暗物质或许由质量极其微小的粒子组成。如果这类超轻粒子确实存在，它们在集体层面就会表现得如同波一样，产生复杂的干涉图样——恰似海浪相互交叠时所形成的波纹。",
+          "grammar": {
+            "sentence": "If these ultralight particles exist, they could collectively behave like waves, generating complex interference patterns much like those created when ocean waves overlap.",
+            "breakdown": "主干：they could collectively behave like waves（它们整体上可能表现得像波一样）。If 引导条件状语从句；generating complex interference patterns 为现在分词短语作伴随/结果状语；much like those created... 用类比具象化抽象物理概念，其中 those 指代 patterns，created 为过去分词修饰 those。"
+          }
+        },
+        {
+          "translationZh": "这些波纹图样可能会在引力透镜生成的图像中留下可供探测的印记。这一由爱因斯坦引力理论预言的现象，发生在大质量天体弯曲来自更遥远光源的光线之时。在合适条件下，引力宛如一面宇宙透镜，为单个遥远星系或类星体生成多个扭曲的影像。",
+          "grammar": {
+            "sentence": "Predicted by Einstein's theory of gravity, this phenomenon occurs when a massive object bends light traveling from a more distant source.",
+            "breakdown": "句首 Predicted by Einstein's theory of gravity 为过去分词短语作状语修饰主语 this phenomenon；主干为 this phenomenon occurs；when 引导时间/条件状语从句，其中 traveling from a more distant source 为现在分词短语作后置定语修饰 light。"
+          }
+        },
+        {
+          "translationZh": "包括香港大学物理系及香港天文与天体物理研究所（HKIAA）林仁兴教授和阿姆鲁斯·阿尔弗雷德博士在内的研究团队，探究了如果星系中含有超轻暗物质，经引力透镜成像的画面将会呈现何种形态。",
+          "grammar": {
+            "sentence": "The research team, which includes Professor Jeremy Lim and Dr. Amruth Alfred from HKU's Department of Physics and The Hong Kong Institute of Astronomy and Astrophysics (HKIAA), investigated how gravitationally lensed images would appear if galaxies contained ultralight dark matter.",
+            "breakdown": "主干：The research team... investigated how gravitationally lensed images would appear...。中间 which includes... 为非限制性定语从句交代核心成员；how 引导的宾语从句与 if galaxies contained... 共同构成虚拟语气，表达科学假设推演。"
+          }
+        },
+        {
+          "translationZh": "他们的研究标志着学界首次利用直接计算机模拟生成此类预测，逼真地捕捉到相互作用的暗物质波所产生的错综复杂的质量分布格局。",
+          "grammar": {
+            "sentence": "Their study marks the first time researchers have generated such predictions using direct computer simulations that realistically capture the intricate patterns of mass produced by interacting dark matter waves.",
+            "breakdown": "主干：Their study marks the first time [that] researchers have generated such predictions。using direct computer simulations 作方式状语，后接 that 引导的定语从句修饰 simulations；从句内 produced by interacting dark matter waves 为过去分词短语作后置定语修饰 patterns of mass。"
+          }
+        },
+        {
+          "translationZh": "由此得出的预测结果，比研究中考察的其他备选模型更紧密地吻合了引力透镜类星体图像的实际观测位置。尽管这些结果尚未证实暗物质确实由超轻粒子构成，但它们展示了如何借助引力透镜对这一理论展开检验。",
+          "grammar": {
+            "sentence": "While the results do not establish that dark matter consists of ultralight particles, they demonstrate how gravitational lensing could be used to put this theory to the test.",
+            "breakdown": "句首 While 引导让步状语从句（虽然结果尚未证实……），体现科研结论的审慎边界；主句主干为 they demonstrate how...，其中 put this theory to the test 是地道学术表达，意为“对这一理论进行检验”。"
+          }
+        },
+        {
+          "translationZh": "研究人员目前正在探索模糊暗物质是否还能产生其他可观测特征，包括引力透镜成像的亮度变化。",
+          "grammar": null
+        },
+        {
+          "translationZh": "该项目起源于香港大学科学家对北京师范大学的学术访问。访问期间，他们与朱宗宏教授课题组成员密切合作，包括李正翔博士以及论文第一作者、博士生周佳骏。",
+          "grammar": null
+        },
+        {
+          "translationZh": "“我们看到模拟预测出的结果时非常兴奋，因为事先并不知道会观察到怎样的可探测特征。佳骏非常努力地迅速产出了这些卓越成果，我们相信这为未来利用引力透镜研究暗物质本质开辟了全新的道路。”",
+          "grammar": null
+        },
+        {
+          "translationZh": "多项科研基金与奖项为这些互访提供了支持，促成了双方的合作。香港大学近期成立的香港天文与天体物理研究所（HKIAA）有望进一步加强与中国内地研究者的科学伙伴关系，并为前沿天体物理学研究创造更多机遇。",
+          "grammar": null
+        }
+      ],
+      "vocabulary": {
+        "collaboration": {
+          "word": "collaboration",
+          "lemma": "collaboration",
+          "forms": [
+            "collaboration"
+          ],
+          "phoneticUK": "/kəˌlæb.əˈreɪ.ʃən/",
+          "phoneticUS": "/kəˌlæb.əˈreɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "合作，协作，共同研究",
+          "mnemonic": "col-（共同）+ labor（劳动）+ -ation → 共同付出努力 → 合作，协作。",
+          "synonyms": [
+            "cooperation",
+            "partnership",
+            "alliance",
+            "joint effort"
+          ],
+          "collocations": [
+            "in collaboration with",
+            "establish the collaboration",
+            "scientific collaboration"
+          ]
+        },
+        "distort": {
+          "word": "distort",
+          "lemma": "distort",
+          "forms": [
+            "distort",
+            "distorted"
+          ],
+          "phoneticUK": "/dɪˈstɔːt/",
+          "phoneticUS": "/dɪˈstɔːrt/",
+          "pos": "v.",
+          "meaningZh": "扭曲，使变形，曲解",
+          "mnemonic": "dis-（分开，偏离）+ tort（扭转，同 torture）→ 扭偏、拧变形 → 扭曲。",
+          "synonyms": [
+            "warp",
+            "twist",
+            "deform",
+            "misrepresent"
+          ],
+          "collocations": [
+            "distort images",
+            "distorted view",
+            "distort the truth"
+          ]
+        },
+        "simulations": {
+          "word": "simulations",
+          "lemma": "simulation",
+          "forms": [
+            "simulations"
+          ],
+          "phoneticUK": "/ˌsɪm.jəˈleɪ.ʃən/",
+          "phoneticUS": "/ˌsɪm.jəˈleɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "模拟，仿真",
+          "mnemonic": "simul（相似，同 similar）+ -ation → 造出高度相似的场景进行推演 → 模拟。",
+          "synonyms": [
+            "modeling",
+            "emulation",
+            "replication",
+            "imitation"
+          ],
+          "collocations": [
+            "direct computer simulations",
+            "run a simulation",
+            "3D simulations"
+          ]
+        },
+        "conventional": {
+          "word": "conventional",
+          "lemma": "conventional",
+          "forms": [
+            "conventional"
+          ],
+          "phoneticUK": "/kənˈven.ʃən.əl/",
+          "phoneticUS": "/kənˈven.ʃən.əl/",
+          "pos": "adj.",
+          "meaningZh": "传统的，常规的，惯例的",
+          "mnemonic": "convention（惯例，传统）+ -al → 遵循既有惯例的 → 传统的，常规的。",
+          "synonyms": [
+            "traditional",
+            "standard",
+            "orthodox",
+            "customary"
+          ],
+          "collocations": [
+            "conventional modeling methods",
+            "conventional wisdom",
+            "conventional approach"
+          ]
+        },
+        "emits": {
+          "word": "emits",
+          "lemma": "emit",
+          "forms": [
+            "emits"
+          ],
+          "phoneticUK": "/iˈmɪt/",
+          "phoneticUS": "/iˈmɪt/",
+          "pos": "v.",
+          "meaningZh": "发出（光、热、声音等），排放",
+          "mnemonic": "e-（向外）+ mit（送出，同 transmit）→ 向外送出光线或气体 → 发出，排放。",
+          "synonyms": [
+            "radiate",
+            "release",
+            "discharge",
+            "give off"
+          ],
+          "collocations": [
+            "emit light",
+            "emit greenhouse gases",
+            "emit radiation"
+          ]
+        },
+        "infer": {
+          "word": "infer",
+          "lemma": "infer",
+          "forms": [
+            "infer"
+          ],
+          "phoneticUK": "/ɪnˈfɜːr/",
+          "phoneticUS": "/ɪnˈfɝː/",
+          "pos": "v.",
+          "meaningZh": "推断，推论，间接得出",
+          "mnemonic": "in-（向内）+ fer（带来，同 transfer）→ 把线索收拢带入心中得出结论 → 推断。",
+          "synonyms": [
+            "deduce",
+            "conclude",
+            "extrapolate",
+            "surmise"
+          ],
+          "collocations": [
+            "infer its presence from",
+            "infer from data",
+            "logically infer"
+          ]
+        },
+        "exerts": {
+          "word": "exerts",
+          "lemma": "exert",
+          "forms": [
+            "exerts"
+          ],
+          "phoneticUK": "/ɪɡˈzɜːt/",
+          "phoneticUS": "/ɪɡˈzɝːt/",
+          "pos": "v.",
+          "meaningZh": "施加（影响、压力、引力等），运用",
+          "mnemonic": "ex-（向外）+ ert（推动，连接）→ 把力量向外施展出来 → 施加，运用。",
+          "synonyms": [
+            "apply",
+            "exercise",
+            "wield",
+            "impose"
+          ],
+          "collocations": [
+            "exert gravitational influence",
+            "exert pressure on",
+            "exert control"
+          ]
+        },
+        "framework": {
+          "word": "framework",
+          "lemma": "framework",
+          "forms": [
+            "framework"
+          ],
+          "phoneticUK": "/ˈfreɪm.wɜːk/",
+          "phoneticUS": "/ˈfreɪm.wɝːk/",
+          "pos": "n.",
+          "meaningZh": "理论框架，体系，结构",
+          "mnemonic": "frame（框架）+ work（构建物）→ 支撑整个学科或制度的骨架 → 体系，框架。",
+          "synonyms": [
+            "structure",
+            "system",
+            "model",
+            "paradigm"
+          ],
+          "collocations": [
+            "widely accepted framework",
+            "theoretical framework",
+            "regulatory framework"
+          ]
+        },
+        "fundamental": {
+          "word": "fundamental",
+          "lemma": "fundamental",
+          "forms": [
+            "fundamental"
+          ],
+          "phoneticUK": "/ˌfʌn.dəˈmen.təl/",
+          "phoneticUS": "/ˌfʌn.dəˈmen.t̬əl/",
+          "pos": "adj.",
+          "meaningZh": "基本的，根本的，核心的",
+          "mnemonic": "fund（基础，底部，同 foundation）+ -mental → 处于最底层的根基 → 根本的，基本的。",
+          "synonyms": [
+            "basic",
+            "essential",
+            "foundational",
+            "core"
+          ],
+          "collocations": [
+            "fundamental particles",
+            "fundamental forces",
+            "fundamental shift"
+          ]
+        },
+        "mounting": {
+          "word": "mounting",
+          "lemma": "mounting",
+          "forms": [
+            "mounting"
+          ],
+          "phoneticUK": "/ˈmaʊn.tɪŋ/",
+          "phoneticUS": "/ˈmaʊn.t̬ɪŋ/",
+          "pos": "adj.",
+          "meaningZh": "不断增加的，日益增长的",
+          "mnemonic": "mount（山，上升）+ -ing → 像山一样越堆越高的 → 日益增长的。",
+          "synonyms": [
+            "growing",
+            "escalating",
+            "accumulating",
+            "rising"
+          ],
+          "collocations": [
+            "mounting astronomical evidence",
+            "mounting pressure",
+            "mounting concern"
+          ]
+        },
+        "intriguing": {
+          "word": "intriguing",
+          "lemma": "intriguing",
+          "forms": [
+            "intriguing"
+          ],
+          "phoneticUK": "/ɪnˈtriː.ɡɪŋ/",
+          "phoneticUS": "/ɪnˈtriː.ɡɪŋ/",
+          "pos": "adj.",
+          "meaningZh": "耐人寻味的，引人入胜的，激起好奇心的",
+          "mnemonic": "intrigue（引起浓厚兴趣）+ -ing → 让人忍不住想深入探究的。",
+          "synonyms": [
+            "fascinating",
+            "compelling",
+            "captivating",
+            "thought-provoking"
+          ],
+          "collocations": [
+            "intriguing possibility",
+            "intriguing question",
+            "deeply intriguing"
+          ]
+        },
+        "collectively": {
+          "word": "collectively",
+          "lemma": "collectively",
+          "forms": [
+            "collectively"
+          ],
+          "phoneticUK": "/kəˈlek.tɪv.li/",
+          "phoneticUS": "/kəˈlek.tɪv.li/",
+          "pos": "adv.",
+          "meaningZh": "集体地，共同地，整体上",
+          "mnemonic": "col-（共同）+ lect（收集）+ -ive + -ly → 汇聚成整体地 → 集体地，整体上。",
+          "synonyms": [
+            "jointly",
+            "together",
+            "as a whole",
+            "in unison"
+          ],
+          "collocations": [
+            "collectively behave like",
+            "act collectively",
+            "collectively known as"
+          ]
+        },
+        "interference": {
+          "word": "interference",
+          "lemma": "interference",
+          "forms": [
+            "interference"
+          ],
+          "phoneticUK": "/ˌɪn.təˈfɪə.rəns/",
+          "phoneticUS": "/ˌɪn.t̬ɚˈfɪr.əns/",
+          "pos": "n.",
+          "meaningZh": "干涉（物理学）；干扰，介入",
+          "mnemonic": "inter-（在……之间）+ fer（撞击，带来）+ -ence → 两列波在中间相互叠加撞击 → 干涉，干扰。",
+          "synonyms": [
+            "interaction",
+            "disruption",
+            "intervention",
+            "obstruction"
+          ],
+          "collocations": [
+            "interference patterns",
+            "wave interference",
+            "signal interference"
+          ]
+        },
+        "overlap": {
+          "word": "overlap",
+          "lemma": "overlap",
+          "forms": [
+            "overlap"
+          ],
+          "phoneticUK": "/ˌəʊ.vəˈlæp/",
+          "phoneticUS": "/ˌoʊ.vɚˈlæp/",
+          "pos": "v.",
+          "meaningZh": "重叠，交叠，部分重合",
+          "mnemonic": "over-（在上面）+ lap（折叠，搭接）→ 一层搭在另一层上面 → 重叠，交叠。",
+          "synonyms": [
+            "intersect",
+            "coincide",
+            "superimpose",
+            "converge"
+          ],
+          "collocations": [
+            "ocean waves overlap",
+            "overlapping interests",
+            "overlap significantly"
+          ]
+        },
+        "detectable": {
+          "word": "detectable",
+          "lemma": "detectable",
+          "forms": [
+            "detectable"
+          ],
+          "phoneticUK": "/dɪˈtek.tə.bəl/",
+          "phoneticUS": "/dɪˈtek.tə.bəl/",
+          "pos": "adj.",
+          "meaningZh": "可探测的，可察觉的",
+          "mnemonic": "de-（去掉）+ tect（遮盖物）+ -able → 能揭开遮盖被发现的 → 可探测的。",
+          "synonyms": [
+            "observable",
+            "discernible",
+            "perceptible",
+            "measurable"
+          ],
+          "collocations": [
+            "detectable signatures",
+            "barely detectable",
+            "detectable levels"
+          ]
+        },
+        "phenomenon": {
+          "word": "phenomenon",
+          "lemma": "phenomenon",
+          "forms": [
+            "phenomenon"
+          ],
+          "phoneticUK": "/fəˈnɒm.ɪ.nən/",
+          "phoneticUS": "/fəˈnɑː.mə.nɑːn/",
+          "pos": "n.",
+          "meaningZh": "现象，奇观",
+          "mnemonic": "phen（显现，同 phantom）+ -omenon → 显现出来可供观察的事物 → 现象（复数 phenomena）。",
+          "synonyms": [
+            "occurrence",
+            "event",
+            "manifestation",
+            "effect"
+          ],
+          "collocations": [
+            "natural phenomenon",
+            "cosmic phenomenon",
+            "widespread phenomenon"
+          ]
+        },
+        "intricate": {
+          "word": "intricate",
+          "lemma": "intricate",
+          "forms": [
+            "intricate"
+          ],
+          "phoneticUK": "/ˈɪn.trɪ.kət/",
+          "phoneticUS": "/ˈɪn.trə.kət/",
+          "pos": "adj.",
+          "meaningZh": "错综复杂的，精细的",
+          "mnemonic": "in-（进入）+ tric（纠缠，诡计，同 trick）+ -ate → 丝缕交织缠绕在一起的 → 错综复杂的。",
+          "synonyms": [
+            "complex",
+            "elaborate",
+            "complicated",
+            "sophisticated"
+          ],
+          "collocations": [
+            "intricate patterns",
+            "intricate details",
+            "intricate network"
+          ]
+        },
+        "alternative": {
+          "word": "alternative",
+          "lemma": "alternative",
+          "forms": [
+            "alternative"
+          ],
+          "phoneticUK": "/ɒlˈtɜː.nə.tɪv/",
+          "phoneticUS": "/ɑːlˈtɝː.nə.t̬ɪv/",
+          "pos": "adj.",
+          "meaningZh": "可供替代的，另一种的，备选的",
+          "mnemonic": "alter（另一个，改变）+ -native → 可以换选的另一个方案 → 替代的，备选的。",
+          "synonyms": [
+            "competing",
+            "substitute",
+            "other",
+            "different"
+          ],
+          "collocations": [
+            "alternative models",
+            "alternative explanation",
+            "alternative energy"
+          ]
+        },
+        "observable": {
+          "word": "observable",
+          "lemma": "observable",
+          "forms": [
+            "observable"
+          ],
+          "phoneticUK": "/əbˈzɜː.və.bəl/",
+          "phoneticUS": "/əbˈzɝː.və.bəl/",
+          "pos": "adj.",
+          "meaningZh": "可观测的，看得见的，明显的",
+          "mnemonic": "observe（观察，观测）+ -able → 能够被仪器或肉眼观测到的。",
+          "synonyms": [
+            "visible",
+            "detectable",
+            "perceptible",
+            "noticeable"
+          ],
+          "collocations": [
+            "observable signatures",
+            "observable universe",
+            "directly observable"
+          ]
+        },
+        "originated": {
+          "word": "originated",
+          "lemma": "originate",
+          "forms": [
+            "originated"
+          ],
+          "phoneticUK": "/əˈrɪdʒ.ɪ.neɪt/",
+          "phoneticUS": "/əˈrɪdʒ.ə.neɪt/",
+          "pos": "v.",
+          "meaningZh": "起源于，发源于，始于",
+          "mnemonic": "origin（起源，起点）+ -ate（动词后缀）→ 从某处发端 → 起源于。",
+          "synonyms": [
+            "stem from",
+            "arise",
+            "begin",
+            "emerge"
+          ],
+          "collocations": [
+            "originate during",
+            "originate from",
+            "originate in"
+          ]
+        },
+        "avenues": {
+          "word": "avenues",
+          "lemma": "avenue",
+          "forms": [
+            "avenues"
+          ],
+          "phoneticUK": "/ˈæv.ə.njuː/",
+          "phoneticUS": "/ˈæv.ə.nuː/",
+          "pos": "n.",
+          "meaningZh": "途径，渠道，研究方向（原义：林荫大道）",
+          "mnemonic": "a-（向）+ ven（来，同 venture）+ -ue → 通向目标的大道 → 途径，新方向。",
+          "synonyms": [
+            "pathways",
+            "channels",
+            "routes",
+            "directions"
+          ],
+          "collocations": [
+            "open new avenues for",
+            "explore every avenue",
+            "promising avenue"
+          ]
+        },
+        "inauguration": {
+          "word": "inauguration",
+          "lemma": "inauguration",
+          "forms": [
+            "inauguration"
+          ],
+          "phoneticUK": "/ɪˌnɔː.ɡjəˈreɪ.ʃən/",
+          "phoneticUS": "/ɪˌnɑː.ɡjəˈreɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "正式成立，揭幕，就职典礼",
+          "mnemonic": "in-（进入）+ augur（古罗马占卜官）+ -ation → 占卜吉日开启新篇章 → 成立，揭幕。",
+          "synonyms": [
+            "launch",
+            "establishment",
+            "opening",
+            "dedication"
+          ],
+          "collocations": [
+            "recent inauguration of",
+            "official inauguration",
+            "inauguration ceremony"
+          ]
+        },
+        "pioneering": {
+          "word": "pioneering",
+          "lemma": "pioneering",
+          "forms": [
+            "pioneering"
+          ],
+          "phoneticUK": "/ˌpaɪəˈnɪə.rɪŋ/",
+          "phoneticUS": "/ˌpaɪəˈnɪr.ɪŋ/",
+          "pos": "adj.",
+          "meaningZh": "开创性的，先驱性的，前沿的",
+          "mnemonic": "pioneer（先驱，开拓者）+ -ing → 走在前人未至之境的 → 开创性的。",
+          "synonyms": [
+            "groundbreaking",
+            "innovative",
+            "trailblazing",
+            "cutting-edge"
+          ],
+          "collocations": [
+            "pioneering astrophysics research",
+            "pioneering work",
+            "pioneering study"
+          ]
+        }
+      },
+      "quizzes": [
+        {
+          "id": 1,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "The Standard Model of particle physics currently provides a widely accepted explanation for the properties of dark matter.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 5 段（¶5）明确指出：“Dark matter also has no established place in the Standard Model of particle physics.”（暗物质在粒子物理学标准模型中并没有既定位置），与题干说法相反。"
+        },
+        {
+          "id": 2,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "The HKU and BNU simulations have conclusively proved that dark matter is composed of ultralight wave-like particles.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 10 段（¶10）明确限定了结论边界：“While the results do not establish that dark matter consists of ultralight particles, they demonstrate how gravitational lensing could be used to put this theory to the test.”（结果并未证实暗物质由超轻粒子组成，只是展示了如何用引力透镜检验该理论），与题干中的“conclusively proved”矛盾。"
+        },
+        {
+          "id": 3,
+          "type": "MULTIPLE CHOICE",
+          "question": "What distinguishes the HKU–BNU team's study from previous research on fuzzy dark matter?",
+          "options": [
+            "It directly detected dark matter particles by measuring the light they reflect in laboratory experiments.",
+            "It was the first to use direct 3D computer simulations of interacting dark matter waves to predict gravitational lensing effects.",
+            "It replaced Einstein's theory of gravity with a new cosmological model that eliminates gravitational lensing.",
+            "It relied solely on brightness fluctuations of distant galaxies rather than the positions of lensed quasar images."
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 B。原文第 2 段和第 9 段（¶2, ¶9）明确指出，这是学界首次利用三维直接计算机模拟（direct simulations of fuzzy dark matter waves in three spatial dimensions）来捕捉相互作用的暗物质波形成的复杂质量分布并预测引力透镜效应。A 项与第 4 段暗物质不反光矛盾；C 项与第 7 段相悖；D 项把“未来探索方向（亮度变化，¶11）”与“本研究已做的内容（类星体图像位置，¶2, ¶10）”混淆。"
+        }
+      ]
+    },
     {
       "id": "2026-12-28-mummys-curse-biohazards",
       "date": "2026-12-28",
