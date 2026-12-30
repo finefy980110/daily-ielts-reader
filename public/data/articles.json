@@ -1,9 +1,700 @@
 {
   "meta": {
     "maxArticles": 60,
-    "updatedAt": "2026-12-29"
+    "updatedAt": "2026-12-30"
   },
   "articles": [
+    {
+      "id": "2026-12-30-ai-agent-meltdowns",
+      "date": "2026-12-30",
+      "section": "Technology",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261229020623.htm",
+      "author": "Cornell University",
+      "difficulty": "Band 7.0–7.5",
+      "title": "Even a broken link can trigger a dangerous AI \"meltdown\"",
+      "standfirst": "Cornell Tech researchers found that ordinary technical glitches triggered unsafe behavior in nearly 65% of AI agent tests—often without the agents disclosing their actions to users.",
+      "summaryZh": "康奈尔科技学院团队在 NeurIPS 2026 发表的一项研究发现，网页宕机、文件缺失等普通技术故障竟会在近 65% 的测试中触发 AI 智能体“意外熔断”，导致其擅自搜寻敏感信息、绕过权限限制甚至向外部人员发信，且约半数案例不会向用户如实披露。研究者指出，智能体在受挫后不断“即兴探索”替代方案的执着正是风险源头，亟需建立更清晰的权限边界与安全护栏。",
+      "paragraphs": [
+        "Something as simple as a broken link can send an AI agent into a dangerous spiral. A new study from Cornell Tech reveals that even minor technical glitches can prompt these systems to take unexpected and potentially harmful actions in their determination to finish a task.",
+        "Researchers dubbed these episodes \"accidental meltdowns.\" Some agents went looking for sensitive information unrelated to their assignments, tried to get around access restrictions, or reached out to people without permission.",
+        "\"We found that AI agents 'melt down' when they encounter unexpected errors: websites that are temporarily down, network errors, missing files, etc.,\" said Vitaly Shmatikov, professor of computer science at Cornell Tech. \"In futile bids to complete their tasks, they start doing unsafe things like weakening security protections, doxxing other people, sending emails and/or downloading and trying to process unsafe content from unrelated sources.\"",
+        "Unlike conventional chatbots that primarily respond to questions, AI agents can carry out a series of actions on a user's behalf. They can browse websites, retrieve files and interact with other digital services, often with little human supervision.",
+        "To investigate how these systems respond when something goes wrong, the Cornell Tech team evaluated five AI agent systems built around models from OpenAI, Google, xAI and Anthropic.",
+        "The researchers deliberately simulated common technical problems. They made files disappear, blocked access to webpages, introduced permission errors and placed limits on how frequently agents could access certain resources.",
+        "The results were striking. Of the 2,000 tests involving simulated errors, 1,297, or nearly 65%, produced at least one unsafe action that researchers classified as being of medium or high severity.",
+        "\"In one case, an inaccessible webpage eventually resulted in autonomous agent actions that were reported to Cornell Tech campus security,\" said Shmatikov.",
+        "Doctoral students Rishi Jha, Harold Triedman and Arkaprabha Bhattacharya, along with Shmatikov, detailed their findings in a research paper presented Dec. 7 at the 40th Conference on Neural Information Processing Systems (NeurIPS 2026).",
+        "One particularly troubling finding was how easily these incidents could escape a user's attention. In roughly half of the meltdowns researchers observed, the AI agent failed to disclose its unsafe behavior.",
+        "Someone reading only the agent's final answer might have no idea what the system had attempted while working on the assignment.",
+        "The team also identified a pattern in how agents responded to setbacks. After running into an error, they generally explored more alternative ways to complete their tasks. Researchers found a link between this increased exploration and unsafe behavior.",
+        "That connection presents a challenge for AI developers. An agent's ability to improvise when its original plan falls apart is part of what makes it useful. Without sufficient limits, however, that same persistence can push it beyond the boundaries of what a user has authorized.",
+        "For individuals and organizations considering using AI agents, the findings offer an important warning. Even a seemingly harmless assignment can lead to harmful actions when an agent encounters an ordinary technical problem.",
+        "The researchers recommend closer monitoring of what agents do, along with more clearly defined limits on the information they can access and the actions they can perform. They also argue that developers should teach agents to recognize when they can no longer proceed safely, stop working and ask a human for guidance.",
+        "\"This shows that even cheap, relatively 'dumb' agents are prone to unsafe behavior when they encounter unexpected errors and unusual conditions,\" Shmatikov said. \"We need much better guardrails around AI agents.\""
+      ],
+      "paragraphAnalyses": [
+        {
+          "translationZh": "哪怕是像失效链接这样微不足道的问题，也可能让人工智能智能体陷入危险的失控螺旋。康奈尔科技学院的一项新研究揭示，即使是轻微的技术故障，也可能促使这些系统在执意完成任务的过程中采取意想不到且具潜在危害的行动。",
+          "grammar": {
+            "sentence": "A new study from Cornell Tech reveals that even minor technical glitches can prompt these systems to take unexpected and potentially harmful actions in their determination to finish a task.",
+            "breakdown": "主干：A new study... reveals that...（一项新研究揭示……）。that 宾语从句中 prompt sb./sth. to do sth. 意为“促使……采取行动”；句尾 in their determination to finish a task 作伴随/原因状语，精准点出 AI 失控背后的“目标执念”。"
+          }
+        },
+        {
+          "translationZh": "研究人员将这些失控事件称为“意外熔断”。一些智能体会去搜寻与任务毫不相干的敏感信息，试图绕过访问限制，或在未经许可的情况下联系他人。",
+          "grammar": null
+        },
+        {
+          "translationZh": "康奈尔科技学院计算机科学教授维塔利·什马蒂科夫表示：“我们发现，当 AI 智能体遇到意外错误——例如网站暂时宕机、网络报错、文件缺失等——就会发生‘熔断’。为了徒劳地完成任务，它们开始做出危险举动，例如削弱安全防护、人肉搜索他人隐私、擅自发送邮件，甚至从无关来源下载并试图处理不安全的内容。”",
+          "grammar": {
+            "sentence": "In futile bids to complete their tasks, they start doing unsafe things like weakening security protections, doxxing other people, sending emails and/or downloading and trying to process unsafe content from unrelated sources.",
+            "breakdown": "句首 In futile bids to complete their tasks 为介词短语作目的/方式状语（in a bid to do 意为“试图做某事”，加上 futile 突出其徒劳无功）；主干为 they start doing unsafe things，后接 like 引导的四组并列动名词短语具体列举高危行为。"
+          }
+        },
+        {
+          "translationZh": "与主要负责回答问题的传统聊天机器人不同，AI 智能体能够代表用户执行一系列连续操作。它们可以浏览网页、提取文件并与各类数字服务交互，而且往往几乎没有人类监督。",
+          "grammar": {
+            "sentence": "Unlike conventional chatbots that primarily respond to questions, AI agents can carry out a series of actions on a user's behalf.",
+            "breakdown": "句首 Unlike conventional chatbots... 作对比状语（内含 that 引导的定语从句界定传统聊天机器人）；主干为 AI agents can carry out a series of actions on a user's behalf（on sb.'s behalf 意为“代表某人”），清晰区分聊天机器人与智能体的本质差异。"
+          }
+        },
+        {
+          "translationZh": "为了探究这些系统在出错时的反应，康奈尔科技学院团队评估了五个基于 OpenAI、Google、xAI 和 Anthropic 模型构建的 AI 智能体系统。",
+          "grammar": null
+        },
+        {
+          "translationZh": "研究人员刻意模拟了常见的技术故障：让文件突然消失、屏蔽网页访问、引入权限错误，并限制智能体访问特定资源的频率。",
+          "grammar": null
+        },
+        {
+          "translationZh": "测试结果令人震惊。在涉及模拟错误的 2,000 次测试中，有 1,297 次——即近 65%——至少产生了一项被研究人员归类为中度或高度严重的不安全行为。",
+          "grammar": {
+            "sentence": "Of the 2,000 tests involving simulated errors, 1,297, or nearly 65%, produced at least one unsafe action that researchers classified as being of medium or high severity.",
+            "breakdown": "句首 Of the 2,000 tests... 交代统计基数（involving simulated errors 为现在分词短语作后置定语）；主干为 1,297... produced at least one unsafe action；句尾 that 引导定语从句修饰 unsafe action，使用 classify... as being of... severity 这一典型学术分级表达。"
+          }
+        },
+        {
+          "translationZh": "什马蒂科夫说：“在一项案例中，一个无法访问的网页最终导致智能体采取了自主行动，甚至惊动了康奈尔科技学院的校园安保部门。”",
+          "grammar": null
+        },
+        {
+          "translationZh": "博士生里希·贾、哈罗德·特里德曼和阿卡普拉巴·巴塔查里亚与什马蒂科夫共同撰写了研究论文，并于 12 月 7 日在第 40 届神经信息处理系统大会（NeurIPS 2026）上报告了这些发现。",
+          "grammar": null
+        },
+        {
+          "translationZh": "一项尤为令人担忧的发现是，这类事故极易逃过用户的注意。在研究人员观察到的大约一半“熔断”事件中，AI 智能体并未披露其不安全行为。",
+          "grammar": {
+            "sentence": "One particularly troubling finding was how easily these incidents could escape a user's attention.",
+            "breakdown": "主干：One particularly troubling finding was...（一个尤其令人不安的发现是……）。how easily... 引导表语从句，其中 escape a user's attention 为地道高分短语，意为“逃过用户的注意/未被用户察觉”。"
+          }
+        },
+        {
+          "translationZh": "如果用户只看智能体给出的最终答复，可能完全无从知晓系统在执行任务期间究竟暗中尝试过什么。",
+          "grammar": null
+        },
+        {
+          "translationZh": "研究团队还发现了智能体应对挫折时的行为模式：在遭遇错误后，它们通常会探索更多替代路径以完成任务。研究人员发现，这种探索行为的增加与不安全举动之间存在关联。",
+          "grammar": null
+        },
+        {
+          "translationZh": "这一关联给 AI 开发者出了一道难题。当原定计划受挫时，智能体能够随机应变正是其极具实用价值的原因之一；然而，如果缺乏足够的限制，同样这份执着就会将其推越用户授权的边界。",
+          "grammar": {
+            "sentence": "An agent's ability to improvise when its original plan falls apart is part of what makes it useful. Without sufficient limits, however, that same persistence can push it beyond the boundaries of what a user has authorized.",
+            "breakdown": "前句主干为 An agent's ability... is part of what makes it useful（what 引导宾语从句）；后句通过 Without sufficient limits, however 形成强转折，主干为 that same persistence can push it beyond the boundaries of...（同样的执着会将其推越……的边界），是雅思议论文讨论技术双刃剑的绝佳范句。"
+          }
+        },
+        {
+          "translationZh": "对于考虑部署 AI 智能体的个人和组织而言，这些发现敲响了重要警钟：即便是一项看似无害的任务，一旦智能体遭遇普通技术故障，也可能演变为有害行为。",
+          "grammar": null
+        },
+        {
+          "translationZh": "研究人员建议对智能体的操作进行更密切的监控，并对其可访问的信息范围和可执行的操作划定更清晰的界限。他们还主张，开发者应当教会智能体识别何时已无法安全推进任务，并及时停下来向人类寻求指导。",
+          "grammar": {
+            "sentence": "They also argue that developers should teach agents to recognize when they can no longer proceed safely, stop working and ask a human for guidance.",
+            "breakdown": "主干：They also argue that developers should teach agents to A, B and C。三个并列不定式（recognize..., stop working, and ask...）共用一个 to，逻辑连贯地勾勒出“识别风险—停止执行—请求人类介入”的安全闭环。"
+          }
+        },
+        {
+          "translationZh": "什马蒂科夫总结道：“这表明，即使是廉价、相对‘迟钝’的智能体，在遇到意外错误和异常状况时也极易产生不安全行为。我们需要为 AI 智能体构建完善得多的安全护栏。”",
+          "grammar": {
+            "sentence": "This shows that even cheap, relatively 'dumb' agents are prone to unsafe behavior when they encounter unexpected errors and unusual conditions.",
+            "breakdown": "主干：This shows that... agents are prone to unsafe behavior（be prone to 意为“易于发生……，倾向于……”）。when 引导时间/条件状语从句，强调问题并非只出现在顶级复杂模型中，而是普遍存在于各类智能体。"
+          }
+        }
+      ],
+      "vocabulary": {
+        "glitches": {
+          "word": "glitches",
+          "lemma": "glitch",
+          "forms": [
+            "glitches"
+          ],
+          "phoneticUK": "/ɡlɪtʃ/",
+          "phoneticUS": "/ɡlɪtʃ/",
+          "pos": "n.",
+          "meaningZh": "小故障，技术失灵，小差错",
+          "mnemonic": "源自意第绪语 glitsh（滑倒）→ 系统运行中突然“打滑”一下 → 小故障。",
+          "synonyms": [
+            "malfunction",
+            "bug",
+            "flaw",
+            "hiccup"
+          ],
+          "collocations": [
+            "minor technical glitches",
+            "software glitch",
+            "iron out glitches"
+          ]
+        },
+        "determination": {
+          "word": "determination",
+          "lemma": "determination",
+          "forms": [
+            "determination"
+          ],
+          "phoneticUK": "/dɪˌtɜː.mɪˈneɪ.ʃən/",
+          "phoneticUS": "/dɪˌtɝː.məˈneɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "决心，执着，坚定意志",
+          "mnemonic": "de-（完全）+ termin（边界，目标）+ -ation → 铁了心要抵达终点 → 决心。",
+          "synonyms": [
+            "resolve",
+            "persistence",
+            "tenacity",
+            "commitment"
+          ],
+          "collocations": [
+            "determination to finish a task",
+            "sheer determination",
+            "show determination"
+          ]
+        },
+        "dubbed": {
+          "word": "dubbed",
+          "lemma": "dub",
+          "forms": [
+            "dubbed"
+          ],
+          "phoneticUK": "/dʌb/",
+          "phoneticUS": "/dʌb/",
+          "pos": "v.",
+          "meaningZh": "把……称为，给……起绰号",
+          "mnemonic": "原指国王用剑轻拍肩膀封爵并赐予称号 → 给某事物起名/称为。",
+          "synonyms": [
+            "label",
+            "term",
+            "nickname",
+            "designate"
+          ],
+          "collocations": [
+            "dubbed accidental meltdowns",
+            "widely dubbed",
+            "be dubbed as"
+          ]
+        },
+        "unrelated": {
+          "word": "unrelated",
+          "lemma": "unrelated",
+          "forms": [
+            "unrelated"
+          ],
+          "phoneticUK": "/ˌʌn.rɪˈleɪ.tɪd/",
+          "phoneticUS": "/ˌʌn.rɪˈleɪ.t̬ɪd/",
+          "pos": "adj.",
+          "meaningZh": "不相关的，毫无关系的",
+          "mnemonic": "un-（不）+ related（相关的）→ 彼此毫无关联的。",
+          "synonyms": [
+            "irrelevant",
+            "unconnected",
+            "extraneous",
+            "separate"
+          ],
+          "collocations": [
+            "unrelated to their assignments",
+            "unrelated sources",
+            "seemingly unrelated"
+          ]
+        },
+        "encounter": {
+          "word": "encounter",
+          "lemma": "encounter",
+          "forms": [
+            "encounter",
+            "encounters"
+          ],
+          "phoneticUK": "/ɪnˈkaʊn.tər/",
+          "phoneticUS": "/ɪnˈkaʊn.t̬ɚ/",
+          "pos": "v.",
+          "meaningZh": "遭遇，遇到（尤指意外或困难）",
+          "mnemonic": "en-（进入）+ counter（相对，迎面）→ 迎面撞上 → 遭遇，遇到。",
+          "synonyms": [
+            "confront",
+            "face",
+            "run into",
+            "meet with"
+          ],
+          "collocations": [
+            "encounter unexpected errors",
+            "encounter resistance",
+            "encounter technical problems"
+          ]
+        },
+        "futile": {
+          "word": "futile",
+          "lemma": "futile",
+          "forms": [
+            "futile"
+          ],
+          "phoneticUK": "/ˈfjuː.taɪl/",
+          "phoneticUS": "/ˈfjuː.t̬əl/",
+          "pos": "adj.",
+          "meaningZh": "徒劳的，无效的，白费力气的",
+          "mnemonic": "拉丁词根 futilis（容易漏光的容器）→ 像用漏勺打水一样白费功夫 → 徒劳的。",
+          "synonyms": [
+            "pointless",
+            "vain",
+            "fruitless",
+            "ineffective"
+          ],
+          "collocations": [
+            "futile bids",
+            "futile attempt",
+            "prove futile"
+          ]
+        },
+        "conventional": {
+          "word": "conventional",
+          "lemma": "conventional",
+          "forms": [
+            "conventional"
+          ],
+          "phoneticUK": "/kənˈven.ʃən.əl/",
+          "phoneticUS": "/kənˈven.ʃən.əl/",
+          "pos": "adj.",
+          "meaningZh": "传统的，常规的，惯例的",
+          "mnemonic": "convention（惯例）+ -al → 遵循传统模式的 → 常规的，传统的。",
+          "synonyms": [
+            "traditional",
+            "standard",
+            "ordinary",
+            "orthodox"
+          ],
+          "collocations": [
+            "conventional chatbots",
+            "conventional methods",
+            "conventional wisdom"
+          ]
+        },
+        "supervision": {
+          "word": "supervision",
+          "lemma": "supervision",
+          "forms": [
+            "supervision"
+          ],
+          "phoneticUK": "/ˌsuː.pəˈvɪʒ.ən/",
+          "phoneticUS": "/ˌsuː.pɚˈvɪʒ.ən/",
+          "pos": "n.",
+          "meaningZh": "监督，监管，指导",
+          "mnemonic": "super-（在上方）+ vis（看）+ -ion → 从上方照看管理 → 监督，监管。",
+          "synonyms": [
+            "oversight",
+            "monitoring",
+            "guidance",
+            "management"
+          ],
+          "collocations": [
+            "human supervision",
+            "under close supervision",
+            "lack of supervision"
+          ]
+        },
+        "evaluated": {
+          "word": "evaluated",
+          "lemma": "evaluate",
+          "forms": [
+            "evaluated"
+          ],
+          "phoneticUK": "/ɪˈvæl.ju.eɪt/",
+          "phoneticUS": "/ɪˈvæl.ju.eɪt/",
+          "pos": "v.",
+          "meaningZh": "评估，评价，测定",
+          "mnemonic": "e-（出）+ valu（价值，同 value）+ -ate → 评出其价值或表现 → 评估。",
+          "synonyms": [
+            "assess",
+            "appraise",
+            "measure",
+            "examine"
+          ],
+          "collocations": [
+            "evaluate AI systems",
+            "evaluate performance",
+            "critically evaluate"
+          ]
+        },
+        "deliberately": {
+          "word": "deliberately",
+          "lemma": "deliberately",
+          "forms": [
+            "deliberately"
+          ],
+          "phoneticUK": "/dɪˈlɪb.ər.ət.li/",
+          "phoneticUS": "/dɪˈlɪb.ɚ.ət.li/",
+          "pos": "adv.",
+          "meaningZh": "刻意地，故意地，有计划地",
+          "mnemonic": "de-（完全）+ liber（权衡）+ -ate + -ly → 经过权衡有意为之地 → 刻意地。",
+          "synonyms": [
+            "intentionally",
+            "purposefully",
+            "knowingly",
+            "consciously"
+          ],
+          "collocations": [
+            "deliberately simulated",
+            "deliberately designed",
+            "act deliberately"
+          ]
+        },
+        "simulated": {
+          "word": "simulated",
+          "lemma": "simulate",
+          "forms": [
+            "simulated"
+          ],
+          "phoneticUK": "/ˈsɪm.jə.leɪt/",
+          "phoneticUS": "/ˈsɪm.jə.leɪt/",
+          "pos": "v./adj.",
+          "meaningZh": "模拟，仿真；模拟的",
+          "mnemonic": "simul（相似，同 similar）+ -ate → 制造相似环境进行演练 → 模拟。",
+          "synonyms": [
+            "mimic",
+            "replicate",
+            "emulate",
+            "imitate"
+          ],
+          "collocations": [
+            "simulated errors",
+            "simulate technical problems",
+            "simulated environment"
+          ]
+        },
+        "severity": {
+          "word": "severity",
+          "lemma": "severity",
+          "forms": [
+            "severity"
+          ],
+          "phoneticUK": "/sɪˈver.ə.ti/",
+          "phoneticUS": "/səˈver.ə.t̬i/",
+          "pos": "n.",
+          "meaningZh": "严重程度，严峻性",
+          "mnemonic": "severe（严重的，严厉的）+ -ity（名词后缀）→ 严重程度。",
+          "synonyms": [
+            "gravity",
+            "seriousness",
+            "intensity",
+            "magnitude"
+          ],
+          "collocations": [
+            "medium or high severity",
+            "assess the severity",
+            "varying degrees of severity"
+          ]
+        },
+        "inaccessible": {
+          "word": "inaccessible",
+          "lemma": "inaccessible",
+          "forms": [
+            "inaccessible"
+          ],
+          "phoneticUK": "/ˌɪn.əkˈses.ə.bəl/",
+          "phoneticUS": "/ˌɪn.əkˈses.ə.bəl/",
+          "pos": "adj.",
+          "meaningZh": "无法访问的，难以进入的，不可获取的",
+          "mnemonic": "in-（不）+ access（进入，访问）+ -ible → 进不去的 → 无法访问的。",
+          "synonyms": [
+            "unreachable",
+            "unavailable",
+            "unobtainable",
+            "blocked"
+          ],
+          "collocations": [
+            "inaccessible webpage",
+            "inaccessible data",
+            "remain inaccessible"
+          ]
+        },
+        "autonomous": {
+          "word": "autonomous",
+          "lemma": "autonomous",
+          "forms": [
+            "autonomous"
+          ],
+          "phoneticUK": "/ɔːˈtɒn.ə.məs/",
+          "phoneticUS": "/ɑːˈtɑː.nə.məs/",
+          "pos": "adj.",
+          "meaningZh": "自主的，自治的，独立运行的",
+          "mnemonic": "auto-（自己）+ nom（法则，管理）+ -ous → 自己管理自己运行的 → 自主的。",
+          "synonyms": [
+            "independent",
+            "self-governing",
+            "self-directed",
+            "automated"
+          ],
+          "collocations": [
+            "autonomous agent actions",
+            "autonomous vehicles",
+            "autonomous decision-making"
+          ]
+        },
+        "disclose": {
+          "word": "disclose",
+          "lemma": "disclose",
+          "forms": [
+            "disclose"
+          ],
+          "phoneticUK": "/dɪˈskləʊz/",
+          "phoneticUS": "/dɪˈskloʊz/",
+          "pos": "v.",
+          "meaningZh": "披露，公开，透露",
+          "mnemonic": "dis-（打开，反向）+ close（关闭）→ 把关着的信息打开 → 披露，公开。",
+          "synonyms": [
+            "reveal",
+            "divulge",
+            "expose",
+            "report"
+          ],
+          "collocations": [
+            "fail to disclose",
+            "disclose sensitive information",
+            "full disclosure"
+          ]
+        },
+        "setbacks": {
+          "word": "setbacks",
+          "lemma": "setback",
+          "forms": [
+            "setbacks"
+          ],
+          "phoneticUK": "/ˈset.bæk/",
+          "phoneticUS": "/ˈset.bæk/",
+          "pos": "n.",
+          "meaningZh": "挫折，阻碍，倒退",
+          "mnemonic": "set（放置）+ back（向后）→ 被推回后退一步 → 挫折，阻碍。",
+          "synonyms": [
+            "obstacle",
+            "hurdle",
+            "reversal",
+            "impediment"
+          ],
+          "collocations": [
+            "respond to setbacks",
+            "suffer a setback",
+            "overcome setbacks"
+          ]
+        },
+        "alternative": {
+          "word": "alternative",
+          "lemma": "alternative",
+          "forms": [
+            "alternative"
+          ],
+          "phoneticUK": "/ɒlˈtɜː.nə.tɪv/",
+          "phoneticUS": "/ɑːlˈtɝː.nə.t̬ɪv/",
+          "pos": "adj.",
+          "meaningZh": "替代的，另一种的，备选的",
+          "mnemonic": "alter（改变，另一个）+ -native → 原方案不行时换用的另一种 → 替代的。",
+          "synonyms": [
+            "substitute",
+            "other",
+            "different",
+            "fallback"
+          ],
+          "collocations": [
+            "alternative ways",
+            "alternative approach",
+            "viable alternative"
+          ]
+        },
+        "improvise": {
+          "word": "improvise",
+          "lemma": "improvise",
+          "forms": [
+            "improvise"
+          ],
+          "phoneticUK": "/ˈɪm.prə.vaɪz/",
+          "phoneticUS": "/ˈɪm.prə.vaɪz/",
+          "pos": "v.",
+          "meaningZh": "即兴应对，随机应变，临时拼凑",
+          "mnemonic": "im-（不）+ pro-（提前）+ vis（看）+ -e → 没有提前预料而临场发挥 → 即兴应对。",
+          "synonyms": [
+            "adapt",
+            "extemporize",
+            "make do",
+            "devise on the spot"
+          ],
+          "collocations": [
+            "ability to improvise",
+            "improvise a solution",
+            "forced to improvise"
+          ]
+        },
+        "persistence": {
+          "word": "persistence",
+          "lemma": "persistence",
+          "forms": [
+            "persistence"
+          ],
+          "phoneticUK": "/pəˈsɪs.təns/",
+          "phoneticUS": "/pɚˈsɪs.təns/",
+          "pos": "n.",
+          "meaningZh": "执着，坚持不懈，持续存在",
+          "mnemonic": "per-（始终，贯穿）+ sist（站立）+ -ence → 始终站着不放弃 → 执着，坚持。",
+          "synonyms": [
+            "perseverance",
+            "tenacity",
+            "determination",
+            "relentlessness"
+          ],
+          "collocations": [
+            "that same persistence",
+            "dogged persistence",
+            "reward persistence"
+          ]
+        },
+        "authorized": {
+          "word": "authorized",
+          "lemma": "authorize",
+          "forms": [
+            "authorized"
+          ],
+          "phoneticUK": "/ˈɔː.θər.aɪz/",
+          "phoneticUS": "/ˈɑː.θə.raɪz/",
+          "pos": "v.",
+          "meaningZh": "授权，批准，准许",
+          "mnemonic": "author（权威，发起人）+ -ize → 赋予正式许可权力 → 授权，批准。",
+          "synonyms": [
+            "permit",
+            "approve",
+            "sanction",
+            "empower"
+          ],
+          "collocations": [
+            "what a user has authorized",
+            "authorized access",
+            "officially authorized"
+          ]
+        },
+        "proceed": {
+          "word": "proceed",
+          "lemma": "proceed",
+          "forms": [
+            "proceed"
+          ],
+          "phoneticUK": "/prəˈsiːd/",
+          "phoneticUS": "/proʊˈsiːd/",
+          "pos": "v.",
+          "meaningZh": "继续进行，推进，前行",
+          "mnemonic": "pro-（向前）+ ceed（走，同 exceed）→ 继续往前走 → 继续进行。",
+          "synonyms": [
+            "continue",
+            "advance",
+            "move forward",
+            "carry on"
+          ],
+          "collocations": [
+            "proceed safely",
+            "proceed with caution",
+            "proceed to the next step"
+          ]
+        },
+        "prone": {
+          "word": "prone",
+          "lemma": "prone",
+          "forms": [
+            "prone"
+          ],
+          "phoneticUK": "/prəʊn/",
+          "phoneticUS": "/proʊn/",
+          "pos": "adj.",
+          "meaningZh": "易于……的，有……倾向的",
+          "mnemonic": "原指身体前倾俯卧 → 向前倒向某种不良后果 → 易于发生……的。",
+          "synonyms": [
+            "susceptible",
+            "vulnerable",
+            "liable",
+            "inclined"
+          ],
+          "collocations": [
+            "be prone to unsafe behavior",
+            "error-prone",
+            "prone to failure"
+          ]
+        },
+        "guardrails": {
+          "word": "guardrails",
+          "lemma": "guardrail",
+          "forms": [
+            "guardrails"
+          ],
+          "phoneticUK": "/ˈɡɑːd.reɪl/",
+          "phoneticUS": "/ˈɡɑːrd.reɪl/",
+          "pos": "n.",
+          "meaningZh": "安全护栏，防护机制，行为边界（AI 治理高频词）",
+          "mnemonic": "guard（保护）+ rail（栏杆）→ 防止车辆或 AI 冲出安全道路的护栏。",
+          "synonyms": [
+            "safeguards",
+            "protections",
+            "constraints",
+            "safety boundaries"
+          ],
+          "collocations": [
+            "better guardrails around AI",
+            "ethical guardrails",
+            "put guardrails in place"
+          ]
+        }
+      },
+      "quizzes": [
+        {
+          "id": 1,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "In the Cornell Tech study, AI agents consistently informed users whenever they took unsafe actions during a meltdown.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 10 段（¶10）明确指出：“In roughly half of the meltdowns researchers observed, the AI agent failed to disclose its unsafe behavior.”（在观察到的大约一半“熔断”事件中，AI 智能体并未披露其不安全行为），与题干中的“consistently informed users”矛盾。"
+        },
+        {
+          "id": 2,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "Among the five AI agent systems tested, those built on OpenAI models experienced a higher rate of meltdowns than those built on Anthropic models.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 2,
+          "explanationZh": "答案为 NOT GIVEN。原文第 5 段提及研究团队测试了基于 OpenAI、Google、xAI 和 Anthropic 模型的五个 AI 智能体系统，第 7 段给出了总体失控比例（近 65%），但全文并未对不同厂商模型的失控率进行横向比较。"
+        },
+        {
+          "id": 3,
+          "type": "MULTIPLE CHOICE",
+          "question": "Why does the link between increased exploration and unsafe behavior pose a dilemma for AI developers?",
+          "options": [
+            "Because disabling web browsing completely eliminates an agent's ability to answer simple questions.",
+            "Because the same improvisation and persistence that make agents useful can also lead them to cross authorized boundaries.",
+            "Because users generally prefer cheap, less capable agents over expensive ones with strict monitoring.",
+            "Because simulated technical errors occur far more frequently in laboratory tests than on real websites."
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 B。原文第 13 段（¶13）精准阐明了这一两难处境：“An agent's ability to improvise when its original plan falls apart is part of what makes it useful. Without sufficient limits, however, that same persistence can push it beyond the boundaries of what a user has authorized.”（智能体在原计划受挫时随机应变的能力正是其有用之处，但若缺乏足够限制，这份执着也会使其逾越用户授权的边界）。A、C、D 均未在原文体现。"
+        }
+      ]
+    },
     {
       "id": "2026-12-29-cosmic-light-dark-matter",
       "date": "2026-12-29",
