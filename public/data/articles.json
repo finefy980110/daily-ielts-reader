@@ -1,9 +1,711 @@
 {
   "meta": {
     "maxArticles": 60,
-    "updatedAt": "2026-12-30"
+    "updatedAt": "2026-12-31"
   },
   "articles": [
+    {
+      "id": "2026-12-31-new-years-resolutions-science",
+      "date": "2026-12-31",
+      "section": "Science",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm",
+      "author": "Stockholm University",
+      "difficulty": "Band 6.5–7.0",
+      "title": "Do New Year's resolutions really work? Scientists have a surprising answer",
+      "standfirst": "Nearly six in ten people surveyed in a yearlong Stockholm University study were still sticking to their New Year's resolutions, challenging the popular belief that most inevitably fail.",
+      "summaryZh": "斯德哥尔摩大学主导发表于《PLOS One》的一项为期一年的追踪研究显示，近六成受访者在一年后仍大致坚持着自己的新年计划，打破了新年目标注定落空的刻板印象。令人意外的是，诸如找同伴督促或拆解阶段性目标等传统建议并未带来显著的整体优势，研究团队正计划在 2027 年进一步测试 AI 教练的定期跟进效果。",
+      "paragraphs": [
+        "Whether your goal is to exercise more, save money, or spend less time scrolling through your phone, the key to keeping your New Year's resolution may lie in how you respond when your motivation begins to fade.",
+        "It is a familiar scenario. January arrives with big ambitions and a brand-new pair of running shoes. A few weeks later, those shoes are sitting untouched in the closet. Experiences like these have left many people wondering whether making New Year's resolutions is even worth the effort.",
+        "New research led by Stockholm University offers an encouraging answer. Nearly 60 percent of people who responded to a survey a year after making their resolutions reported that they were still largely following through. Surprisingly, some of the most widely recommended strategies for achieving personal goals offered no clear advantage.",
+        "\"New Year's resolutions have an undeservedly bad reputation. In our study, we found that as many as six in ten of those who responded after a year were still largely sticking to their resolution,\" says Per Carlbring, Professor at the Department of Psychology, Stockholm University.",
+        "Published in the scientific journal PLOS One, the research builds on an earlier study of New Year's resolutions conducted by the same team in 2020. Of the 554 people who completed the initial questionnaire, 453 responded to the final survey one year later.",
+        "Researchers surveyed participants monthly for a year, tracking resolutions made for 2024 and 2025. Each month, participants rated how closely they had followed their resolution over the preceding 30 days, using a scale from 0 to 100 percent.",
+        "By the end of January, 81 percent of respondents reported following through on their commitments, either fully or partially. That percentage dropped to 67 percent by April. By December, 59.4 percent reported successfully keeping their resolution.",
+        "One of the most unexpected findings concerned the effectiveness of familiar goal-setting strategies.",
+        "\"What surprised us was that the group who received traditional advice at the beginning of the year - such as asking a friend for support, setting intermediate goals or making their goal specific or measurable - did no better than the group who received no advice at all.\"",
+        "Among the four groups studied, participants who set SMART goals (specific, measurable, attractive, realistic and time-bound) reported the highest success rate at around 70 percent, compared with 57.8 percent of those who received no advice. Just over 53 percent of those who enlisted a support person and just over 56 percent of those who set intermediate goals succeeded. Despite these differences, the researchers found no clear overall benefit from receiving traditional advice.",
+        "The most popular resolutions focused on exercise (32 percent), weight loss (13 percent) and healthier eating (11 percent). These three categories topped the list for both men and women, who also reported nearly identical success rates. Overall, 59 percent of women and 60 percent of men said they had kept their resolutions.",
+        "For people hoping to make lasting changes, Carlbring recommends looking beyond the first few months of the year. A temporary lapse in motivation or progress does not necessarily mean a resolution is destined to fail.",
+        "\"Just because things get a little harder around April doesn't mean you should give up on your resolution. Think of your goal as a lighthouse to steer towards. Sometimes you have to tack back and forth, and sometimes you may even find yourself heading in the wrong direction for a while. What matters is where you're heading in the long term,\" says Per Carlbring.",
+        "Research into resolutions and habit formation offers several practical suggestions for anyone hoping to make a change that lasts.",
+        "Be prepared for setbacks. An American study found that just over half of the people who successfully maintained their resolutions for two years experienced at least one setback during that period. Allow time for habits to develop. Researchers in a British study found that a new behavior could take anywhere from 18 to 254 days to become automatic. Occasionally missing a day made little difference to the likelihood of success. Focus on starting a new behavior. In the latest study, 61 percent of participants who committed to doing something new succeeded, compared with 56 percent of those who aimed to stop an existing behavior.",
+        "The research team, which includes scientists from Stockholm University, Karolinska Institutet, Linköping University and Luleå University of Technology, is now exploring whether ongoing feedback from artificial intelligence could help more people achieve their goals.",
+        "In a new study, an AI coach will assist participants in defining their resolutions and check in with them regularly throughout 2027. The researchers will also examine whether more frequent contact improves the chances of success.",
+        "\"We now want to find out whether an AI coach that regularly checks in with participants throughout the year increases their chances of keeping their New Year's resolutions, and whether the frequency of these check-ins makes a difference,\" says Per Carlbring."
+      ],
+      "paragraphAnalyses": [
+        {
+          "translationZh": "无论你的目标是增加锻炼、攒钱，还是减少刷手机的时间，坚持新年计划的关键或许就在于：当动力开始消退时，你该如何应对。",
+          "grammar": {
+            "sentence": "Whether your goal is to exercise more, save money, or spend less time scrolling through your phone, the key to keeping your New Year's resolution may lie in how you respond when your motivation begins to fade.",
+            "breakdown": "句首 Whether... or... 引导让步状语从句列举三类常见目标；主句主干为 the key to keeping... may lie in how you respond（坚持计划的关键或许在于你如何应对），其中 lie in 后接 how 引导的宾语从句，内嵌 when 引导的时间状语从句。"
+          }
+        },
+        {
+          "translationZh": "这是一个似曾相识的场景：一月伊始，人们满怀雄心壮志，还添置了一双崭新的跑鞋；几周之后，那双鞋却原封不动地躺在了衣柜里。诸如此类的经历让许多人怀疑，立下新年计划究竟值不值得付出努力。",
+          "grammar": null
+        },
+        {
+          "translationZh": "斯德哥尔摩大学主导的一项新研究给出了令人鼓舞的答案：在立下计划一年后回复问卷的受访者中，近 60% 表示自己仍在很大程度上坚持执行。出人意料的是，一些最受推崇的个人目标达成策略并未展现出明显优势。",
+          "grammar": {
+            "sentence": "Nearly 60 percent of people who responded to a survey a year after making their resolutions reported that they were still largely following through.",
+            "breakdown": "主干：Nearly 60 percent of people... reported that...（近六成受访者报告称……）。who responded to... 为定语从句修饰 people；宾语从句中的 follow through 意为“坚持到底，贯彻执行”，是极地道的短语动词。"
+          }
+        },
+        {
+          "translationZh": "斯德哥尔摩大学心理学系教授佩尔·卡尔布林表示：“新年计划背负了不应有的恶名。在我们的研究中，一年后回复的受访者里有多达十分之六仍在很大程度上坚守自己的计划。”",
+          "grammar": null
+        },
+        {
+          "translationZh": "这项发表于科学期刊《PLOS One》的研究，建立在同一团队 2020 年开展的早期新年计划研究之上。在填写初始问卷的 554 名受访者中，有 453 人在一年后完成了最终调查。",
+          "grammar": {
+            "sentence": "Published in the scientific journal PLOS One, the research builds on an earlier study of New Year's resolutions conducted by the same team in 2020.",
+            "breakdown": "句首 Published in... 为过去分词短语作状语修饰主语 the research；主干为 the research builds on an earlier study（建立在早期研究之上）；句尾 conducted by... 为过去分词短语作后置定语修饰 earlier study。"
+          }
+        },
+        {
+          "translationZh": "研究人员对参与者进行了为期一年的月度追踪调查，记录他们为 2024 年和 2025 年立下的计划。每个月，参与者都需以 0% 至 100% 的评分标准，评估自己在过去 30 天里执行计划的紧密程度。",
+          "grammar": null
+        },
+        {
+          "translationZh": "到一月底时，81% 的受访者表示自己完全或部分履行了承诺；到四月，这一比例降至 67%；而到了十二月，仍有 59.4% 的人报告成功坚持了新年计划。",
+          "grammar": null
+        },
+        {
+          "translationZh": "最出乎意料的发现之一，关乎那些耳熟能详的目标设定策略究竟有多有效。",
+          "grammar": null
+        },
+        {
+          "translationZh": "“令我们惊讶的是，年初接受传统建议的小组——例如向朋友寻求支持、设定阶段性目标或让目标具体且可衡量——表现并不比完全没接受任何建议的小组更好。”",
+          "grammar": {
+            "sentence": "What surprised us was that the group who received traditional advice at the beginning of the year - such as asking a friend for support, setting intermediate goals or making their goal specific or measurable - did no better than the group who received no advice at all.",
+            "breakdown": "What surprised us 为主语从句，was 后接 that 引导的表语从句；表语从句主干为 the group... did no better than the group...（接受建议组并不比无建议组表现更好），中间破折号内用三组动名词短语具体举例说明 traditional advice。"
+          }
+        },
+        {
+          "translationZh": "在受试的四个小组中，设定 SMART 目标（具体、可衡量、有吸引力、现实且有时限）的参与者成功率最高，约为 70%，而未接受建议组的成功率为 57.8%；招募支持者的小组和设定阶段性目标的小组成功率分别略高于 53% 和 56%。尽管存在这些差异，研究人员并未发现接受传统建议带来明显的整体益处。",
+          "grammar": {
+            "sentence": "Among the four groups studied, participants who set SMART goals (specific, measurable, attractive, realistic and time-bound) reported the highest success rate at around 70 percent, compared with 57.8 percent of those who received no advice.",
+            "breakdown": "主干：participants... reported the highest success rate at around 70 percent。compared with... 引导对比状语，是雅思小作文（数据对比）与学术阅读的黄金句型，其中 those 指代 participants。"
+          }
+        },
+        {
+          "translationZh": "最受欢迎的新年计划集中在锻炼身体（32%）、减重（13%）和更健康的饮食（11%）。这三大类别在男性和女性榜单中均名列前茅，而且两性的成功率几乎完全一致：总体而言，59% 的女性和 60% 的男性表示自己坚持了计划。",
+          "grammar": null
+        },
+        {
+          "translationZh": "对于希望实现持久改变的人，卡尔布林建议把目光放长远，不要局限于年初的几个月。动力或进度上的短暂滑坡，并不必然意味着计划注定失败。",
+          "grammar": null
+        },
+        {
+          "translationZh": "佩尔·卡尔布林说：“千万不要因为四月前后事情变得稍微艰难一点就放弃计划。把你的目标想象成一座指引航向的灯塔：有时你需要反复迂回抢风前行，有时甚至会发现自己暂时偏离了方向，但真正重要的是你长期驶向何方。”",
+          "grammar": {
+            "sentence": "Sometimes you have to tack back and forth, and sometimes you may even find yourself heading in the wrong direction for a while. What matters is where you're heading in the long term.",
+            "breakdown": "前句借用航海比喻（tack back and forth 抢风迂回航行），并使用 find yourself doing sth.（发现自己不自觉地处于某种状态）；后句为 What 引导的主语从句（What matters is... 真正重要的是……）+ where 引导的表语从句，极具感染力。"
+          }
+        },
+        {
+          "translationZh": "关于新年计划和习惯养成的研究，为任何希望实现持久改变的人提供了几条实用建议。",
+          "grammar": null
+        },
+        {
+          "translationZh": "做好遭遇挫折的心理准备：一项美国研究发现，成功将计划坚持两年的人群中，略超过一半的人在此期间至少经历过一次挫折。给习惯养成留出时间：英国研究团队发现，一项新行为可能需要 18 到 254 天不等才能变成自动习惯，偶尔漏掉一天对最终成功的可能性影响甚微。专注于开启一项新行为：在最新研究中，承诺去做某件新事的参与者成功率为 61%，高于旨在戒除既有习惯者的 56%。",
+          "grammar": {
+            "sentence": "In the latest study, 61 percent of participants who committed to doing something new succeeded, compared with 56 percent of those who aimed to stop an existing behavior.",
+            "breakdown": "主干：61 percent of participants... succeeded, compared with 56 percent of those...。commit to doing sth.（致力于做某事，注意 to 为介词接动名词）与 aim to do sth.（旨在做某事）形成精准的行为心理学对比（趋近型目标 vs 回避型目标）。"
+          }
+        },
+        {
+          "translationZh": "这支汇集了斯德哥尔摩大学、卡罗林斯卡学院、林雪平大学和吕勒奥理工大学科学家的研究团队，目前正在探索人工智能的持续反馈能否帮助更多人达成目标。",
+          "grammar": {
+            "sentence": "The research team, which includes scientists from Stockholm University, Karolinska Institutet, Linköping University and Luleå University of Technology, is now exploring whether ongoing feedback from artificial intelligence could help more people achieve their goals.",
+            "breakdown": "主干：The research team... is now exploring whether...。中间 which includes... 为非限制性定语从句交代合作院校，注意主谓一致（单数主语 team 对应 is exploring）；whether 引导宾语从句提出未来研究问题。"
+          }
+        },
+        {
+          "translationZh": "在一项新研究中，AI 教练将在整个 2027 年协助参与者明确新年计划并定期回访跟进。研究人员还将检验更频繁的联系是否能提高成功率。",
+          "grammar": null
+        },
+        {
+          "translationZh": "佩尔·卡尔布林说：“我们现在希望弄清楚，一位全年定期与参与者沟通跟进的 AI 教练，是否能提高他们坚持新年计划的几率，以及这种回访的频率究竟会不会产生影响。”",
+          "grammar": null
+        }
+      ],
+      "vocabulary": {
+        "resolution": {
+          "word": "resolution",
+          "lemma": "resolution",
+          "forms": [
+            "resolution",
+            "resolutions"
+          ],
+          "phoneticUK": "/ˌrez.əˈluː.ʃən/",
+          "phoneticUS": "/ˌrez.əˈluː.ʃən/",
+          "pos": "n.",
+          "meaningZh": "决心，新年计划；解决方案",
+          "mnemonic": "re-（加强）+ solut（解开，决定，同 solve）+ -ion → 彻底下定的决心 → 决心，计划。",
+          "synonyms": [
+            "determination",
+            "pledge",
+            "commitment",
+            "resolve"
+          ],
+          "collocations": [
+            "New Year's resolution",
+            "keep a resolution",
+            "make a resolution"
+          ]
+        },
+        "motivation": {
+          "word": "motivation",
+          "lemma": "motivation",
+          "forms": [
+            "motivation"
+          ],
+          "phoneticUK": "/ˌməʊ.tɪˈveɪ.ʃən/",
+          "phoneticUS": "/ˌmoʊ.t̬əˈveɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "动力，动机，积极性",
+          "mnemonic": "mot（移动，同 motion）+ -ivate + -ion → 推动人行动的内在力量 → 动力。",
+          "synonyms": [
+            "drive",
+            "incentive",
+            "impetus",
+            "enthusiasm"
+          ],
+          "collocations": [
+            "motivation begins to fade",
+            "lapse in motivation",
+            "intrinsic motivation"
+          ]
+        },
+        "fade": {
+          "word": "fade",
+          "lemma": "fade",
+          "forms": [
+            "fade"
+          ],
+          "phoneticUK": "/feɪd/",
+          "phoneticUS": "/feɪd/",
+          "pos": "v.",
+          "meaningZh": "逐渐消退，减弱，褪色",
+          "mnemonic": "源自法语 fade（无味的，枯萎的）→ 颜色或热情慢慢变淡 → 消退，褪色。",
+          "synonyms": [
+            "diminish",
+            "wane",
+            "dwindle",
+            "subside"
+          ],
+          "collocations": [
+            "motivation fades",
+            "fade away",
+            "fade into obscurity"
+          ]
+        },
+        "scenario": {
+          "word": "scenario",
+          "lemma": "scenario",
+          "forms": [
+            "scenario"
+          ],
+          "phoneticUK": "/sɪˈnɑː.ri.əʊ/",
+          "phoneticUS": "/səˈner.i.oʊ/",
+          "pos": "n.",
+          "meaningZh": "场景，情景，设想方案",
+          "mnemonic": "scene（场景，舞台）+ -ario → 如同剧本中上演的一幕 → 情景，设想。",
+          "synonyms": [
+            "situation",
+            "setting",
+            "case",
+            "circumstance"
+          ],
+          "collocations": [
+            "familiar scenario",
+            "worst-case scenario",
+            "likely scenario"
+          ]
+        },
+        "ambitions": {
+          "word": "ambitions",
+          "lemma": "ambition",
+          "forms": [
+            "ambitions"
+          ],
+          "phoneticUK": "/æmˈbɪʃ.ən/",
+          "phoneticUS": "/æmˈbɪʃ.ən/",
+          "pos": "n.",
+          "meaningZh": "抱负，雄心，远大目标",
+          "mnemonic": "ambi-（四周）+ it（走，同 exit）+ -ion → 古罗马政客四处拉票求仕途 → 雄心，抱负。",
+          "synonyms": [
+            "aspiration",
+            "goal",
+            "aim",
+            "drive"
+          ],
+          "collocations": [
+            "big ambitions",
+            "fulfill one's ambition",
+            "career ambitions"
+          ]
+        },
+        "undeservedly": {
+          "word": "undeservedly",
+          "lemma": "undeservedly",
+          "forms": [
+            "undeservedly"
+          ],
+          "phoneticUK": "/ˌʌn.dɪˈzɜː.vɪd.li/",
+          "phoneticUS": "/ˌʌn.dɪˈzɝː.vɪd.li/",
+          "pos": "adv.",
+          "meaningZh": "不应得地，冤枉地，无端地",
+          "mnemonic": "un-（不）+ deserve（值得，应得）+ -ed + -ly → 本不该承受却承受了 → 冤枉地，不应有地。",
+          "synonyms": [
+            "unfairly",
+            "unjustly",
+            "unwarrantedly",
+            "unduly"
+          ],
+          "collocations": [
+            "undeservedly bad reputation",
+            "undeservedly criticized",
+            "undeservedly overlooked"
+          ]
+        },
+        "reputation": {
+          "word": "reputation",
+          "lemma": "reputation",
+          "forms": [
+            "reputation"
+          ],
+          "phoneticUK": "/ˌrep.jəˈteɪ.ʃən/",
+          "phoneticUS": "/ˌrep.jəˈteɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "名声，声誉，口碑",
+          "mnemonic": "re-（反复）+ put（思考，计算）+ -ation → 众人反复议论形成的评价 → 声誉，名声。",
+          "synonyms": [
+            "standing",
+            "status",
+            "prestige",
+            "image"
+          ],
+          "collocations": [
+            "bad reputation",
+            "earn a reputation for",
+            "damage one's reputation"
+          ]
+        },
+        "initial": {
+          "word": "initial",
+          "lemma": "initial",
+          "forms": [
+            "initial"
+          ],
+          "phoneticUK": "/ɪˈnɪʃ.əl/",
+          "phoneticUS": "/ɪˈnɪʃ.əl/",
+          "pos": "adj.",
+          "meaningZh": "最初的，初始的，开始的",
+          "mnemonic": "in-（进入）+ it（走）+ -ial → 刚踏入第一步的 → 最初的，初始的。",
+          "synonyms": [
+            "opening",
+            "preliminary",
+            "first",
+            "original"
+          ],
+          "collocations": [
+            "initial questionnaire",
+            "initial stage",
+            "initial reaction"
+          ]
+        },
+        "preceding": {
+          "word": "preceding",
+          "lemma": "preceding",
+          "forms": [
+            "preceding"
+          ],
+          "phoneticUK": "/prɪˈsiː.dɪŋ/",
+          "phoneticUS": "/prɪˈsiː.dɪŋ/",
+          "pos": "adj.",
+          "meaningZh": "在先的，之前的，紧接前面的",
+          "mnemonic": "pre-（在……之前）+ ced（走，同 proceed）+ -ing → 走在前面的 → 之前的。",
+          "synonyms": [
+            "previous",
+            "prior",
+            "foregoing",
+            "earlier"
+          ],
+          "collocations": [
+            "the preceding 30 days",
+            "preceding year",
+            "preceding paragraph"
+          ]
+        },
+        "commitments": {
+          "word": "commitments",
+          "lemma": "commitment",
+          "forms": [
+            "commitments"
+          ],
+          "phoneticUK": "/kəˈmɪt.mənt/",
+          "phoneticUS": "/kəˈmɪt.mənt/",
+          "pos": "n.",
+          "meaningZh": "承诺，投入，责任",
+          "mnemonic": "com-（共同）+ mit（送，交付）+ -ment → 把自己交付给某项约定 → 承诺，投入。",
+          "synonyms": [
+            "pledge",
+            "dedication",
+            "obligation",
+            "promise"
+          ],
+          "collocations": [
+            "follow through on commitments",
+            "long-term commitment",
+            "make a commitment"
+          ]
+        },
+        "intermediate": {
+          "word": "intermediate",
+          "lemma": "intermediate",
+          "forms": [
+            "intermediate"
+          ],
+          "phoneticUK": "/ˌɪn.təˈmiː.di.ət/",
+          "phoneticUS": "/ˌɪn.t̬ɚˈmiː.di.ət/",
+          "pos": "adj.",
+          "meaningZh": "中间的，阶段性的，中级的",
+          "mnemonic": "inter-（在……之间）+ medi（中间，同 medium）+ -ate → 位于起点与终点之间的 → 阶段性的。",
+          "synonyms": [
+            "interim",
+            "midway",
+            "transitional",
+            "middle"
+          ],
+          "collocations": [
+            "intermediate goals",
+            "intermediate stage",
+            "intermediate level"
+          ]
+        },
+        "measurable": {
+          "word": "measurable",
+          "lemma": "measurable",
+          "forms": [
+            "measurable"
+          ],
+          "phoneticUK": "/ˈmeʒ.ər.ə.bəl/",
+          "phoneticUS": "/ˈmeʒ.ɚ.ə.bəl/",
+          "pos": "adj.",
+          "meaningZh": "可衡量的，可测量的，显著的",
+          "mnemonic": "measure（测量，衡量）+ -able（能够）→ 能用客观指标量化的 → 可衡量的。",
+          "synonyms": [
+            "quantifiable",
+            "tangible",
+            "assessable",
+            "observable"
+          ],
+          "collocations": [
+            "specific and measurable",
+            "measurable progress",
+            "measurable impact"
+          ]
+        },
+        "enlisted": {
+          "word": "enlisted",
+          "lemma": "enlist",
+          "forms": [
+            "enlisted"
+          ],
+          "phoneticUK": "/ɪnˈlɪst/",
+          "phoneticUS": "/ɪnˈlɪst/",
+          "pos": "v.",
+          "meaningZh": "招募，争取（他人支持或帮助）；入伍",
+          "mnemonic": "en-（使进入）+ list（名单）→ 把帮手列入自己的名单 → 争取支持，招募。",
+          "synonyms": [
+            "recruit",
+            "engage",
+            "secure",
+            "obtain"
+          ],
+          "collocations": [
+            "enlist a support person",
+            "enlist the help of",
+            "enlist volunteers"
+          ]
+        },
+        "identical": {
+          "word": "identical",
+          "lemma": "identical",
+          "forms": [
+            "identical"
+          ],
+          "phoneticUK": "/aɪˈden.tɪ.kəl/",
+          "phoneticUS": "/aɪˈden.t̬ə.kəl/",
+          "pos": "adj.",
+          "meaningZh": "完全相同的，一模一样的",
+          "mnemonic": "ident（相同，同 identity）+ -ical → 毫无差别的 → 完全相同的。",
+          "synonyms": [
+            "indistinguishable",
+            "virtually the same",
+            "matching",
+            "equivalent"
+          ],
+          "collocations": [
+            "nearly identical success rates",
+            "identical twins",
+            "be identical to"
+          ]
+        },
+        "temporary": {
+          "word": "temporary",
+          "lemma": "temporary",
+          "forms": [
+            "temporary"
+          ],
+          "phoneticUK": "/ˈtem.pər.ər.i/",
+          "phoneticUS": "/ˈtem.pə.rer.i/",
+          "pos": "adj.",
+          "meaningZh": "暂时的，短期的，临时的",
+          "mnemonic": "tempor（时间，同 contemporary）+ -ary → 只持续一小段时间的 → 暂时的。",
+          "synonyms": [
+            "brief",
+            "short-term",
+            "transient",
+            "fleeting"
+          ],
+          "collocations": [
+            "temporary lapse",
+            "temporary setback",
+            "temporary measure"
+          ]
+        },
+        "lapse": {
+          "word": "lapse",
+          "lemma": "lapse",
+          "forms": [
+            "lapse"
+          ],
+          "phoneticUK": "/læps/",
+          "phoneticUS": "/læps/",
+          "pos": "n.",
+          "meaningZh": "短暂滑坡，松懈，疏忽，间隔",
+          "mnemonic": "拉丁词根 laps（滑倒，同 collapse 倒塌）→ 坚持途中偶尔滑了一跤 → 短暂松懈/滑坡。",
+          "synonyms": [
+            "slip",
+            "relapse",
+            "dip",
+            "interruption"
+          ],
+          "collocations": [
+            "temporary lapse in motivation",
+            "lapse of concentration",
+            "memory lapse"
+          ]
+        },
+        "destined": {
+          "word": "destined",
+          "lemma": "destined",
+          "forms": [
+            "destined"
+          ],
+          "phoneticUK": "/ˈdes.tɪnd/",
+          "phoneticUS": "/ˈdes.tɪnd/",
+          "pos": "adj.",
+          "meaningZh": "注定的，命中注定要……的",
+          "mnemonic": "destiny（命运）去 y 加 -ed → 仿佛被命运安排好的 → 注定的。",
+          "synonyms": [
+            "fated",
+            "doomed",
+            "bound",
+            "inevitable"
+          ],
+          "collocations": [
+            "destined to fail",
+            "destined for success",
+            "be destined to become"
+          ]
+        },
+        "formation": {
+          "word": "formation",
+          "lemma": "formation",
+          "forms": [
+            "formation"
+          ],
+          "phoneticUK": "/fɔːˈmeɪ.ʃən/",
+          "phoneticUS": "/fɔːrˈmeɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "形成，养成，构成",
+          "mnemonic": "form（形态，形成）+ -ation（名词后缀）→ 从无到有逐渐成形的过程 → 形成，养成。",
+          "synonyms": [
+            "development",
+            "establishment",
+            "creation",
+            "cultivation"
+          ],
+          "collocations": [
+            "habit formation",
+            "rock formation",
+            "formation of new policies"
+          ]
+        },
+        "setbacks": {
+          "word": "setbacks",
+          "lemma": "setback",
+          "forms": [
+            "setbacks",
+            "setback"
+          ],
+          "phoneticUK": "/ˈset.bæk/",
+          "phoneticUS": "/ˈset.bæk/",
+          "pos": "n.",
+          "meaningZh": "挫折，阻碍，倒退",
+          "mnemonic": "set（放置）+ back（向后）→ 进展被推回原地 → 挫折，阻碍。",
+          "synonyms": [
+            "obstacle",
+            "reversal",
+            "hurdle",
+            "hitch"
+          ],
+          "collocations": [
+            "be prepared for setbacks",
+            "experience a setback",
+            "major setback"
+          ]
+        },
+        "automatic": {
+          "word": "automatic",
+          "lemma": "automatic",
+          "forms": [
+            "automatic"
+          ],
+          "phoneticUK": "/ˌɔː.təˈmæt.ɪk/",
+          "phoneticUS": "/ˌɑː.t̬əˈmæt̬.ɪk/",
+          "pos": "adj.",
+          "meaningZh": "自动的，下意识的，习惯成自然的",
+          "mnemonic": "auto-（自己）+ mat（动）+ -ic → 无需刻意费力自己就会去做的 → 习惯成自然的。",
+          "synonyms": [
+            "habitual",
+            "instinctive",
+            "unconscious",
+            "reflexive"
+          ],
+          "collocations": [
+            "become automatic",
+            "automatic response",
+            "automatic behavior"
+          ]
+        },
+        "likelihood": {
+          "word": "likelihood",
+          "lemma": "likelihood",
+          "forms": [
+            "likelihood"
+          ],
+          "phoneticUK": "/ˈlaɪ.kli.hʊd/",
+          "phoneticUS": "/ˈlaɪ.kli.hʊd/",
+          "pos": "n.",
+          "meaningZh": "可能性，几率",
+          "mnemonic": "likely（可能的）+ -hood（状态名词后缀）→ 发生的可能性。",
+          "synonyms": [
+            "probability",
+            "chance",
+            "prospect",
+            "odds"
+          ],
+          "collocations": [
+            "likelihood of success",
+            "in all likelihood",
+            "increase the likelihood of"
+          ]
+        },
+        "ongoing": {
+          "word": "ongoing",
+          "lemma": "ongoing",
+          "forms": [
+            "ongoing"
+          ],
+          "phoneticUK": "/ˈɒn.ɡəʊ.ɪŋ/",
+          "phoneticUS": "/ˈɑːn.ɡoʊ.ɪŋ/",
+          "pos": "adj.",
+          "meaningZh": "持续进行的，不间断的",
+          "mnemonic": "on（继续）+ going（进行中）→ 一直在持续推进的 → 持续的。",
+          "synonyms": [
+            "continuous",
+            "sustained",
+            "persistent",
+            "continual"
+          ],
+          "collocations": [
+            "ongoing feedback",
+            "ongoing research",
+            "ongoing support"
+          ]
+        },
+        "frequency": {
+          "word": "frequency",
+          "lemma": "frequency",
+          "forms": [
+            "frequency"
+          ],
+          "phoneticUK": "/ˈfriː.kwən.si/",
+          "phoneticUS": "/ˈfriː.kwən.si/",
+          "pos": "n.",
+          "meaningZh": "频率，频繁程度",
+          "mnemonic": "frequent（频繁的）+ -cy（名词后缀）→ 单位时间内发生的次数 → 频率。",
+          "synonyms": [
+            "rate",
+            "regularity",
+            "recurrence",
+            "interval"
+          ],
+          "collocations": [
+            "frequency of check-ins",
+            "high frequency",
+            "increase in frequency"
+          ]
+        }
+      },
+      "quizzes": [
+        {
+          "id": 1,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "Participants who received traditional goal-setting advice at the start of the year consistently achieved significantly better overall results than those given no advice.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 9–10 段（¶9–10）明确指出，接受传统建议的小组整体表现并不比未接受建议的小组更好：“Despite these differences, the researchers found no clear overall benefit from receiving traditional advice.”，与题干说法相反。"
+        },
+        {
+          "id": 2,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "Men were substantially more successful than women at keeping their New Year's resolutions in the Stockholm University study.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 11 段（¶11）明确指出男女成功率几乎完全相同：“both men and women, who also reported nearly identical success rates. Overall, 59 percent of women and 60 percent of men said they had kept their resolutions.”，与题干中的“substantially more successful”矛盾。"
+        },
+        {
+          "id": 3,
+          "type": "MULTIPLE CHOICE",
+          "question": "According to the research cited in the article, which strategy is associated with a higher rate of lasting behavioral change?",
+          "options": [
+            "Avoiding any temporary lapses during the first 18 days of the year.",
+            "Focusing on quitting an undesirable habit rather than adopting a new one.",
+            "Committing to starting a new positive behavior rather than stopping an existing one.",
+            "Enlisting a friend as a support person instead of setting SMART goals."
+          ],
+          "answer": 2,
+          "explanationZh": "答案为 C。原文第 15 段（¶15）指出：“Focus on starting a new behavior. In the latest study, 61 percent of participants who committed to doing something new succeeded, compared with 56 percent of those who aimed to stop an existing behavior.”（专注于开启新行为的成功率 61% 高于戒除既有行为的 56%）。A 项与“偶尔漏一天影响甚微”相反；B 项说反了；D 项与第 10 段数据（SMART 70% vs 找朋友支持 53%）相反。"
+        }
+      ]
+    },
     {
       "id": "2026-12-30-ai-agent-meltdowns",
       "date": "2026-12-30",
