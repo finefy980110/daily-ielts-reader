@@ -1,9 +1,737 @@
 {
   "meta": {
     "maxArticles": 60,
-    "updatedAt": "2026-12-31"
+    "updatedAt": "2027-01-01"
   },
   "articles": [
+    {
+      "id": "2027-01-01-australia-prehistoric-crocodiles",
+      "date": "2027-01-01",
+      "section": "Environment",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261222065132.htm",
+      "author": "Jorgo Ristevski, Julien Louys & Nicole Boivin (The Conversation)",
+      "difficulty": "Band 7.0–7.5",
+      "title": "Bizarre crocodiles ruled Australia for 50 million years. What happened to them?",
+      "standfirst": "Australasia was once ruled by mekosuchines—a bizarre family of giant aquatic predators, land-hunting crocs, and dwarf island species whose final extinction may be linked to human arrival.",
+      "summaryZh": "一项回顾过去 12.9 万年化石与考古证据的新研究揭示，澳大拉西亚地区曾由形态各异的“梅氏鳄亚科”（mekosuchines）统治逾 5,000 万年，涵盖陆生锯齿猎手与太平洋岛屿矮鳄。尽管澳洲大陆梅氏鳄的灭绝原因仍扑朔迷离，但太平洋岛屿上的最后幸存者在人类定居后短短数百年内消失，为人类世的生态保护敲响了警钟。",
+      "paragraphs": [
+        "The sight of a saltwater crocodile basking on a mudbank is one of the most iconic and intimidating images of northern Australia. Yet the crocodiles that inhabit the region today are just the survivors of a much richer and stranger lost world.",
+        "Until recently, Australasia was home not just to the familiar crocodiles found in tropical waterways, but also to a unique cast of crocs unlike any living species.",
+        "Our recent review of evidence from the past 129,000 years reveals a dramatic story of extinctions, human encounters, and survival against the odds.",
+        "Modern crocodiles are members of the genus Crocodyls, but an entirely different group of crocodylians known as mekosuchines once dominated the region.",
+        "For more than 50 million years, mekosuchines were the apex predators of Australasia. Some even survived to meet humans.",
+        "These remarkable animals came in an astonishing variety of shapes and sizes, inhabiting many different environments.",
+        "Some were giant semi-aquatic ambush predators, much like the saltwater crocodiles that still patrol northern rivers today. Others were much smaller \"dwarf\" species that inhabited islands such as New Caledonia. Most terrifyingly, some species possessed blade-like serrated teeth and probably hunted their prey on land.",
+        "We pieced together a record of crocodylians over the past 129,000 years from scattered and highly fragmentary remains recovered from more than 20 archaeological and palaeontological sites.",
+        "Most are located in Australia, though some are found in New Guinea, and a handful more across the southwest Pacific. At archaeological sites on the Australian mainland, as well as in the Torres Strait and New Guinea, researchers have uncovered the broken bones and teeth of modern crocodile species, showing that these formidable reptiles have shared landscapes with people for thousands of years.",
+        "Ancient rock art, some dating back around 20,000 years, reveals that Indigenous Australians were closely observing and depicting these animals for millennia. The distribution of archaeological remains and rock art closely mirrors the modern ranges of crocodiles today. This points to a long and relatively stable coexistence between humans and these powerful predators.",
+        "Archaeological evidence shows that humans did occasionally eat crocodiles, and sometimes even crafted pendants from their teeth. Yet such discoveries are quite rare. When ancient archaeological sites do yield crocodile bones, there are usually only a handful of them.",
+        "The evidence suggests crocodiles were hunted only rarely. This is not surprising.",
+        "Adult saltwater crocodiles are enormous, immensely powerful, and highly lethal to humans. For ancient communities, engaging with these apex predators would have been a hazardous undertaking, and something mostly avoided.",
+        "But modern crocodiles weren't alone in these ancient landscapes. Fossils show they shared them with the mekosuchines.",
+        "On mainland Australia, mekosuchines are currently only known from fossils. Most remains date from more than 40,000 years ago. We currently have no evidence of these extinct crocs from archaeological sites or in ancient rock art.",
+        "We don't know if humans and mekosuchines ever directly interacted in Australia. Their disappearance occurred around the same time as the extinction of other Australian megafauna, potentially after a long period of coexistence with humans. The exact cause of their demise in Australia remains a mystery.",
+        "However, the story is different on the islands of New Caledonia, Vanuatu and Fiji. There, some mekosuchine species managed to survive into much more recent times. And humans almost certainly encountered them directly.",
+        "The extinct crocs of New Caledonia and Vanuatu were small, reaching less than two meters in length as adults. They also likely lived more on land than today's semi-aquatic crocodiles. Their small statures and terrestrial lives would have made them far more accessible for human hunters.",
+        "Tragically, the known record of these island mekosuchines ends within a few centuries of human settlement. In several cases, their remains were found in association with human artifacts and middens.",
+        "In one example from Vanuatu, a mekosuchine limb bone appears to bear the gnaw marks of a rat, an invasive species introduced to the island by humans. While definitive proof is elusive, it seems likely that direct or indirect human involvement may be the reason for the disappearance of these \"dwarf\" island crocodylians.",
+        "We are now living through the Anthropocene, an age when humans are profoundly influencing the planet and extinctions are accelerating, as is particularly evident in Australia.",
+        "The prehistoric past is not just a record of vanished worlds, but a warning for the future. Understanding how apex predators like crocodiles responded to past climatic changes, environmental upheaval, and human impacts provides important clues for their conservation in the future.",
+        "To truly unravel these questions will take the combined work of paleontologists, archaeologists, ecologists and conservationists. Just as crucial will be deep engagement with Indigenous knowledge and land managers, whose long histories of observing and living alongside these animals offer clues for protecting the world's remaining crocodiles, and the threatened ecosystems they inhabit."
+      ],
+      "paragraphAnalyses": [
+        {
+          "translationZh": "咸水鳄在泥滩上晒太阳的景象，是澳大利亚北部最具代表性、也最令人望而生畏的画面之一。然而，如今栖息在该地区的鳄鱼，不过是一个远比现在更丰富、更奇异的失落世界的幸存者。",
+          "grammar": {
+            "sentence": "Yet the crocodiles that inhabit the region today are just the survivors of a much richer and stranger lost world.",
+            "breakdown": "主干：the crocodiles... are just the survivors of a... lost world。that inhabit the region today 为定语从句修饰 crocodiles；句首 Yet 与上句构成转折，引出文章核心主题“史前失落的鳄类世界”。"
+          }
+        },
+        {
+          "translationZh": "直到距今不久之前，澳大拉西亚地区不仅生活着热带水道中人们熟悉的现代鳄鱼，还栖息着一群与任何现存物种都截然不同的独特鳄类。",
+          "grammar": null
+        },
+        {
+          "translationZh": "我们近期对过去 12.9 万年证据的梳理，揭示了一段关于物种灭绝、人鳄相遇以及绝境求生的跌宕故事。",
+          "grammar": null
+        },
+        {
+          "translationZh": "现代鳄鱼属于鳄属（Crocodyls），但曾几何时，另一支截然不同的鳄目族群——梅氏鳄亚科（mekosuchines）——统治着这片区域。",
+          "grammar": null
+        },
+        {
+          "translationZh": "在超过 5,000 万年的漫长岁月里，梅氏鳄亚科一直是澳大拉西亚的顶级掠食者，其中一些甚至存活到与人类相遇。",
+          "grammar": null
+        },
+        {
+          "translationZh": "这些非凡的动物体态与体型千差万别，栖息在各式各样的生态环境中。",
+          "grammar": null
+        },
+        {
+          "translationZh": "其中一些是巨型半水生伏击型掠食者，酷似至今仍在北部河流中巡游的咸水鳄；另一些则是体型小得多的“矮化”物种，栖息在新喀里多尼亚等岛屿上；最令人毛骨悚然的是，某些物种长有刀片般的锯齿状牙齿，很可能在陆地上捕猎。",
+          "grammar": {
+            "sentence": "Some were giant semi-aquatic ambush predators, much like the saltwater crocodiles that still patrol northern rivers today.",
+            "breakdown": "主干：Some were giant semi-aquatic ambush predators。与后文 Others were... 构成 Some... Others... 排比分类结构；much like... 作类比补充，内嵌 that still patrol... 定语从句修饰 saltwater crocodiles。"
+          }
+        },
+        {
+          "translationZh": "我们从 20 多个考古与古生物遗址中发掘出的零散且高度残缺的遗骸里，拼凑出了过去 12.9 万年间的鳄类演化记录。",
+          "grammar": {
+            "sentence": "We pieced together a record of crocodylians over the past 129,000 years from scattered and highly fragmentary remains recovered from more than 20 archaeological and palaeontological sites.",
+            "breakdown": "主干：We pieced together a record... from... remains（piece together 意为“拼凑出，整理出”）。recovered from... 为过去分词短语作后置定语修饰 remains，清晰交代考古古生物研究的证据来源。"
+          }
+        },
+        {
+          "translationZh": "这些遗址大多位于澳大利亚，不过新几内亚和西南太平洋地区也有少量发现。在澳大利亚大陆以及托雷斯海峡和新几内亚的考古遗址中，研究人员发掘出了现代鳄鱼的碎骨与牙齿，表明这些令人生畏的爬行动物与人类共享这片土地已有数千年之久。",
+          "grammar": {
+            "sentence": "At archaeological sites on the Australian mainland, as well as in the Torres Strait and New Guinea, researchers have uncovered the broken bones and teeth of modern crocodile species, showing that these formidable reptiles have shared landscapes with people for thousands of years.",
+            "breakdown": "句首两处地点状语由 as well as 连接；主干为 researchers have uncovered the broken bones and teeth...；末尾 showing that... 为现在分词短语作结果/补充状语，宾语从句用现在完成时 have shared 强调延续数千年的共存关系。"
+          }
+        },
+        {
+          "translationZh": "一些可追溯至约 2 万年前的古老岩画显示，澳大利亚原住民数千年来一直在细致观察并描绘这些动物。考古遗骸与岩画的分布区域与现代鳄鱼的栖息范围高度吻合，这指向人类与这些强大掠食者之间漫长而相对稳定的共存历史。",
+          "grammar": null
+        },
+        {
+          "translationZh": "考古证据表明，古代人类确实偶尔食用鳄鱼，有时甚至用鳄鱼牙齿制作吊坠。然而这类发现相当罕见；即便古老考古遗址中确实出土了鳄鱼骨骼，通常也只有寥寥数块。",
+          "grammar": null
+        },
+        {
+          "translationZh": "这些证据表明，鳄鱼极少成为人类的猎杀对象。这一点并不令人意外。",
+          "grammar": null
+        },
+        {
+          "translationZh": "成年咸水鳄体型庞大、力量惊人，对人类具有极高致命性。对古代社群而言，与这些顶级掠食者正面对抗将是一项极其危险的举动，因此大多避而远之。",
+          "grammar": {
+            "sentence": "For ancient communities, engaging with these apex predators would have been a hazardous undertaking, and something mostly avoided.",
+            "breakdown": "主干：engaging with these apex predators would have been a hazardous undertaking（动名词短语作主语，情态动词完成式 would have been 表对过去的虚拟推测）。something mostly avoided 作并列表语，精准概括古人对咸水鳄的敬畏与规避。"
+          }
+        },
+        {
+          "translationZh": "然而，在这些远古地貌中，现代鳄鱼并不孤单。化石证明，它们曾与梅氏鳄亚科共同生活于此。",
+          "grammar": null
+        },
+        {
+          "translationZh": "在澳大利亚大陆，目前人们仅通过化石了解梅氏鳄亚科，且大多数遗骸年代早于 4 万年前。迄今为止，我们在考古遗址或古老岩画中均未发现这些已灭绝鳄类的踪迹。",
+          "grammar": null
+        },
+        {
+          "translationZh": "我们尚不清楚人类与梅氏鳄亚科在澳大利亚是否曾有直接互动。它们的消失与澳大利亚其他大型动物群的灭绝大致发生在同一时期，或许是在与人类长期共存之后。它们在澳洲大陆消亡的确切原因至今仍是一个谜。",
+          "grammar": null
+        },
+        {
+          "translationZh": "然而，在新喀里多尼亚、瓦努阿图和斐济等岛屿上，情况却截然不同。在那里，部分梅氏鳄物种成功存活到了距今近得多的年代，而且几乎可以肯定曾与人类直接相遇。",
+          "grammar": null
+        },
+        {
+          "translationZh": "新喀里多尼亚和瓦努阿图已灭绝的鳄鱼体型较小，成年体长不足两米。与今天的半水生鳄鱼相比，它们也可能更多在陆地上活动。娇小的体型与陆栖习性使它们远比咸水鳄更容易被人类猎手捕获。",
+          "grammar": null
+        },
+        {
+          "translationZh": "令人痛惜的是，这些岛屿梅氏鳄的已知记录在人类定居后的短短数百年内便戛然而止。在多处遗址中，它们的遗骸与人类器物及垃圾堆（贝丘）一同被发掘出来。",
+          "grammar": null
+        },
+        {
+          "translationZh": "在瓦努阿图的一个案例中，一块梅氏鳄肢骨上似乎留有老鼠的啃咬痕迹——而老鼠正是由人类引入该岛的入侵物种。尽管确凿证据依然难以寻觅，但人类的直接或间接介入很可能是这些“矮化”岛屿鳄类消失的原因。",
+          "grammar": {
+            "sentence": "In one example from Vanuatu, a mekosuchine limb bone appears to bear the gnaw marks of a rat, an invasive species introduced to the island by humans.",
+            "breakdown": "主干：a mekosuchine limb bone appears to bear the gnaw marks of a rat（一块肢骨似乎留有老鼠的啃咬痕迹，bear marks of 为地道书面表达）。句尾 an invasive species... 为 a rat 的同位语，其中 introduced to... 为过去分词短语作后置定语。"
+          }
+        },
+        {
+          "translationZh": "我们如今正身处人类世——一个人类深刻影响地球、物种灭绝不断加速的时代，而这一现象在澳大利亚尤为凸显。",
+          "grammar": {
+            "sentence": "We are now living through the Anthropocene, an age when humans are profoundly influencing the planet and extinctions are accelerating, as is particularly evident in Australia.",
+            "breakdown": "主干：We are now living through the Anthropocene。an age when... 为同位语解释人类世；句尾 as is particularly evident in Australia 为 as 引导的非限制性定语从句，指代前面整句描述的灭绝加速趋势。"
+          }
+        },
+        {
+          "translationZh": "史前过往不仅是已消逝世界的档案，更是面向未来的警示。理解鳄鱼等顶级掠食者如何应对过去的气候变化、环境剧变以及人类影响，能为我们未来的保护工作提供关键线索。",
+          "grammar": {
+            "sentence": "Understanding how apex predators like crocodiles responded to past climatic changes, environmental upheaval, and human impacts provides important clues for their conservation in the future.",
+            "breakdown": "主语为动名词短语 Understanding how...（内嵌 how 引导的宾语从句，respond to 后接三组并列宾语）；主干谓语为单数 provides important clues for...，结构工整，非常适合借鉴到雅思环保类大作文中。"
+          }
+        },
+        {
+          "translationZh": "要真正解开这些谜题，需要古生物学家、考古学家、生态学家与保护生物学家的通力合作。同样至关重要的是深度借鉴原住民知识与土地管理者的经验——他们长期观察并与这些动物共处的历史，为保护世界上残存的鳄鱼及其赖以生存的受威胁生态系统提供了宝贵启示。",
+          "grammar": {
+            "sentence": "Just as crucial will be deep engagement with Indigenous knowledge and land managers, whose long histories of observing and living alongside these animals offer clues for protecting the world's remaining crocodiles, and the threatened ecosystems they inhabit.",
+            "breakdown": "句首 Just as crucial will be... 为表语前置完全倒装句（正常语序为 Deep engagement... will be just as crucial），突出“原住民知识”的同等重要性；后接 whose 引导的非限制性定语从句，逻辑层层递进。"
+          }
+        }
+      ],
+      "vocabulary": {
+        "iconic": {
+          "word": "iconic",
+          "lemma": "iconic",
+          "forms": [
+            "iconic"
+          ],
+          "phoneticUK": "/aɪˈkɒn.ɪk/",
+          "phoneticUS": "/aɪˈkɑː.nɪk/",
+          "pos": "adj.",
+          "meaningZh": "标志性的，极具代表性的，偶像级的",
+          "mnemonic": "icon（图标，象征）+ -ic → 一看到就能代表某地或某时代的 → 标志性的。",
+          "synonyms": [
+            "emblematic",
+            "symbolic",
+            "quintessential",
+            "classic"
+          ],
+          "collocations": [
+            "iconic image",
+            "iconic landmark",
+            "iconic species"
+          ]
+        },
+        "intimidating": {
+          "word": "intimidating",
+          "lemma": "intimidating",
+          "forms": [
+            "intimidating"
+          ],
+          "phoneticUK": "/ɪnˈtɪm.ɪ.deɪ.tɪŋ/",
+          "phoneticUS": "/ɪnˈtɪm.ə.deɪ.t̬ɪŋ/",
+          "pos": "adj.",
+          "meaningZh": "令人生畏的，吓人的，威慑的",
+          "mnemonic": "in-（使）+ timid（胆小的）+ -ating → 让人变得胆怯发怵的 → 令人生畏的。",
+          "synonyms": [
+            "daunting",
+            "frightening",
+            "formidable",
+            "menacing"
+          ],
+          "collocations": [
+            "intimidating image",
+            "intimidating presence",
+            "seem intimidating"
+          ]
+        },
+        "inhabit": {
+          "word": "inhabit",
+          "lemma": "inhabit",
+          "forms": [
+            "inhabit",
+            "inhabited",
+            "inhabiting"
+          ],
+          "phoneticUK": "/ɪnˈhæb.ɪt/",
+          "phoneticUS": "/ɪnˈhæb.ɪt/",
+          "pos": "v.",
+          "meaningZh": "栖息于，居住于",
+          "mnemonic": "in-（在……内）+ habit（居住，同 habitat 栖息地）→ 长期居住在某地 → 栖息于。",
+          "synonyms": [
+            "occupy",
+            "populate",
+            "reside in",
+            "dwell in"
+          ],
+          "collocations": [
+            "inhabit the region",
+            "inhabit islands",
+            "ecosystems they inhabit"
+          ]
+        },
+        "dominated": {
+          "word": "dominated",
+          "lemma": "dominate",
+          "forms": [
+            "dominated"
+          ],
+          "phoneticUK": "/ˈdɒm.ɪ.neɪt/",
+          "phoneticUS": "/ˈdɑː.mə.neɪt/",
+          "pos": "v.",
+          "meaningZh": "统治，主宰，占主导地位",
+          "mnemonic": "domin（主人，统治，同 domain 领地）+ -ate → 做这片领地的主宰 → 统治，主导。",
+          "synonyms": [
+            "rule",
+            "control",
+            "command",
+            "prevail over"
+          ],
+          "collocations": [
+            "dominate the region",
+            "dominate the market",
+            "be dominated by"
+          ]
+        },
+        "predators": {
+          "word": "predators",
+          "lemma": "predator",
+          "forms": [
+            "predators"
+          ],
+          "phoneticUK": "/ˈpred.ə.tər/",
+          "phoneticUS": "/ˈpred.ə.t̬ɚ/",
+          "pos": "n.",
+          "meaningZh": "捕食者，掠食动物",
+          "mnemonic": "pred（掠夺，猎物，同 prey）+ -ator（执行者）→ 捕杀猎物的动物 → 掠食者。",
+          "synonyms": [
+            "hunter",
+            "carnivore",
+            "killer"
+          ],
+          "collocations": [
+            "apex predators",
+            "ambush predators",
+            "natural predators"
+          ]
+        },
+        "astonishing": {
+          "word": "astonishing",
+          "lemma": "astonishing",
+          "forms": [
+            "astonishing"
+          ],
+          "phoneticUK": "/əˈstɒn.ɪ.ʃɪŋ/",
+          "phoneticUS": "/əˈstɑː.nɪ.ʃɪŋ/",
+          "pos": "adj.",
+          "meaningZh": "令人震惊的，惊人的，不可思议的",
+          "mnemonic": "a- + ston（雷击，同 stun 击晕）+ -ishing → 像被雷劈中般震惊的 → 惊人的。",
+          "synonyms": [
+            "astounding",
+            "remarkable",
+            "extraordinary",
+            "staggering"
+          ],
+          "collocations": [
+            "astonishing variety",
+            "astonishing rate",
+            "astonishing discovery"
+          ]
+        },
+        "fragmentary": {
+          "word": "fragmentary",
+          "lemma": "fragmentary",
+          "forms": [
+            "fragmentary"
+          ],
+          "phoneticUK": "/ˈfræɡ.mən.tər.i/",
+          "phoneticUS": "/ˈfræɡ.mən.ter.i/",
+          "pos": "adj.",
+          "meaningZh": "残缺不全的，零碎的，片段的",
+          "mnemonic": "fragment（碎片，片段）+ -ary → 支离破碎、不完整的 → 残缺的。",
+          "synonyms": [
+            "incomplete",
+            "scattered",
+            "piecemeal",
+            "partial"
+          ],
+          "collocations": [
+            "fragmentary remains",
+            "fragmentary evidence",
+            "fragmentary record"
+          ]
+        },
+        "formidable": {
+          "word": "formidable",
+          "lemma": "formidable",
+          "forms": [
+            "formidable"
+          ],
+          "phoneticUK": "/fɔːˈmɪd.ə.bəl/",
+          "phoneticUS": "/ˈfɔːr.mɪ.də.bəl/",
+          "pos": "adj.",
+          "meaningZh": "令人生畏的，强大的，难以对付的",
+          "mnemonic": "formid（恐惧，拉丁词根）+ -able → 让人心生敬畏的 → 强大而令人生畏的。",
+          "synonyms": [
+            "fearsome",
+            "intimidating",
+            "mighty",
+            "daunting"
+          ],
+          "collocations": [
+            "formidable reptiles",
+            "formidable opponent",
+            "formidable challenge"
+          ]
+        },
+        "depicting": {
+          "word": "depicting",
+          "lemma": "depict",
+          "forms": [
+            "depicting"
+          ],
+          "phoneticUK": "/dɪˈpɪkt/",
+          "phoneticUS": "/dɪˈpɪkt/",
+          "pos": "v.",
+          "meaningZh": "描绘，刻画，描写",
+          "mnemonic": "de-（加强）+ pict（画，同 picture）→ 用画笔或文字生动刻画 → 描绘。",
+          "synonyms": [
+            "portray",
+            "illustrate",
+            "represent",
+            "render"
+          ],
+          "collocations": [
+            "depict animals",
+            "vividly depict",
+            "depicted in rock art"
+          ]
+        },
+        "coexistence": {
+          "word": "coexistence",
+          "lemma": "coexistence",
+          "forms": [
+            "coexistence"
+          ],
+          "phoneticUK": "/ˌkəʊ.ɪɡˈzɪs.təns/",
+          "phoneticUS": "/ˌkoʊ.ɪɡˈzɪs.təns/",
+          "pos": "n.",
+          "meaningZh": "共存，共处",
+          "mnemonic": "co-（共同）+ exist（存在）+ -ence → 彼此共同生活在同一空间 → 共存。",
+          "synonyms": [
+            "cohabitation",
+            "harmony",
+            "living alongside"
+          ],
+          "collocations": [
+            "stable coexistence",
+            "peaceful coexistence",
+            "period of coexistence"
+          ]
+        },
+        "yield": {
+          "word": "yield",
+          "lemma": "yield",
+          "forms": [
+            "yield"
+          ],
+          "phoneticUK": "/jiːld/",
+          "phoneticUS": "/jiːld/",
+          "pos": "v.",
+          "meaningZh": "产出，出土，提供（证据/结果）；屈服",
+          "mnemonic": "原指土地交出收成 → 考古遗址“产出”骨骼或研究“得出”结果。",
+          "synonyms": [
+            "produce",
+            "generate",
+            "provide",
+            "turn up"
+          ],
+          "collocations": [
+            "yield crocodile bones",
+            "yield valuable insights",
+            "yield results"
+          ]
+        },
+        "lethal": {
+          "word": "lethal",
+          "lemma": "lethal",
+          "forms": [
+            "lethal"
+          ],
+          "phoneticUK": "/ˈliː.θəl/",
+          "phoneticUS": "/ˈliː.θəl/",
+          "pos": "adj.",
+          "meaningZh": "致命的，足以致死的",
+          "mnemonic": "leth（死亡，希腊神话忘川 Lethe）+ -al → 足以夺命的 → 致命的。",
+          "synonyms": [
+            "deadly",
+            "fatal",
+            "mortal",
+            "life-threatening"
+          ],
+          "collocations": [
+            "highly lethal to humans",
+            "lethal dose",
+            "lethal weapon"
+          ]
+        },
+        "hazardous": {
+          "word": "hazardous",
+          "lemma": "hazardous",
+          "forms": [
+            "hazardous"
+          ],
+          "phoneticUK": "/ˈhæz.ə.dəs/",
+          "phoneticUS": "/ˈhæz.ɚ.dəs/",
+          "pos": "adj.",
+          "meaningZh": "危险的，冒险的，有害的",
+          "mnemonic": "hazard（危险，隐患）+ -ous（充满……的）→ 充满风险的 → 危险的。",
+          "synonyms": [
+            "perilous",
+            "dangerous",
+            "risky",
+            "treacherous"
+          ],
+          "collocations": [
+            "hazardous undertaking",
+            "hazardous waste",
+            "hazardous conditions"
+          ]
+        },
+        "undertaking": {
+          "word": "undertaking",
+          "lemma": "undertaking",
+          "forms": [
+            "undertaking"
+          ],
+          "phoneticUK": "/ˌʌn.dəˈteɪ.kɪŋ/",
+          "phoneticUS": "/ˌʌn.dɚˈteɪ.kɪŋ/",
+          "pos": "n.",
+          "meaningZh": "艰巨的任务，举动，事业",
+          "mnemonic": "under（在肩下）+ take（承担）+ -ing → 扛在肩上着手去干的难事 → 任务，举动。",
+          "synonyms": [
+            "endeavor",
+            "enterprise",
+            "venture",
+            "task"
+          ],
+          "collocations": [
+            "hazardous undertaking",
+            "massive undertaking",
+            "ambitious undertaking"
+          ]
+        },
+        "demise": {
+          "word": "demise",
+          "lemma": "demise",
+          "forms": [
+            "demise"
+          ],
+          "phoneticUK": "/dɪˈmaɪz/",
+          "phoneticUS": "/dɪˈmaɪz/",
+          "pos": "n.",
+          "meaningZh": "消亡，灭绝，终结，逝世",
+          "mnemonic": "de-（向下）+ mise（送走，同 dismiss）→ 被送走落幕 → 消亡，终结。",
+          "synonyms": [
+            "extinction",
+            "downfall",
+            "collapse",
+            "end"
+          ],
+          "collocations": [
+            "cause of their demise",
+            "lead to the demise of",
+            "sudden demise"
+          ]
+        },
+        "terrestrial": {
+          "word": "terrestrial",
+          "lemma": "terrestrial",
+          "forms": [
+            "terrestrial"
+          ],
+          "phoneticUK": "/təˈres.tri.əl/",
+          "phoneticUS": "/təˈres.tri.əl/",
+          "pos": "adj.",
+          "meaningZh": "陆生的，陆地的，地球的",
+          "mnemonic": "terr（土地，地球，同 territory 领土）+ -estrial → 生活在陆地上的 → 陆生的。",
+          "synonyms": [
+            "land-dwelling",
+            "land-based",
+            "ground-living",
+            "earthly"
+          ],
+          "collocations": [
+            "terrestrial lives",
+            "terrestrial ecosystems",
+            "terrestrial animals"
+          ]
+        },
+        "accessible": {
+          "word": "accessible",
+          "lemma": "accessible",
+          "forms": [
+            "accessible"
+          ],
+          "phoneticUK": "/əkˈses.ə.bəl/",
+          "phoneticUS": "/əkˈses.ə.bəl/",
+          "pos": "adj.",
+          "meaningZh": "容易接近的，易捕获的，可获取的",
+          "mnemonic": "access（接近，通道）+ -ible（能够）→ 容易靠近或接触到的。",
+          "synonyms": [
+            "reachable",
+            "vulnerable",
+            "approachable",
+            "available"
+          ],
+          "collocations": [
+            "accessible for human hunters",
+            "easily accessible",
+            "accessible to the public"
+          ]
+        },
+        "settlement": {
+          "word": "settlement",
+          "lemma": "settlement",
+          "forms": [
+            "settlement"
+          ],
+          "phoneticUK": "/ˈset.əl.mənt/",
+          "phoneticUS": "/ˈset̬.əl.mənt/",
+          "pos": "n.",
+          "meaningZh": "定居，拓殖，聚居地",
+          "mnemonic": "settle（安顿，定居）+ -ment → 人类迁入并扎根定居的过程 → 定居，聚居地。",
+          "synonyms": [
+            "colonization",
+            "habitation",
+            "occupation",
+            "encampment"
+          ],
+          "collocations": [
+            "human settlement",
+            "early settlements",
+            "coastal settlement"
+          ]
+        },
+        "invasive": {
+          "word": "invasive",
+          "lemma": "invasive",
+          "forms": [
+            "invasive"
+          ],
+          "phoneticUK": "/ɪnˈveɪ.sɪv/",
+          "phoneticUS": "/ɪnˈveɪ.sɪv/",
+          "pos": "adj.",
+          "meaningZh": "入侵的，侵入性的（生态/医学高频词）",
+          "mnemonic": "in-（进入）+ vas（走，同 invade 入侵）+ -ive → 闯入原生生态系统的 → 入侵的。",
+          "synonyms": [
+            "intrusive",
+            "non-native",
+            "encroaching",
+            "alien"
+          ],
+          "collocations": [
+            "invasive species",
+            "invasive predators",
+            "combat invasive plants"
+          ]
+        },
+        "elusive": {
+          "word": "elusive",
+          "lemma": "elusive",
+          "forms": [
+            "elusive"
+          ],
+          "phoneticUK": "/iˈluː.sɪv/",
+          "phoneticUS": "/iˈluː.sɪv/",
+          "pos": "adj.",
+          "meaningZh": "难以寻觅的，难以捉摸的，不易确定的",
+          "mnemonic": "e-（出）+ lus（逃避，同 elude）+ -ive → 总溜走抓不住的 → 难以寻觅的。",
+          "synonyms": [
+            "hard to find",
+            "evasive",
+            "uncertain",
+            "unattainable"
+          ],
+          "collocations": [
+            "definitive proof is elusive",
+            "remain elusive",
+            "elusive answer"
+          ]
+        },
+        "accelerating": {
+          "word": "accelerating",
+          "lemma": "accelerate",
+          "forms": [
+            "accelerating"
+          ],
+          "phoneticUK": "/əkˈsel.ə.reɪt/",
+          "phoneticUS": "/əkˈsel.ɚ.eɪt/",
+          "pos": "v.",
+          "meaningZh": "加速，加快，促进",
+          "mnemonic": "ac-（去）+ celer（快，同 celerity 敏捷）+ -ate → 使速度越来越快 → 加速。",
+          "synonyms": [
+            "speed up",
+            "hasten",
+            "quicken",
+            "intensify"
+          ],
+          "collocations": [
+            "extinctions are accelerating",
+            "accelerate climate change",
+            "accelerating pace"
+          ]
+        },
+        "upheaval": {
+          "word": "upheaval",
+          "lemma": "upheaval",
+          "forms": [
+            "upheaval"
+          ],
+          "phoneticUK": "/ʌpˈhiː.vəl/",
+          "phoneticUS": "/ʌpˈhiː.vəl/",
+          "pos": "n.",
+          "meaningZh": "剧变，动荡，巨变",
+          "mnemonic": "up（向上）+ heave（猛力举起，隆起）+ -al → 地壳或环境被剧烈掀翻 → 剧变，动荡。",
+          "synonyms": [
+            "disruption",
+            "turmoil",
+            "transformation",
+            "cataclysm"
+          ],
+          "collocations": [
+            "environmental upheaval",
+            "social upheaval",
+            "economic upheaval"
+          ]
+        },
+        "unravel": {
+          "word": "unravel",
+          "lemma": "unravel",
+          "forms": [
+            "unravel"
+          ],
+          "phoneticUK": "/ʌnˈræv.əl/",
+          "phoneticUS": "/ʌnˈræv.əl/",
+          "pos": "v.",
+          "meaningZh": "解开（谜团），查明；瓦解",
+          "mnemonic": "un-（解开）+ ravel（缠结）→ 把纠缠在一起的线团理顺解开 → 解开谜团。",
+          "synonyms": [
+            "solve",
+            "decipher",
+            "untangle",
+            "elucidate"
+          ],
+          "collocations": [
+            "unravel these questions",
+            "unravel a mystery",
+            "unravel the history of"
+          ]
+        }
+      },
+      "quizzes": [
+        {
+          "id": 1,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "Ancient rock art on mainland Australia frequently depicts extinct mekosuchine crocodiles alongside modern saltwater crocodiles.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 15 段（¶15）明确指出：“On mainland Australia, mekosuchines are currently only known from fossils... We currently have no evidence of these extinct crocs from archaeological sites or in ancient rock art.”（目前在澳大利亚大陆的考古遗址或古老岩画中没有任何梅氏鳄的证据），与题干矛盾。"
+        },
+        {
+          "id": 2,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "Archaeological sites across Australia indicate that ancient human communities regularly hunted adult saltwater crocodiles as a staple food source.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 11–13 段（¶11–13）明确指出，人类只是偶尔食用鳄鱼，“The evidence suggests crocodiles were hunted only rarely... engaging with these apex predators would have been a hazardous undertaking, and something mostly avoided.”（鳄鱼极少被猎杀，古代社群大多避而远之），与题干中的“regularly hunted... as a staple food source”相反。"
+        },
+        {
+          "id": 3,
+          "type": "MULTIPLE CHOICE",
+          "question": "Why were the extinct island mekosuchines of New Caledonia and Vanuatu likely more vulnerable to human hunting than modern saltwater crocodiles?",
+          "options": [
+            "They lacked serrated teeth and could not defend themselves against larger marine predators.",
+            "They were much smaller in size and spent more of their lives on land.",
+            "They lived exclusively in freshwater caves that were easily blocked by early settlers.",
+            "They depended entirely on invasive rats for food after humans arrived on the islands."
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 B。原文第 18 段（¶18）明确说明：“The extinct crocs of New Caledonia and Vanuatu were small, reaching less than two meters in length as adults. They also likely lived more on land than today's semi-aquatic crocodiles. Their small statures and terrestrial lives would have made them far more accessible for human hunters.”（娇小的体型与更偏陆栖的生活方式使它们更容易被人类猎手捕获）。A、C、D 均与原文不符。"
+        }
+      ]
+    },
     {
       "id": "2026-12-31-new-years-resolutions-science",
       "date": "2026-12-31",
