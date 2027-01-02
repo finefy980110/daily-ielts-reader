@@ -1,9 +1,679 @@
 {
   "meta": {
     "maxArticles": 60,
-    "updatedAt": "2027-01-01"
+    "updatedAt": "2027-01-02"
   },
   "articles": [
+    {
+      "id": "2027-01-02-climate-change-specialty-coffee",
+      "date": "2027-01-02",
+      "section": "Business",
+      "source": "ScienceDaily",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261215075917.htm",
+      "author": "Frontiers",
+      "difficulty": "Band 7.0–7.5",
+      "title": "Why the world's best coffee could taste worse in the future",
+      "standfirst": "Rising nighttime temperatures and drought stress could erode both the sensory flavor and market price of specialty coffee by over 15%, though resilient Ethiopian cultivars like Gesha may offer a buffer.",
+      "summaryZh": "发表于《植物科学前沿》的一项最新研究预测，未来 30 年无论全球升温 2°C 还是 4°C，危地马拉安提瓜产区的精品咖啡感官品质都将下滑，高升温情景下均价恐暴跌逾 15%。研究提醒农业气候评估不能只看产量，更需关注风味溢价的流失，而优化采后处理、产地认证以及选育瑰夏等耐候品种将成为咖农的重要缓冲策略。",
+      "paragraphs": [
+        "Climate change could soon affect one of the most familiar pleasures of everyday life: the taste of a morning cup of coffee. Climate scientists generally agree that keeping human-caused global warming within 1.5°C is no longer feasible, at least in the short term. As temperatures rise, the consequences could reach into unexpected areas of daily life, including the quality of coffee, according to research published in Frontiers in Plant Science.",
+        "\"Here we projected coffee quality over the next 30 years under a 'low-end' (warming by 2°C) and 'high-end' (by 4°C) climate scenario for the Antigua region of Guatemala. We showed that quality declined under both,\" said first author Dr. Emily Pappo, a postdoctoral fellow at the Smithsonian's National Zoo and Conservation Biology Institute, who conducted the research while at the University of Florida in Gainesville. \"Specialty coffee prices depend on sensory quality, so our models predict average prices would fall by more than 15% under the high-end scenario.\"",
+        "Unlike many agricultural products, coffee derives much of its market value from its sensory qualities, including its flavor and aroma, rather than simply how much farmers produce. Pappo and her colleagues chose coffee to explore how climate change could affect crops whose economic value depends heavily on quality. Throughout the coffee supply chain, certified specialists known as 'Q arabica graders' evaluate these characteristics. Pappo is herself a certified grader and previously worked as a coffee roaster and green coffee buyer before pursuing a career in research.",
+        "The researchers examined coffee quality records collected between 2015 and 2021 from 17 farms near Antigua in Guatemala's central mountains. Coffee production supports approximately 125,000 farmers across more than 3,000 farms in the region. Its rich volcanic soils and favorable local climate create ideal growing conditions, allowing Antigua coffee to command prices that are, on average, 88% higher than those in other parts of Guatemala.",
+        "The participating farms cultivated three categories of coffee varieties: 'Bourbon-Typica', 'Ethiopian landrace', and 'introgressed'. The latter refers to varieties with some genetic ancestry from arabica coffee plants crossed with another coffee species, C. canephora.",
+        "To ensure consistent results, coffee cherries from the farms underwent identical processing at a single mill. A team of Q arabica graders then assessed the sensory characteristics of the coffee using a 100-point scoring system. The researchers estimated the market value associated with each score using the 'Specialty Coffee Transaction Guide', a database containing historical coffee prices from Mexico and Central America.",
+        "Because historical daily weather measurements were unavailable for the individual farms, the team reconstructed monthly climate conditions from 2015 through 2021 using the TerraClimate global climate dataset. The estimates accounted for each farm's elevation, latitude, and longitude and included temperature extremes, precipitation, water loss through evaporation and plant transpiration, and the severity of summer droughts.",
+        "The researchers then built a statistical model to determine how annual changes in weather conditions corresponded with changes in coffee quality at each farm. Importantly, the model accounted for the different stages of coffee plant development throughout the year.",
+        "In Antigua, coffee plants form flower buds between April and May, undergo pollination from May to June, and develop berries from June through November. Harvesting takes place from November through April.",
+        "\"Our analyses showed that coffee quality was most sensitive to rising nighttime temperatures and drought stress. But timing of stress events was also critical, as the same conditions could help or hurt quality depending on the stage of fruit development. That means climate change could threaten coffee quality not only by making growing regions hotter or drier, but by shifting when stress hits,\" said Pappo.",
+        "The historical records already revealed a decline in coffee quality across the participating farms. Between 2015 and 2021, the average sensory score fell from 85.1 to 84.2. Based on historical market data, this relatively small change in quality corresponded to a 13.6% reduction in estimated coffee prices, from $2.50 to $2.16 per pound.",
+        "To investigate what might happen in the coming decades, the team applied its model to each farm and category of coffee variety under two future climate scenarios. One assumed global temperatures would reach 2°C above preindustrial levels, while the other assumed warming of 4°C.",
+        "The model projected average coffee quality scores of 85.0 and 83.6 under the +2°C and +4°C scenarios, respectively. The associated estimated market price fell to $2.40 per pound (−3.6%) under the +2°C scenario and $2.10 per pound (−15.6%) under the +4°C scenario.",
+        "\"Under both high-end and low-end forecasted climate change scenarios, coffee is likely to experience a significant decrease in quality and associated quality-based price premiums,\" concluded the authors.",
+        "The researchers cautioned that studies examining the agricultural consequences of climate change may underestimate the financial risks facing coffee producers if they concentrate solely on crop yields. Even when farmers maintain production levels, a decline in flavor and other desirable sensory characteristics could significantly reduce the value of their harvests.",
+        "However, specialty coffee growers may have several ways to protect their incomes and preserve the quality of their beans as growing conditions change.",
+        "\"They have two main levers: protecting cup quality through harvest and post-harvest processing, or capturing economic value beyond the sensory quality alone, for example through direct relationships with buyers, origin designations, and certifications. In our study, Ethiopian landrace cultivars like Gesha kept their high quality, so cultivar choice could also be an important buffer,\" Pappo recommended."
+      ],
+      "paragraphAnalyses": [
+        {
+          "translationZh": "气候变化很快可能会影响日常生活中最寻常的享受之一：清晨一杯咖啡的风味。气候科学家普遍认为，至少在短期内，将人为导致的全球变暖控制在 1.5°C 以内已不再可行。发表于《植物科学前沿》的一项研究表明，随着气温攀升，其后果可能会波及日常生活的意想不到之处，包括咖啡的品质。",
+          "grammar": {
+            "sentence": "Climate scientists generally agree that keeping human-caused global warming within 1.5°C is no longer feasible, at least in the short term.",
+            "breakdown": "主干：Climate scientists generally agree that...。that 宾语从句中，动名词短语 keeping human-caused global warming within 1.5°C 作主语，系表结构 is no longer feasible 作谓语；末尾 at least in the short term 作为限定状语，体现科学表述的严谨性。"
+          }
+        },
+        {
+          "translationZh": "论文第一作者、史密森尼国家动物园与保护生物学研究所博士后艾米丽·帕波博士（其在佛罗里达大学盖恩斯维尔分校期间开展了此项研究）表示：“我们预测了未来 30 年危地马拉安提瓜产区在‘低端’（升温 2°C）与‘高端’（升温 4°C）两种气候情景下的咖啡品质，结果显示两种情景下品质均出现下滑。精品咖啡的价格取决于感官品质，因此我们的模型预测，在高端升温情景下，咖啡均价将下跌超过 15%。”",
+          "grammar": null
+        },
+        {
+          "translationZh": "与许多农产品不同，咖啡的大部分市场价值源自其感官特质——包括风味与香气——而不仅仅取决于农户的产量。帕波及其同事选择咖啡，旨在探究气候变化如何影响那些经济价值高度依赖品质的农作物。在整个咖啡供应链中，被称为“Q-Grader（国际咖啡品质鉴定师）”的认证专家负责评估这些特质。帕波本人就是一名认证鉴定师，在投身科研之前，曾担任咖啡烘焙师和生豆采购员。",
+          "grammar": {
+            "sentence": "Unlike many agricultural products, coffee derives much of its market value from its sensory qualities, including its flavor and aroma, rather than simply how much farmers produce.",
+            "breakdown": "句首 Unlike... 作对比状语；主干为 coffee derives much of its market value from A rather than B（derive A from B 意为“从 B 中获取 A”）。A 为名词短语 its sensory qualities，B 为 how much farmers produce 引导的宾语从句，精准对比“重品质”与“重产量”。"
+          }
+        },
+        {
+          "translationZh": "研究人员分析了 2015 至 2021 年间从危地马拉中部山区安提瓜附近的 17 座农场收集的咖啡品质记录。当地 3,000 多座农场上的咖啡种植养活了约 12.5 万名农户。肥沃的火山土壤与适宜的局地气候造就了理想的生长环境，使安提瓜咖啡的平均售价比危地马拉其他地区高出 88%。",
+          "grammar": {
+            "sentence": "Its rich volcanic soils and favorable local climate create ideal growing conditions, allowing Antigua coffee to command prices that are, on average, 88% higher than those in other parts of Guatemala.",
+            "breakdown": "主干：Its rich volcanic soils and favorable local climate create ideal growing conditions。句尾 allowing... 为现在分词短语作结果状语，其中 command prices 为高分商业动词搭配（意为“卖得高价，享有……价格”），后接 that 定语从句比较价格优势。"
+          }
+        },
+        {
+          "translationZh": "参与研究的农场种植了三大类咖啡品种：“波旁-铁皮卡”（Bourbon-Typica）、“埃塞俄比亚地方原生种”（Ethiopian landrace）以及“基因渗入种”（introgressed）。后者指的是带有阿拉比卡咖啡与另一种咖啡（罗布斯塔/中果咖啡 C. canephora）杂交遗传血统的品种。",
+          "grammar": null
+        },
+        {
+          "translationZh": "为确保结果一致，来自各农场的咖啡鲜果均在同一座处理厂接受了完全相同的加工。随后，一组国际咖啡品质鉴定师采用 100 分制评分体系评估了咖啡的感官特征。研究人员利用涵盖墨西哥和中美洲历史咖啡价格的数据库《精品咖啡交易指南》，估算了每个分数对应的市场价值。",
+          "grammar": null
+        },
+        {
+          "translationZh": "由于无法获取各个农场的历史逐日气象实测数据，研究团队利用 TerraClimate 全球气候数据集重建了 2015 至 2021 年的逐月气候状况。这些估算综合考虑了每座农场的海拔、纬度和经度，并纳入了极端气温、降水量、蒸发与植物蒸腾造成的水分流失以及夏季干旱的严重程度。",
+          "grammar": {
+            "sentence": "The estimates accounted for each farm's elevation, latitude, and longitude and included temperature extremes, precipitation, water loss through evaporation and plant transpiration, and the severity of summer droughts.",
+            "breakdown": "主干：The estimates accounted for... and included...（account for 在此处意为“将……纳入考量”）。两个并列谓语分别列举地理变量与气候环境变量，是自然科学论文交代模型输入特征的标准句式。"
+          }
+        },
+        {
+          "translationZh": "随后，研究人员构建了一个统计模型，以确定各农场每年的天气变化如何与咖啡品质变化相对应。关键在于，该模型兼顾了咖啡植株全年不同的生长发育阶段。",
+          "grammar": null
+        },
+        {
+          "translationZh": "在安提瓜，咖啡树在四至五月形成花芽，五至六月完成授粉，六至十一月果实发育，采收季则从十一月持续到次年四月。",
+          "grammar": null
+        },
+        {
+          "translationZh": "帕波说：“我们的分析表明，咖啡品质对夜间气温升高和干旱胁迫最为敏感。但胁迫事件发生的时机同样至关重要，因为同样的气候条件取决于果实发育阶段的不同，既可能提升也可能损害品质。这意味着气候变化威胁咖啡品质的方式，不仅在于让产区变得更热或更干，还在于改变了气候胁迫降临的时间节点。”",
+          "grammar": {
+            "sentence": "That means climate change could threaten coffee quality not only by making growing regions hotter or drier, but by shifting when stress hits.",
+            "breakdown": "主干：That means [that] climate change could threaten coffee quality...。宾语从句中使用 not only by A, but [also] by B 的递进方式状语，清晰点明气候变化影响农作物的双重机制（强度变化 + 时机偏移）。"
+          }
+        },
+        {
+          "translationZh": "历史记录已经显示出参与研究农场的咖啡品质正在下滑。2015 至 2021 年间，平均感官评分从 85.1 分降至 84.2 分。根据历史市场数据，这一看似微小的品质降幅却对应着咖啡估算售价 13.6% 的下跌——从每磅 2.50 美元降至 2.16 美元。",
+          "grammar": {
+            "sentence": "Based on historical market data, this relatively small change in quality corresponded to a 13.6% reduction in estimated coffee prices, from $2.50 to $2.16 per pound.",
+            "breakdown": "句首 Based on... 为过去分词短语作依据状语；主干为 this relatively small change... corresponded to a 13.6% reduction...（correspond to 意为“对应于，相当于”），句尾 from $2.50 to $2.16 per pound 用精准数据落点强化论证，非常适合借鉴到雅思小作文数据描述中。"
+          }
+        },
+        {
+          "translationZh": "为了探究未来数十年可能发生的情况，团队将该模型应用于两种未来气候情景下的每一座农场和每一类咖啡品种：一种假设全球气温较工业化前水平上升 2°C，另一种则假设升温 4°C。",
+          "grammar": null
+        },
+        {
+          "translationZh": "模型预测，在 +2°C 和 +4°C 情景下，咖啡平均品质评分将分别降至 85.0 分和 83.6 分；相应的估算市场价格在 +2°C 情景下将跌至每磅 2.40 美元（跌幅 3.6%），在 +4°C 情景下则跌至每磅 2.10 美元（跌幅 15.6%）。",
+          "grammar": null
+        },
+        {
+          "translationZh": "论文作者总结道：“无论在高幅度还是低幅度的预测气候变化情景下，咖啡的品质以及由此带来的品质溢价都可能出现显著下降。”",
+          "grammar": null
+        },
+        {
+          "translationZh": "研究人员警告称，如果探讨气候变化农业后果的研究只聚焦于农作物产量，就可能低估咖啡种植者面临的财务风险。即便农户维持了原有的产出水平，风味及其他理想感官特质的衰退也会大幅拉低收成的经济价值。",
+          "grammar": {
+            "sentence": "The researchers cautioned that studies examining the agricultural consequences of climate change may underestimate the financial risks facing coffee producers if they concentrate solely on crop yields.",
+            "breakdown": "主干：The researchers cautioned that studies... may underestimate the financial risks... if they concentrate solely on crop yields。examining... 与 facing... 均为现在分词短语作后置定语分别修饰 studies 和 financial risks，if 条件句精准指出传统农业评估的盲区。"
+          }
+        },
+        {
+          "translationZh": "不过，随着生长条件的演变，精品咖啡种植者仍有多种途径来保护自身收入并维持咖啡豆的品质。",
+          "grammar": null
+        },
+        {
+          "translationZh": "帕波建议道：“他们有两大主要抓手：一是通过采收及采后处理环节守护杯测品质；二是在单纯的感官品质之外挖掘经济价值，例如与买家建立直接合作关系、打造原产地标识以及获取各类认证。在我们的研究中，像瑰夏（Gesha）这样的埃塞俄比亚地方原生品种依然保持了高品质，因此品种选择也能起到重要的缓冲作用。”",
+          "grammar": {
+            "sentence": "They have two main levers: protecting cup quality through harvest and post-harvest processing, or capturing economic value beyond the sensory quality alone, for example through direct relationships with buyers, origin designations, and certifications.",
+            "breakdown": "主干：They have two main levers（他们有两大主要抓手/杠杆）。冒号后用两个并列动名词短语（protecting... or capturing...）具体展开两大策略，并搭配 for example through A, B, and C 列举商业增值路径，逻辑严密，极适合作为雅思经济环保类话题的解决方案素材。"
+          }
+        }
+      ],
+      "vocabulary": {
+        "feasible": {
+          "word": "feasible",
+          "lemma": "feasible",
+          "forms": [
+            "feasible"
+          ],
+          "phoneticUK": "/ˈfiː.zə.bəl/",
+          "phoneticUS": "/ˈfiː.zə.bəl/",
+          "pos": "adj.",
+          "meaningZh": "可行的，行得通的，切实可行的",
+          "mnemonic": "feas（做，源自法语 faire）+ -ible（能……的）→ 能够做得到的 → 可行的。",
+          "synonyms": [
+            "viable",
+            "practical",
+            "achievable",
+            "workable"
+          ],
+          "collocations": [
+            "no longer feasible",
+            "economically feasible",
+            "technically feasible"
+          ]
+        },
+        "projected": {
+          "word": "projected",
+          "lemma": "project",
+          "forms": [
+            "projected"
+          ],
+          "phoneticUK": "/prəˈdʒekt/",
+          "phoneticUS": "/prəˈdʒekt/",
+          "pos": "v.",
+          "meaningZh": "预测，预计，推算",
+          "mnemonic": "pro-（向前）+ ject（投掷，同 reject）→ 把数据趋势向前投射出去 → 预测，推算。",
+          "synonyms": [
+            "forecast",
+            "predict",
+            "estimate",
+            "anticipate"
+          ],
+          "collocations": [
+            "project coffee quality",
+            "projected growth",
+            "projected climate scenario"
+          ]
+        },
+        "sensory": {
+          "word": "sensory",
+          "lemma": "sensory",
+          "forms": [
+            "sensory"
+          ],
+          "phoneticUK": "/ˈsen.sər.i/",
+          "phoneticUS": "/ˈsen.sɚ.i/",
+          "pos": "adj.",
+          "meaningZh": "感官的，感觉的（味觉、嗅觉等）",
+          "mnemonic": "sense（感官，感觉）+ -ory → 与感官体验相关的。",
+          "synonyms": [
+            "perceptual",
+            "olfactory and gustatory",
+            "tactile"
+          ],
+          "collocations": [
+            "sensory quality",
+            "sensory characteristics",
+            "sensory score"
+          ]
+        },
+        "derives": {
+          "word": "derives",
+          "lemma": "derive",
+          "forms": [
+            "derives"
+          ],
+          "phoneticUK": "/dɪˈraɪv/",
+          "phoneticUS": "/dɪˈraɪv/",
+          "pos": "v.",
+          "meaningZh": "源于，获得，从……中衍生",
+          "mnemonic": "de-（从……下来）+ riv（河流，同 river）→ 从源头引水而来 → 源于，获取。",
+          "synonyms": [
+            "obtain",
+            "draw",
+            "stem",
+            "extract"
+          ],
+          "collocations": [
+            "derive market value from",
+            "derive benefits from",
+            "be derived from"
+          ]
+        },
+        "aroma": {
+          "word": "aroma",
+          "lemma": "aroma",
+          "forms": [
+            "aroma"
+          ],
+          "phoneticUK": "/əˈrəʊ.mə/",
+          "phoneticUS": "/əˈroʊ.mə/",
+          "pos": "n.",
+          "meaningZh": "香气，芳香，馥郁气味",
+          "mnemonic": "源自希腊语 aroma（香料）→ 咖啡、茶或美食散发出的迷人香气。",
+          "synonyms": [
+            "fragrance",
+            "scent",
+            "bouquet",
+            "perfume"
+          ],
+          "collocations": [
+            "flavor and aroma",
+            "rich aroma",
+            "distinctive aroma"
+          ]
+        },
+        "certified": {
+          "word": "certified",
+          "lemma": "certified",
+          "forms": [
+            "certified"
+          ],
+          "phoneticUK": "/ˈsɜː.tɪ.faɪd/",
+          "phoneticUS": "/ˈsɝː.t̬ə.faɪd/",
+          "pos": "adj.",
+          "meaningZh": "经认证的，持证的，有资质的",
+          "mnemonic": "cert（确信，同 certain）+ -ify + -ed → 经权威机构确认发证的 → 认证的。",
+          "synonyms": [
+            "accredited",
+            "licensed",
+            "qualified",
+            "authorized"
+          ],
+          "collocations": [
+            "certified specialists",
+            "certified grader",
+            "certified organic"
+          ]
+        },
+        "favorable": {
+          "word": "favorable",
+          "lemma": "favorable",
+          "forms": [
+            "favorable"
+          ],
+          "phoneticUK": "/ˈfeɪ.vər.ə.bəl/",
+          "phoneticUS": "/ˈfeɪ.vɚ.ə.bəl/",
+          "pos": "adj.",
+          "meaningZh": "有利的，适宜的，赞成的",
+          "mnemonic": "favor（偏爱，有利）+ -able → 对生长或发展有利的 → 适宜的，有利的。",
+          "synonyms": [
+            "advantageous",
+            "conducive",
+            "beneficial",
+            "ideal"
+          ],
+          "collocations": [
+            "favorable local climate",
+            "favorable conditions",
+            "favorable outcome"
+          ]
+        },
+        "command": {
+          "word": "command",
+          "lemma": "command",
+          "forms": [
+            "command"
+          ],
+          "phoneticUK": "/kəˈmɑːnd/",
+          "phoneticUS": "/kəˈmænd/",
+          "pos": "v.",
+          "meaningZh": "卖得（高价），赢得，享有（熟词僻义）",
+          "mnemonic": "com- + mand（命令）→ 品质出众到能“号令”市场高价 → 卖得高价，赢得尊重。",
+          "synonyms": [
+            "fetch",
+            "demand",
+            "attract",
+            "earn"
+          ],
+          "collocations": [
+            "command higher prices",
+            "command respect",
+            "command a premium"
+          ]
+        },
+        "cultivated": {
+          "word": "cultivated",
+          "lemma": "cultivate",
+          "forms": [
+            "cultivated"
+          ],
+          "phoneticUK": "/ˈkʌl.tɪ.veɪt/",
+          "phoneticUS": "/ˈkʌl.tə.veɪt/",
+          "pos": "v.",
+          "meaningZh": "种植，栽培；培养（关系/技能）",
+          "mnemonic": "cult（耕作，同 agriculture 农业）+ -ivate → 精心耕作培育 → 种植，培养。",
+          "synonyms": [
+            "grow",
+            "farm",
+            "raise",
+            "nurture"
+          ],
+          "collocations": [
+            "cultivate coffee varieties",
+            "cultivate crops",
+            "cultivate relationships"
+          ]
+        },
+        "consistent": {
+          "word": "consistent",
+          "lemma": "consistent",
+          "forms": [
+            "consistent"
+          ],
+          "phoneticUK": "/kənˈsɪs.tənt/",
+          "phoneticUS": "/kənˈsɪs.tənt/",
+          "pos": "adj.",
+          "meaningZh": "一致的，连贯的，稳定的",
+          "mnemonic": "con-（共同）+ sist（站立）+ -ent → 标准始终保持统一不偏差 → 一致的。",
+          "synonyms": [
+            "uniform",
+            "reliable",
+            "steady",
+            "coherent"
+          ],
+          "collocations": [
+            "ensure consistent results",
+            "consistent quality",
+            "consistent with"
+          ]
+        },
+        "assessed": {
+          "word": "assessed",
+          "lemma": "assess",
+          "forms": [
+            "assessed"
+          ],
+          "phoneticUK": "/əˈses/",
+          "phoneticUS": "/əˈses/",
+          "pos": "v.",
+          "meaningZh": "评估，评定，估算",
+          "mnemonic": "as-（在旁边）+ sess（坐，同 session）→ 坐在旁边仔细评定价值 → 评估。",
+          "synonyms": [
+            "evaluate",
+            "appraise",
+            "measure",
+            "rate"
+          ],
+          "collocations": [
+            "assess sensory characteristics",
+            "assess risks",
+            "assess the impact"
+          ]
+        },
+        "reconstructed": {
+          "word": "reconstructed",
+          "lemma": "reconstruct",
+          "forms": [
+            "reconstructed"
+          ],
+          "phoneticUK": "/ˌriː.kənˈstrʌkt/",
+          "phoneticUS": "/ˌriː.kənˈstrʌkt/",
+          "pos": "v.",
+          "meaningZh": "重建，复原，还原（历史数据/事件）",
+          "mnemonic": "re-（重新）+ con-（共同）+ struct（建造）→ 根据线索重新还原 → 重建，复原。",
+          "synonyms": [
+            "recreate",
+            "rebuild",
+            "restore",
+            "model"
+          ],
+          "collocations": [
+            "reconstruct climate conditions",
+            "reconstruct history",
+            "reconstruct events"
+          ]
+        },
+        "elevation": {
+          "word": "elevation",
+          "lemma": "elevation",
+          "forms": [
+            "elevation"
+          ],
+          "phoneticUK": "/ˌel.ɪˈveɪ.ʃən/",
+          "phoneticUS": "/ˌel.əˈveɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "海拔，高度；提升",
+          "mnemonic": "e-（向上）+ lev（举起，同 elevator 电梯）+ -ation → 向上升起的高度 → 海拔。",
+          "synonyms": [
+            "altitude",
+            "height",
+            "level"
+          ],
+          "collocations": [
+            "farm's elevation",
+            "high elevation",
+            "above sea level elevation"
+          ]
+        },
+        "precipitation": {
+          "word": "precipitation",
+          "lemma": "precipitation",
+          "forms": [
+            "precipitation"
+          ],
+          "phoneticUK": "/prɪˌsɪp.ɪˈteɪ.ʃən/",
+          "phoneticUS": "/prɪˌsɪp.əˈteɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "降水，降水量（雨、雪等统称）",
+          "mnemonic": "pre-（向前）+ cipit（头，落下）+ -ation → 水汽从天头朝下坠落 → 降水。",
+          "synonyms": [
+            "rainfall",
+            "rain",
+            "downpour",
+            "moisture"
+          ],
+          "collocations": [
+            "annual precipitation",
+            "heavy precipitation",
+            "precipitation patterns"
+          ]
+        },
+        "corresponded": {
+          "word": "corresponded",
+          "lemma": "correspond",
+          "forms": [
+            "corresponded"
+          ],
+          "phoneticUK": "/ˌkɒr.ɪˈspɒnd/",
+          "phoneticUS": "/ˌkɔːr.əˈspɑːnd/",
+          "pos": "v.",
+          "meaningZh": "相对应，相符合，一致",
+          "mnemonic": "cor-（共同）+ respond（回应）→ 彼此相互呼应 → 相对应，相吻合。",
+          "synonyms": [
+            "match",
+            "align",
+            "correlate",
+            "equate"
+          ],
+          "collocations": [
+            "correspond with changes",
+            "correspond to a reduction",
+            "closely correspond"
+          ]
+        },
+        "premiums": {
+          "word": "premiums",
+          "lemma": "premium",
+          "forms": [
+            "premiums"
+          ],
+          "phoneticUK": "/ˈpriː.mi.əm/",
+          "phoneticUS": "/ˈpriː.mi.əm/",
+          "pos": "n.",
+          "meaningZh": "溢价，额外费用；保险费",
+          "mnemonic": "pre-（在前）+ em（买，拿）+ -ium → 为上等好货额外多付的钱 → 溢价。",
+          "synonyms": [
+            "surcharge",
+            "markup",
+            "bonus",
+            "extra value"
+          ],
+          "collocations": [
+            "price premiums",
+            "command a premium",
+            "quality-based premiums"
+          ]
+        },
+        "underestimate": {
+          "word": "underestimate",
+          "lemma": "underestimate",
+          "forms": [
+            "underestimate"
+          ],
+          "phoneticUK": "/ˌʌn.dəˈres.tɪ.meɪt/",
+          "phoneticUS": "/ˌʌn.dɚˈes.tə.meɪt/",
+          "pos": "v.",
+          "meaningZh": "低估，估计不足",
+          "mnemonic": "under-（低于）+ estimate（估计）→ 估得比实际情况低 → 低估。",
+          "synonyms": [
+            "undervalue",
+            "downplay",
+            "minimize",
+            "misjudge"
+          ],
+          "collocations": [
+            "underestimate financial risks",
+            "grossly underestimate",
+            "never underestimate"
+          ]
+        },
+        "yields": {
+          "word": "yields",
+          "lemma": "yield",
+          "forms": [
+            "yields"
+          ],
+          "phoneticUK": "/jiːld/",
+          "phoneticUS": "/jiːld/",
+          "pos": "n.",
+          "meaningZh": "产量，收成；收益率",
+          "mnemonic": "土地或投资产出的回报 → 农作物产量，投资收益。",
+          "synonyms": [
+            "output",
+            "harvest",
+            "production",
+            "return"
+          ],
+          "collocations": [
+            "crop yields",
+            "boost yields",
+            "declining yields"
+          ]
+        },
+        "desirable": {
+          "word": "desirable",
+          "lemma": "desirable",
+          "forms": [
+            "desirable"
+          ],
+          "phoneticUK": "/dɪˈzaɪə.rə.bəl/",
+          "phoneticUS": "/dɪˈzaɪr.ə.bəl/",
+          "pos": "adj.",
+          "meaningZh": "理想的，令人向往的，受欢迎的",
+          "mnemonic": "desire（渴望）+ -able（值得）→ 值得人们渴望拥有的 → 理想的，受欢迎的。",
+          "synonyms": [
+            "appealing",
+            "sought-after",
+            "favorable",
+            "attractive"
+          ],
+          "collocations": [
+            "desirable sensory characteristics",
+            "highly desirable",
+            "socially desirable"
+          ]
+        },
+        "levers": {
+          "word": "levers",
+          "lemma": "lever",
+          "forms": [
+            "levers"
+          ],
+          "phoneticUK": "/ˈliː.vər/",
+          "phoneticUS": "/ˈlev.ɚ/",
+          "pos": "n.",
+          "meaningZh": "抓手，手段，杠杆（政策/商业高频喻义）",
+          "mnemonic": "lev（举起，同 elevate）+ -er → 撬动局面的杠杆 → 关键手段，抓手。",
+          "synonyms": [
+            "tool",
+            "mechanism",
+            "instrument",
+            "means"
+          ],
+          "collocations": [
+            "two main levers",
+            "policy levers",
+            "economic lever"
+          ]
+        },
+        "designations": {
+          "word": "designations",
+          "lemma": "designation",
+          "forms": [
+            "designations"
+          ],
+          "phoneticUK": "/ˌdez.ɪɡˈneɪ.ʃən/",
+          "phoneticUS": "/ˌdez.ɪɡˈneɪ.ʃən/",
+          "pos": "n.",
+          "meaningZh": "官方标识，称号，指定名称（如原产地标识）",
+          "mnemonic": "de-（加强）+ sign（标记，签署）+ -ation → 正式标定授予的名称 → 标识，称号。",
+          "synonyms": [
+            "label",
+            "classification",
+            "title",
+            "appellation"
+          ],
+          "collocations": [
+            "origin designations",
+            "official designation",
+            "protected designation"
+          ]
+        },
+        "buffer": {
+          "word": "buffer",
+          "lemma": "buffer",
+          "forms": [
+            "buffer"
+          ],
+          "phoneticUK": "/ˈbʌf.ər/",
+          "phoneticUS": "/ˈbʌf.ɚ/",
+          "pos": "n.",
+          "meaningZh": "缓冲物，保护屏障，减震机制",
+          "mnemonic": "buff（减轻冲击）+ -er → 吸收外界冲击的保护层 → 缓冲，屏障。",
+          "synonyms": [
+            "cushion",
+            "safeguard",
+            "shield",
+            "protection"
+          ],
+          "collocations": [
+            "important buffer",
+            "act as a buffer against",
+            "buffer zone"
+          ]
+        }
+      },
+      "quizzes": [
+        {
+          "id": 1,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "In the study, coffee samples from the 17 farms were processed at different local mills so researchers could compare processing techniques.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 FALSE。原文第 6 段（¶6）明确指出：“To ensure consistent results, coffee cherries from the farms underwent identical processing at a single mill.”（为了确保结果一致，各农场的咖啡鲜果均在同一座处理厂接受了完全相同的加工），与题干中的“processed at different local mills”矛盾。"
+        },
+        {
+          "id": 2,
+          "type": "TRUE / FALSE / NOT GIVEN",
+          "question": "Between 2015 and 2021, even a modest drop of less than one point in Antigua coffee's average sensory score corresponded to a double-digit percentage fall in estimated prices.",
+          "options": [
+            "TRUE",
+            "FALSE",
+            "NOT GIVEN"
+          ],
+          "answer": 0,
+          "explanationZh": "答案为 TRUE。原文第 11 段（¶11）明确给出数据：“Between 2015 and 2021, the average sensory score fell from 85.1 to 84.2. Based on historical market data, this relatively small change in quality corresponded to a 13.6% reduction in estimated coffee prices, from $2.50 to $2.16 per pound.”（评分仅下降 0.9 分，价格却估算下跌了 13.6%）。"
+        },
+        {
+          "id": 3,
+          "type": "MULTIPLE CHOICE",
+          "question": "Why do the researchers warn that agricultural climate studies focusing solely on crop yields may be misleading for coffee growers?",
+          "options": [
+            "Because coffee yields in Guatemala have already fallen by more than 88% since 2015.",
+            "Because even if harvest volumes stay steady, lower sensory quality can sharply reduce the market value of specialty coffee.",
+            "Because Q arabica graders only evaluate coffee beans grown at elevations above 2,000 meters.",
+            "Because Ethiopian landrace cultivars like Gesha produce significantly lower yields under warmer nighttime temperatures."
+          ],
+          "answer": 1,
+          "explanationZh": "答案为 B。原文第 15 段（¶15）指出：“studies examining the agricultural consequences of climate change may underestimate the financial risks facing coffee producers if they concentrate solely on crop yields. Even when farmers maintain production levels, a decline in flavor and other desirable sensory characteristics could significantly reduce the value of their harvests.”（即便产量维持稳定，风味和感官品质下降也会大幅拉低收成价值）。A 项曲解了 88% 的含义（价格溢价而非减产）；C、D 项原文未提及。"
+        }
+      ]
+    },
     {
       "id": "2027-01-01-australia-prehistoric-crocodiles",
       "date": "2027-01-01",
